@@ -10,8 +10,8 @@ GitHub работает и текущий CI прошёл. В Vercel подтв�
 
 - Репозиторий: [vitaliyvolkhin88-sudo/TextyNaZakaz2026](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026), ветка `main`.
 - HEAD на момент проверки: `9070a79bb8316fa4e533ce9fe2b9c25bd9dbf235`.
-- Последний workflow: [run #111](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46212820185), 29.11.2026, success.
-- В логах подтверждены 21 тест, 21 pass, 0 fail; проверка трёх HTML entry points прошла.
+- Проверка исходного кода: [run #111](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46212820185), 29.11.2026, success; в логах подтверждены 21 тест, 21 pass, 0 fail.
+- Последующие коммиты только документации также прошли CI: [run #112](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237499107) и [run #113](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237502328). Проверка трёх HTML entry points прошла.
 - CI проверяет код и наличие файлов, но не проверяет живой Telegram webhook или Production-сайт.
 
 ## Vercel
