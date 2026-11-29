@@ -28,6 +28,8 @@
 
 ## Поиск заказов и учёт
 
+- [Учёт лидов, заявок и подтверждённых поступлений (CSV)](leads/ledger.csv)
+
 - [Ежедневный поиск международных заказов — 29 ноября 2026](leads/2026-11-29-research.md)
 - [AI platform copywriting demo — FlowDraft (fictional, AI-assisted)](portfolio-ai-platform-copy-demo-en.md)
 - [Ежедневный поиск международных заказов — 28 ноября 2026](leads/2026-11-28-research.md)
