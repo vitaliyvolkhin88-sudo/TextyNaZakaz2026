@@ -65,3 +65,11 @@ My current portfolio includes a synthetic text-only language QA worksheet; it is
 - Keep payment on-platform where the platform provides escrow/milestones.
 - Do not do a full unpaid test, pay recruitment/activation fees, share passwords or verification codes, or send financial details.
 - No message has been sent by this document.
+
+## 7. OpenTrain — Bilingual Expert (German), conditional
+
+Hello. I am reviewing the German Bilingual Expert contract role. I would apply only if my actual German proficiency is at the professional level required and I can explain language evaluations clearly in English.
+
+My verified language levels are: German [actual level], English [actual level]. Relevant experience: [only genuine editing, localization, linguistics, or proofreading work].
+
+Could you confirm whether the project is currently assigning paid tasks, the expected weekly volume, the applicable rate for the first project, and the payout method available in [actual country]? I would review the CV, LinkedIn, phone, and location data requested by the application before submitting them.
