@@ -11,7 +11,7 @@
 
 ## CI
 
-GitHub Actions run [#137](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46379195767) на HEAD `7c70069c86bd94f163325103d6df3ebd28715bc6` завершился успешно 30 ноября 2026 в 08:09 UTC.
+Первый запуск с новыми тестами [#137](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46379195767) прошёл на кодовом HEAD `7c70069c86bd94f163325103d6df3ebd28715bc6`. Последний запуск [#141](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46379578640) на актуальном HEAD `2415c4a1468337f73c4711a39dbeb470ceb2a9a6` также завершился успешно 30 ноября 2026 в 08:11 UTC.
 
 - Node.js 24.22.3.
 - `npm test`: 27 тестов, 27 pass, 0 fail, 0 skipped.
