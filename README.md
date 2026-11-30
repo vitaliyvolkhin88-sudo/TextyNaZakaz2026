@@ -95,5 +95,13 @@ Webhook нужно установить запросом к Telegram Bot API set
 - Telegram webhook по-прежнему не проверен вживую; catch возвращает HTTP 200 после ошибки. Исправлять retry-поведение только после постоянного хранилища и идемпотентности `update_id`.
 - [Проверка интеграций и рисков от 30 ноября](leads/2026-11-30-verification-update.md).
 - [Условный черновик отклика на Upwork — Russian localization QA](leads/2026-11-30-upwork-translation-draft.md); не отправлен.
-- Учёт на 30 ноября после дополнения: 8 возможностей, 7 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров и 0 подтверждённых поступлений.
+- Учёт на 30 ноября после поздней проверки: 10 возможностей, 8 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров и 0 подтверждённых поступлений.
 - Защита dashboard на Hobby: Vercel Authentication бесплатна и может закрыть все deployments проекта, включая Production, но не отдельный URL-путь. Если публичная главная страница должна оставаться открытой, выделить панель в отдельный Vercel-проект с All Deployments или реализовать серверную авторизацию маршрута; парольная защита на Hobby недоступна. [Официальное изменение Vercel](https://vercel.com/changelog/protect-production-deployments-for-free-on-every-plan).
+
+
+## Поздняя проверка 30 ноября 2026
+- На русскую главную страницу добавлена ссылка на демонстрационный образец редактирования; отдельно указано, что это не оплаченные клиентские кейсы. Добавлен тест контента страницы: [test/site-content.test.js](test/site-content.test.js).
+- GitHub Actions [run #137](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46379195767) на HEAD `7c70069c86bd94f163325103d6df3ebd28715bc6` завершился успешно: Node 24, 27 тестов, 27 pass, 0 fail.
+- Vercel API повторно вернул 0 проектов и 0 deployments; `linkedProjects` и `originConnections` пусты. GitHub Vercel check имеет state success, но прямой `get_deployment` и `get_project` вернули 404. Production URL не подтверждён.
+- Дополнительная проверка вакансий и интеграций: [late-check 30 November](leads/2026-11-30-late-check.md). Учёт обновлён до 10 условных возможностей и 8 черновиков; заявок и подтверждённых поступлений по-прежнему 0.
+- Живой Telegram webhook не проверен; `catch` всё ещё возвращает HTTP 200 при сбое Telegram. Dashboard остаётся без авторизации и хранит записи только в localStorage.
