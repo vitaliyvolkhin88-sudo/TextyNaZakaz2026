@@ -9,7 +9,7 @@
 
 ## Проверка CI
 
-GitHub Actions run [#124](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46375300635) на HEAD `7c7dff630b126db62bb9c0265c3b2c6aa074c701` завершился успешно 30 ноября 2026 в 07:38 UTC:
+Последний GitHub Actions run [#128](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46375641067) на HEAD `3f1707b3a7082cc63d819db509e7e1f162ae7249` завершился успешно 30 ноября 2026 в 07:41 UTC:
 
 - `npm test`: 24 теста, 24 прошли, 0 ошибок, 0 пропущено.
 - Проверка наличия `index.html`, `index-en.html` и `dashboard.html` прошла.
@@ -26,6 +26,8 @@ GitHub Actions run [#124](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2
 - Команда `TextyNaZakaz2026`, slug `texty-na-zakaz2026`, обнаружена.
 - Проверка `list_projects` вернула 0 проектов.
 - Проверка `list_deployments` вернула 0 развёртываний.
+- `get_git_deployment_context` вернул пустые `linkedProjects` и `originConnections`.
+- GitHub показывает Vercel check со статусом success, но ID из его target URL при прямом `get_deployment` вернул 404. Поэтому check не является подтверждением существующего Production-развёртывания.
 - Production URL не подтверждён.
 - В этом запуске повторное создание проекта не запускалось: предыдущие попытки через подключение завершались 403. Следующий безопасный путь — ручной импорт репозитория в панели Vercel: https://vercel.com/new/import.
 - После импорта владелец должен самостоятельно добавить `BOT_TOKEN`, `WEBHOOK_SECRET`, `ADMIN_CHAT_ID` в защищённые переменные проекта. Значения не передавать в чат.
