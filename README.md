@@ -89,8 +89,8 @@ Webhook нужно установить запросом к Telegram Bot API set
 ## Проверка 30 ноября 2026 — актуальное дополнение
 
 - Добавлен `.gitignore` для локальных `.env*`, `.vercel/`, зависимостей, сборок и файлов приватных ключей; добавлен `test/secrets-hygiene.test.js` для базовой проверки распространённых шаблонов секретов и чтения Telegram-настроек из переменных окружения.
-- GitHub Actions [run #124](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46375300635) на HEAD `7c7dff630b126db62bb9c0265c3b2c6aa074c701` прошёл: 24 теста, 24 pass, 0 fail.
-- Последняя проверка Vercel: команда найдена, `list_projects` = 0, `list_deployments` = 0. Production URL не подтверждён; следующий шаг — ручной импорт репозитория в https://vercel.com/new/import.
+- Последний GitHub Actions [run #128](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46375641067) на HEAD `3f1707b3a7082cc63d819db509e7e1f162ae7249` прошёл: 24 теста, 24 pass, 0 fail.
+- Последняя проверка Vercel: команда найдена, `list_projects` = 0, `list_deployments` = 0, `linkedProjects` = пусто, `originConnections` = пусто. ID из GitHub Vercel check при прямом `get_deployment` вернул 404; этот check не подтверждает Production. Следующий шаг — ручной импорт репозитория в https://vercel.com/new/import.
 - `dashboard.html` по-прежнему без авторизации; не публиковать панель без Deployment Protection или серверной защиты.
 - Telegram webhook по-прежнему не проверен вживую; catch возвращает HTTP 200 после ошибки. Исправлять retry-поведение только после постоянного хранилища и идемпотентности `update_id`.
 - [Проверка интеграций и рисков от 30 ноября](leads/2026-11-30-verification-update.md).
