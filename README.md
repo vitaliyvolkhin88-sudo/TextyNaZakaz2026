@@ -101,7 +101,7 @@ Webhook нужно установить запросом к Telegram Bot API set
 
 ## Поздняя проверка 30 ноября 2026
 - На русскую главную страницу добавлена ссылка на демонстрационный образец редактирования; отдельно указано, что это не оплаченные клиентские кейсы. Добавлен тест контента страницы: [test/site-content.test.js](test/site-content.test.js).
-- GitHub Actions [run #137](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46379195767) на HEAD `7c70069c86bd94f163325103d6df3ebd28715bc6` завершился успешно: Node 24, 27 тестов, 27 pass, 0 fail.
+- GitHub Actions [run #141](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46379578640) на актуальном HEAD `2415c4a1468337f73c4711a39dbeb470ceb2a9a6` завершился успешно: Node 24, 27 тестов, 27 pass, 0 fail.
 - Vercel API повторно вернул 0 проектов и 0 deployments; `linkedProjects` и `originConnections` пусты. GitHub Vercel check имеет state success, но прямой `get_deployment` и `get_project` вернули 404. Production URL не подтверждён.
 - Дополнительная проверка вакансий и интеграций: [late-check 30 November](leads/2026-11-30-late-check.md). Учёт обновлён до 10 условных возможностей и 8 черновиков; заявок и подтверждённых поступлений по-прежнему 0.
 - Живой Telegram webhook не проверен; `catch` всё ещё возвращает HTTP 200 при сбое Telegram. Dashboard остаётся без авторизации и хранит записи только в localStorage.
