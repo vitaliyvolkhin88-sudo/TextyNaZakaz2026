@@ -51,8 +51,10 @@
 **Ограничение:** записи панели сохраняются только в локальном хранилище браузера на одном устройстве. Это не общая база, не резервная копия и не синхронизация с Telegram. Не заносите туда пароли, платёжные реквизиты или другие секреты.
 **Защита панели:** noindex/nofollow не является авторизацией. В самом dashboard.html нет пароля; до Production нужно включить Vercel Deployment Protection или серверную авторизацию. Не хранить в панели конфиденциальные данные.
 
-## Настройка Vercel
-Добавить переменные окружения для Production (и Preview при необходимости):
+## Настройка Vercel (только Pro для коммерческого Production)
+**Важно:** Vercel Hobby разрешён только для личного/некоммерческого использования. TextyNaZakaz рекламирует платные услуги и принимает коммерческие заявки, поэтому не публиковать коммерческий Production на Hobby. Для Vercel нужен Pro (от $20/мес. до налогов и дополнительного usage) либо другой хостинг, чьи условия разрешают коммерческие проекты.
+
+Добавить переменные окружения для Production (и Preview при необходимости) только после выбора подходящего плана:
 - BOT_TOKEN — токен Telegram-бота от BotFather.
 - WEBHOOK_SECRET — случайная секретная строка (1–256 символов) для проверки заголовка Telegram webhook.
 - ADMIN_CHAT_ID — числовой chat ID администратора или ID закрытой группы, куда пересылать заявки.
@@ -68,7 +70,7 @@ Webhook нужно установить запросом к Telegram Bot API set
 - Хранилище заказов и онлайн-оплата пока не подключены; не сообщать клиенту, что заявка принята, если пересылка не удалась.
 - Цены на странице — стартовое предложение, окончательную стоимость нужно согласовать до выполнения заказа.
 - В api/webhook.js обработчик ошибок сейчас возвращает HTTP 200 даже при сбое отправки в Telegram. Поэтому Telegram не повторит доставку автоматически. Перед production-запуском нужно подключить постоянное хранилище для идемпотентной обработки update_id, затем настроить корректные ответы при ошибках; без этого простое изменение кода может привести к дублированию уведомлений.
-- Команда Vercel называется TextyNaZakaz2026; фактический slug — `texty-na-zakaz2026` (проверено 29 ноября 2026). Через подключение подтверждены команда и роль участника OWNER; чтение списка проектов и развёртываний сейчас доступно и возвращает 0 записей. Попытка создать проект через POST /v11/projects получила 403 forbidden: у подключения нет права записи, хотя у владельца команды роль OWNER. Production-сайт не подтверждён; требуется одобрить доступ именно для подключения, затем повторить создание проекта.
+- Команда Vercel называется TextyNaZakaz2026; slug — `texty-na-zakaz2026`. Роль владельца OWNER подтверждена. `list_projects` и `list_deployments` возвращают 0; `linkedProjects` и `originConnections` пусты. Создание проекта через подключение ранее вернуло 403, Production не подтверждён. Дополнительное ограничение: Hobby разрешён только для personal/non-commercial use; для коммерческого TextyNaZakaz нужен Vercel Pro либо другой хостинг. Не импортировать коммерческий сайт в Hobby.
 - GitHub Actions workflow `.github/workflows/validate.yml` запускает `npm test` и проверяет наличие главных страниц. Проверки 29 ноября: [run #111](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46212820185) на кодовом HEAD `9070a79bb8316fa4e533ce9fe2b9c25bd9dbf235` подтвердил 21 тест, 21 pass, 0 fail; последующие документационные коммиты также прошли CI в [run #112](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237499107) и [run #113](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237502328). Проверяется наличие `index.html`, `index-en.html` и `dashboard.html`. CI не тестирует Production-сайт и живой Telegram webhook.
 - Telegram не подключён к доступному инструменту проверки в текущем запуске; живой webhook и пересылка заявок не проверены.
 
@@ -90,13 +92,13 @@ Webhook нужно установить запросом к Telegram Bot API set
 
 - Добавлен `.gitignore` для локальных `.env*`, `.vercel/`, зависимостей, сборок и файлов приватных ключей; добавлен `test/secrets-hygiene.test.js` для базовой проверки распространённых шаблонов секретов и чтения Telegram-настроек из переменных окружения.
 - Последний GitHub Actions [run #128](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46375641067) на HEAD `3f1707b3a7082cc63d819db509e7e1f162ae7249` прошёл: 24 теста, 24 pass, 0 fail.
-- Последняя проверка Vercel: команда найдена, `list_projects` = 0, `list_deployments` = 0, `linkedProjects` = пусто, `originConnections` = пусто. ID из GitHub Vercel check при прямом `get_deployment` вернул 404; этот check не подтверждает Production. Следующий шаг — ручной импорт репозитория в https://vercel.com/new/import.
+- Последняя проверка Vercel: команда найдена, `list_projects` = 0, `list_deployments` = 0, `linkedProjects` = пусто, `originConnections` = пусто. ID из GitHub Vercel check при прямом `get_deployment` вернул 404; этот check не подтверждает Production. Не импортировать коммерческий сайт в Hobby. Варианты: Vercel Pro (от $20/мес.) или миграция на Netlify Free с адаптацией webhook под Netlify Functions.
 - `dashboard.html` по-прежнему без авторизации; не публиковать панель без Deployment Protection или серверной защиты.
 - Telegram webhook по-прежнему не проверен вживую; catch возвращает HTTP 200 после ошибки. Исправлять retry-поведение только после постоянного хранилища и идемпотентности `update_id`.
 - [Проверка интеграций и рисков от 30 ноября](leads/2026-11-30-verification-update.md).
 - [Условный черновик отклика на Upwork — Russian localization QA](leads/2026-11-30-upwork-translation-draft.md); не отправлен.
 - Учёт на 30 ноября после поздней проверки: 10 возможностей, 8 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров и 0 подтверждённых поступлений.
-- Защита dashboard на Hobby: Vercel Authentication бесплатна и может закрыть все deployments проекта, включая Production, но не отдельный URL-путь. Если публичная главная страница должна оставаться открытой, выделить панель в отдельный Vercel-проект с All Deployments или реализовать серверную авторизацию маршрута; парольная защита на Hobby недоступна. [Официальное изменение Vercel](https://vercel.com/changelog/protect-production-deployments-for-free-on-every-plan).
+- Защита dashboard на Vercel: Vercel Authentication может закрыть все deployments проекта, включая Production, но не отдельный URL-путь. Для публичной главной и закрытой панели нужны отдельный проект для dashboard или серверная авторизация маршрута. Это не отменяет ограничения коммерческого использования Hobby: для коммерческого сайта нужен Pro. [Vercel Authentication](https://vercel.com/changelog/protect-production-deployments-for-free-on-every-plan).
 
 
 ## Поздняя проверка 30 ноября 2026
@@ -105,3 +107,12 @@ Webhook нужно установить запросом к Telegram Bot API set
 - Vercel API повторно вернул 0 проектов и 0 deployments; `linkedProjects` и `originConnections` пусты. GitHub Vercel check имеет state success, но прямой `get_deployment` и `get_project` вернули 404. Production URL не подтверждён.
 - Дополнительная проверка вакансий и интеграций: [late-check 30 November](leads/2026-11-30-late-check.md). Учёт обновлён до 10 условных возможностей и 8 черновиков; заявок и подтверждённых поступлений по-прежнему 0.
 - Живой Telegram webhook не проверен; `catch` всё ещё возвращает HTTP 200 при сбое Telegram. Dashboard остаётся без авторизации и хранит записи только в localStorage.
+
+
+## Важное решение по хостингу — 30 ноября 2026
+
+- Vercel Fair Use Guidelines и Terms of Service ограничивают Hobby личным/некоммерческим использованием. Реклама платных услуг и приём заказов для финансовой выгоды прямо относятся к коммерческому использованию. Не использовать Vercel Hobby для коммерческого Production. Источники: https://vercel.com/docs/limits/fair-use-guidelines#commercial-usage и https://vercel.com/legal/terms.
+- Vercel Pro стоит от $20 USD/мес. плюс возможные расходы сверх включённого usage; переход на платный план не выполнять без отдельного подтверждения владельца: https://vercel.com/pricing.
+- Netlify официально разрешает коммерческие проекты на Free. Текущий credit-based Free включает 300 credits/month с жёстким лимитом и без автопополнения; production deploy — 15 credits, 10 000 web requests — 2 credits, 1 GB bandwidth — 20 credits, 1 GB-hour functions compute — 10 credits. При исчерпании лимита проект может быть приостановлен. Источники: https://www.netlify.com/blog/introducing-netlify-free-plan/ и https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/.
+- Netlify Free поддерживает Serverless Functions и storage, но существующий `api/webhook.js` написан под Vercel request/response API и требует адаптации в Netlify Function. На Free нет password protection; dashboard нужно вынести в отдельный private project (owner-only) либо реализовать серверную авторизацию. Netlify connector не подключён, миграция не выполнена.
+- Следующий технический выбор: Netlify Free (без подписки, но с лимитом credits и миграцией) либо Vercel Pro (платно, без переписывания текущей функции). До выбора хостинг не менять и секреты никуда не переносить.
