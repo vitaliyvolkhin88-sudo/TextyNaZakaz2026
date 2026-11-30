@@ -76,7 +76,8 @@ https://www.dataannotation.tech/job-board/russian-expert
 
 - Официальная страница указывает до $40/час, удалённый independent-contractor формат и weekly payouts.
 - Требуются native/near-native Russian и уверенный письменный английский; диплом на самой карточке не требуется.
-- Страновая доступность регистрации и фактический доступ к заданиям не указаны. Проверить доступность выплат в фактической стране до прохождения assessment.
+- Важное расхождение внутри официального сайта: страница Russian Specialist в job board говорит «No degree required», а общая русскоязычная страница DataAnnotation требует bachelor’s degree. Не тратить время на assessment и не отправлять документы, пока поддержка не подтвердит, какое требование действует для этого конкретного проекта.
+- Страновая доступность регистрации и фактический доступ к заданиям не указаны. Проверить доступность регистрации и выплат в фактической стране до assessment.
 - «До $40/час» — верхняя ставка карточки, а не гарантия задач, часов или дохода.
 
 ### 4. OpenTrain — Bilingual Expert (Russian): повторное подтверждение
@@ -107,3 +108,12 @@ https://www.opentrain.ai/jobs/russian-bilingual-expert--cmssqk9j3004l04ihhyhfxba
 2. До Production отделить/защитить dashboard.
 3. Подключить постоянное хранилище и идемпотентность, затем исправить retry-поведение webhook.
 4. Из вакансий сначала проверять OpenTrain Russian (если английский действительно B2+) и DataAnnotation (после проверки страны и выплат); OpenTrain German — только при профессиональном немецком. Не отправлять заявки с неподтверждёнными навыками или опытом.
+
+
+## Проверка Upwork на 30 ноября
+
+- [Russian Proofreader and Book Formatter — $380](https://www.upwork.com/freelance-jobs/apply/Russian-Proofreader-and-Book-Formatter_~022126987871475356541/): опубликован около 4 часов назад, 79 500 слов плюс EPUB 3 и print-ready форматирование. Уже 10–15 предложений и одно интервью; у клиента указано $65 total spent и 1 hire. Не рекомендовать без подтверждённого опыта книжной корректуры и профессиональной EPUB/print-вёрстки; scope велик для быстрого первого заработка.
+- [Russian conversion copywriter — $100](https://www.upwork.com/freelance-jobs/apply/Russian-conversion-copywriter-rewrite-key-sales-screens-330-words-fixed-price_~022124538952081844360/): 1 hire, 1 interview, last viewed 4 days ago. Низкая вероятность нового найма; не ставить в приоритет.
+- [Native Russian proofreader — $85](https://www.upwork.com/freelance-jobs/apply/Native-Russian-proofreader-for-language-app-interface-48h_~022124162617420161237/): 50+ предложений, 1 hire, клиент не просматривал карточку 2 недели. Практически закрытый лид.
+- [Russian Literary Editor paid trial — $25](https://www.upwork.com/freelance-jobs/apply/Russian-Literary-Editor-Needed-for-Digital-Magazine_~022117569232691685477/): платная пробная история, но уже 15–20 предложений, 1 hire, 3 интервью; карточку не просматривали 3 недели. Рассматривать только при наличии реальных литературно-редакторских примеров и подтверждения, что заказ ещё открыт.
+- Вывод: новых высоковероятных небольших Upwork-заказов не обнаружено; эти карточки не добавлены к числу квалифицированных лидов в ledger.
