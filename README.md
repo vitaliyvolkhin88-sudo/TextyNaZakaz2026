@@ -77,3 +77,11 @@ Webhook нужно установить запросом к Telegram Bot API set
 - api/webhook.js — Telegram webhook.
 - dashboard-utils.js — проверка ссылок, безопасный экспорт CSV и раздельные итоги по валютам.
 - package.json — метаданные проекта.
+
+## Ежедневный поиск — 30 ноября 2026
+- [Исследование семи возможностей](leads/2026-11-30-research.md)
+- [Шесть подготовленных черновиков откликов](leads/2026-11-30-outreach-drafts.md)
+- [Демонстрация редактирования русских рекламных текстов](portfolio-russian-social-ad-editing-demo.md)
+- Учёт на 30 ноября: 7 возможностей, 6 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплаченных работ и 0 подтверждённых поступлений.
+- GitHub Actions run #115 на HEAD `9d34ba0511fba5061e227d68825860a0b7139aa9` завершился успешно: `npm test` и проверка точек входа сайта прошли. Это не подтверждает работу Production или Telegram webhook.
+- GitHub commit status содержит Vercel `success`, но доступные Vercel API list_projects/list_deployments вернули 0 записей; публичный production URL не подтверждён.
