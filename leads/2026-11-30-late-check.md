@@ -34,13 +34,20 @@
 - `get_git_deployment_context`: `linkedProjects=[]`, `originConnections=[]`.
 - GitHub check с контекстом Vercel показывает `success`, однако его target ID при прямом `get_deployment` возвращает 404; `get_project` по прежнему slug тоже возвращает 404.
 - Следовательно, Vercel check не является подтверждением существующего Production-развёртывания. Новый POST создания проекта не повторялся: прежние попытки давали 403, новых разрешений не появилось.
-- Ручной импорт остаётся следующим безопасным способом: https://vercel.com/new/import.
+- Ручной импорт в Vercel Hobby для коммерческого Production не рекомендован и не должен выполняться. Hobby предназначен только для личного/некоммерческого использования. Варианты: Vercel Pro от $20/мес. либо Netlify Free с адаптацией webhook.
 
 ### Telegram и панель
 - В `api/webhook.js` токен, chat ID администратора и webhook secret читаются из `process.env`; в просмотренном коде секретных значений нет.
 - Проверки webhook используют mock Telegram API; это не живой тест с реальным ботом.
 - Обработчик по-прежнему возвращает HTTP 200 в `catch` после сбоя Telegram. Не менять retry-поведение до постоянного хранилища и идемпотентной обработки `update_id`, иначе возможны дубли после частичного успеха.
 - `dashboard.html` не имеет авторизации; данные сохраняются только в localStorage одного браузера. До публичной публикации нужна отдельная защищённая панель или серверная авторизация.
+
+## Важное решение по хостингу
+
+- Vercel Fair Use Guidelines и Terms of Service ограничивают Hobby личным/некоммерческим использованием. Продвижение платных услуг и приём заказов для финансовой выгоды — коммерческое использование. Не использовать Hobby для Production: https://vercel.com/docs/limits/fair-use-guidelines#commercial-usage и https://vercel.com/legal/terms.
+- Vercel Pro начинается от $20 USD/мес. плюс возможные расходы сверх включённого usage; платный переход без отдельного подтверждения не выполнять: https://vercel.com/pricing.
+- Netlify Free разрешает коммерческие проекты, но текущий credit-based лимит — 300 credits/month с жёсткой остановкой без автопополнения. Production deploy стоит 15 credits; 10 000 web requests — 2 credits; 1 GB bandwidth — 20 credits; 1 GB-hour Functions compute — 10 credits. При исчерпании лимита сайт может быть приостановлен: https://www.netlify.com/blog/introducing-netlify-free-plan/ и https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/.
+- Netlify Free поддерживает Serverless Functions и storage, но текущий `api/webhook.js` нужно адаптировать к Netlify Functions. На Free нет password protection; панель следует вынести в отдельный private project (owner-only) или реализовать серверную авторизацию. Netlify connector не подключён, миграция пока не выполнена.
 
 ## Дополнительные возможности заработка
 
@@ -96,7 +103,7 @@ https://www.opentrain.ai/jobs/russian-bilingual-expert--cmssqk9j3004l04ihhyhfxba
 
 ## Следующий шаг
 
-1. Владелец вручную импортирует репозиторий в Vercel; секретные переменные вводятся только в защищённой панели Vercel.
+1. Выбрать коммерчески допустимый хостинг: Netlify Free (адаптация функции) или Vercel Pro (платно); до выбора ничего не импортировать и не переносить секреты.
 2. До Production отделить/защитить dashboard.
 3. Подключить постоянное хранилище и идемпотентность, затем исправить retry-поведение webhook.
 4. Из вакансий сначала проверять OpenTrain Russian (если английский действительно B2+) и DataAnnotation (после проверки страны и выплат); OpenTrain German — только при профессиональном немецком. Не отправлять заявки с неподтверждёнными навыками или опытом.
