@@ -96,3 +96,4 @@ Webhook нужно установить запросом к Telegram Bot API set
 - [Проверка интеграций и рисков от 30 ноября](leads/2026-11-30-verification-update.md).
 - [Условный черновик отклика на Upwork — Russian localization QA](leads/2026-11-30-upwork-translation-draft.md); не отправлен.
 - Учёт на 30 ноября после дополнения: 8 возможностей, 7 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров и 0 подтверждённых поступлений.
+- Защита dashboard на Hobby: Vercel Authentication бесплатна и может закрыть все deployments проекта, включая Production, но не отдельный URL-путь. Если публичная главная страница должна оставаться открытой, выделить панель в отдельный Vercel-проект с All Deployments или реализовать серверную авторизацию маршрута; парольная защита на Hobby недоступна. [Официальное изменение Vercel](https://vercel.com/changelog/protect-production-deployments-for-free-on-every-plan).
