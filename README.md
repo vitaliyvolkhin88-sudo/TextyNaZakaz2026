@@ -83,5 +83,5 @@ Webhook нужно установить запросом к Telegram Bot API set
 - [Шесть подготовленных черновиков откликов](leads/2026-11-30-outreach-drafts.md)
 - [Демонстрация редактирования русских рекламных текстов](portfolio-russian-social-ad-editing-demo.md)
 - Учёт на 30 ноября: 7 возможностей, 6 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплаченных работ и 0 подтверждённых поступлений.
-- GitHub Actions run #115 на HEAD `9d34ba0511fba5061e227d68825860a0b7139aa9` завершился успешно: `npm test` и проверка точек входа сайта прошли. Это не подтверждает работу Production или Telegram webhook.
+- GitHub Actions run #120 на HEAD `55521ec6cd42ca29e41f0f45fd200da50bd53b57` завершился успешно: `npm test` и проверка точек входа сайта прошли. GitHub commit status также показывает Vercel `success`, но API-списки проектов и развёртываний пусты, поэтому публичный Production URL не подтверждён. CI не проверяет живой Telegram webhook.
 - GitHub commit status содержит Vercel `success`, но доступные Vercel API list_projects/list_deployments вернули 0 записей; публичный production URL не подтверждён.
