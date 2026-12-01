@@ -30,7 +30,8 @@
 
 - [Поиск международных заказов — 1 декабря 2026](leads/2026-12-01-research.md)
 - [Семь условных черновиков откликов — 1 декабря 2026](leads/2026-12-01-outreach-drafts.md)
-- [Проверка GitHub, Vercel и Telegram — 1 декабря 2026](leads/2026-12-01-verification-update.md)
+- [Проверка GitHub, Vercel, Telegram и Netlify — 1 декабря 2026](leads/2026-12-01-verification-update.md)
+- [Подготовка миграции Netlify и ограничения GDPR/региона — 1 декабря 2026](leads/2026-12-01-netlify-migration.md)
 - [Synthetic website localization QA mini-demo](portfolio/website-localization-qa-mini-demo.md)
 - [Учёт лидов, заявок и подтверждённых поступлений (CSV)](leads/ledger.csv)
 
