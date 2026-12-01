@@ -10,14 +10,15 @@ const PUBLIC_FILES = Object.freeze([
   "portfolio-russian-social-ad-editing-demo.md"
 ]);
 
-async function buildSite(outputDirectory = path.join(ROOT, "dist")) {
+async function copyPublicFiles(outputDirectory) {
   const output = path.resolve(outputDirectory);
+  const isRepositoryOrParent = ROOT === output ||
+    ROOT.startsWith(output.endsWith(path.sep) ? output : output + path.sep);
 
-  if (output === ROOT || ROOT.startsWith(output + path.sep)) {
-    throw new Error("Refusing to replace the repository root or one of its parent directories");
+  if (isRepositoryOrParent) {
+    throw new Error("Refusing to write the public build into the repository root or one of its parent directories");
   }
 
-  await fs.rm(output, { recursive: true, force: true });
   await fs.mkdir(output, { recursive: true });
 
   for (const relativePath of PUBLIC_FILES) {
@@ -34,9 +35,16 @@ async function buildSite(outputDirectory = path.join(ROOT, "dist")) {
   return [...PUBLIC_FILES];
 }
 
+async function buildSite() {
+  const output = path.join(ROOT, "dist");
+  await fs.rm(output, { recursive: true, force: true });
+  const files = await copyPublicFiles(output);
+  return { output, files };
+}
+
 if (require.main === module) {
   buildSite()
-    .then((files) => {
+    .then(({ files }) => {
       process.stdout.write("Netlify public site built:\n" + files.map((file) => "- " + file).join("\n") + "\n");
     })
     .catch((error) => {
@@ -45,4 +53,4 @@ if (require.main === module) {
     });
 }
 
-module.exports = { buildSite, PUBLIC_FILES };
+module.exports = { buildSite, copyPublicFiles, PUBLIC_FILES };
