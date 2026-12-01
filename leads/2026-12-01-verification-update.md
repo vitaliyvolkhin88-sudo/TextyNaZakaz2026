@@ -5,7 +5,7 @@
 - Репозиторий: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 - Ветка по умолчанию: main; репозиторий public, не archived и не disabled.
 - Последний commit на момент проверки: [ee8e5015](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/ee8e5015f27f444bef0e6fe3ad985c9e43bb3a53), 30 ноября 2026, 08:16:28 UTC.
-- Последний GitHub Actions run: [#146](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46380277649), completed / success. Шаги npm test и Verify website entry points завершились успешно. Ответ API не показывает число отдельных тестов; число не заявляется.
+- Последний GitHub Actions run после сегодняшних документальных изменений: [#152](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46552136435), completed / success на HEAD d3521d6b3f8e24b4180b9265b36e2d301a36b076. Шаги npm test и Verify website entry points завершились успешно. Ответ API не показывает число отдельных тестов; число не заявляется. Предыдущий run #146 также завершился success.
 - Проверен api/webhook.js: BOT_TOKEN, ADMIN_CHAT_ID и WEBHOOK_SECRET читаются из process.env; в исходнике нет открытых значений секретов.
 - В обработчике остаётся известный риск: catch возвращает HTTP 200 после ошибки Telegram. Не менять retry-поведение без постоянного хранилища и идемпотентной обработки update_id, иначе после частичного успеха возможны дубли.
 
