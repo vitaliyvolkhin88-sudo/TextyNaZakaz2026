@@ -1,0 +1,19 @@
+# Netlify deploys only the curated public site generated in dist/.
+# Private dashboard, lead records, source code and repository notes are excluded.
+[build]
+  command = "npm run build:netlify"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "24"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Keep the existing Telegram webhook URL when moving from Vercel.
+[[redirects]]
+  from = "/api/webhook"
+  to = "/.netlify/functions/telegram-webhook"
+  status = 200
+  force = true
