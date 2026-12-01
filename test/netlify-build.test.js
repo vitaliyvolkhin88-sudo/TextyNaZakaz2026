@@ -4,13 +4,14 @@ const fs = require("node:fs/promises");
 const os = require("node:os");
 const path = require("node:path");
 
-const { buildSite, PUBLIC_FILES } = require("../scripts/build-netlify.js");
+const { copyPublicFiles, PUBLIC_FILES } = require("../scripts/build-netlify.js");
+const ROOT = path.resolve(__dirname, "..");
 
 test("Netlify build publishes only the explicit public allowlist", async () => {
   const output = await fs.mkdtemp(path.join(os.tmpdir(), "texty-netlify-build-"));
 
   try {
-    const copied = await buildSite(output);
+    const copied = await copyPublicFiles(output);
     const published = (await fs.readdir(output)).sort();
 
     assert.deepEqual(copied, [...PUBLIC_FILES]);
@@ -35,4 +36,9 @@ test("Netlify build publishes only the explicit public allowlist", async () => {
   } finally {
     await fs.rm(output, { recursive: true, force: true });
   }
+});
+
+test("Netlify build refuses to write into the repository or a parent directory", async () => {
+  await assert.rejects(copyPublicFiles(ROOT), /repository root/i);
+  await assert.rejects(copyPublicFiles(path.dirname(ROOT)), /repository root/i);
 });
