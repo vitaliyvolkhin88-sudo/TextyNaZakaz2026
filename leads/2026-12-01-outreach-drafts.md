@@ -69,3 +69,18 @@ My language details are: Russian [accurate level]; English reading comprehension
 - Не делать полный бесплатный тест, не платить за регистрацию/активацию, не отправлять пароли и коды.
 - Не передавать банковские реквизиты или документы в обычном сообщении.
 - Ни один из этих текстов не был отправлен.
+
+
+## 8. RWS TrainAI Community — профиль для регистрации (не отправлен)
+
+I am interested in remote, project-based AI data work involving language evaluation, text review, annotation, or search/ad rating.
+
+- Country of residence/work: [insert the actual country only].
+- Languages and levels: [insert only accurate levels].
+- Relevant experience: [describe only real editing, translation, annotation, customer-support, or other relevant work; if none, say so].
+- Equipment: [confirm Windows or macOS computer, stable internet, and Chrome].
+- Availability: [actual weekly availability].
+
+Before accepting a project, please confirm the language pair, country eligibility, task volume, rate per task/hour, quality criteria, payout method, and payment schedule.
+
+RWS states that joining the community is free and that payment details are shared before a specific project begins. This profile is a draft only; it has not been submitted.
