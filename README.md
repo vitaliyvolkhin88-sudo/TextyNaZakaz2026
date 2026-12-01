@@ -28,6 +28,12 @@
 
 ## Поиск заказов и учёт
 
+- [Поиск международных заказов — 1 декабря 2026](leads/2026-12-01-research.md)
+- [Семь условных черновиков откликов — 1 декабря 2026](leads/2026-12-01-outreach-drafts.md)
+- [Проверка GitHub, Vercel и Telegram — 1 декабря 2026](leads/2026-12-01-verification-update.md)
+- [Synthetic website localization QA mini-demo](portfolio/website-localization-qa-mini-demo.md)
+- [Учёт лидов, заявок и подтверждённых поступлений (CSV)](leads/ledger.csv)
+
 - [Учёт лидов, заявок и подтверждённых поступлений (CSV)](leads/ledger.csv)
 
 - [Ежедневный поиск международных заказов — 29 ноября 2026](leads/2026-11-29-research.md)
