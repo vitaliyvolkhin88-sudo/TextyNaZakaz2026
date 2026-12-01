@@ -138,3 +138,12 @@ The repository now includes a Netlify-compatible deployment path without publish
 - The private dashboard is intentionally not published by this build. Keep it local until a separate authenticated admin deployment or server-side access control exists.
 
 Netlify's current Free plan is 300 monthly credits with a hard limit; when exhausted, projects pause until the next billing cycle. Check current usage and commercial terms before launch. The project is not yet live, and no hosting account or paid plan was created by this change.
+
+
+### Дополнительное ограничение Netlify Free — персональные данные
+
+- Netlify публикует, что Free можно использовать для коммерческих проектов, но это не даёт SLA: Free-tier site может быть приостановлен/удалён, а 300 credits/month — жёсткий лимит.
+- Netlify Functions по умолчанию исполняются в Ohio (`cmh`). Выбор Frankfurt (`fra`) для Functions доступен только на Pro/Enterprise.
+- Telegram webhook обрабатывает имя, username, chat ID и текст заявки. До включения webhook нужно проверить DPA и механизм международной передачи данных по GDPR. Если требуется гарантированная EU data residency, не включать webhook на Netlify Free.
+- До отдельной проверки можно использовать Netlify только для статической публичной страницы; webhook оставить выключенным. Панель управления и внутренние лиды в public build не входят.
+- Подробности: [Netlify migration / GDPR checklist](leads/2026-12-01-netlify-migration.md).
