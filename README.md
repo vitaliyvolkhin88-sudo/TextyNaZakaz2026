@@ -122,3 +122,18 @@ Webhook нужно установить запросом к Telegram Bot API set
 - Netlify официально разрешает коммерческие проекты на Free. Текущий credit-based Free включает 300 credits/month с жёстким лимитом и без автопополнения; production deploy — 15 credits, 10 000 web requests — 2 credits, 1 GB bandwidth — 20 credits, 1 GB-hour functions compute — 10 credits. При исчерпании лимита проект может быть приостановлен. Источники: https://www.netlify.com/blog/introducing-netlify-free-plan/ и https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/.
 - Netlify Free поддерживает Serverless Functions и storage, но существующий `api/webhook.js` написан под Vercel request/response API и требует адаптации в Netlify Function. На Free нет password protection; dashboard нужно вынести в отдельный private project (owner-only) либо реализовать серверную авторизацию. Netlify connector не подключён, миграция не выполнена.
 - Следующий технический выбор: Netlify Free (без подписки, но с лимитом credits и миграцией) либо Vercel Pro (платно, без переписывания текущей функции). До выбора хостинг не менять и секреты никуда не переносить.
+
+## Netlify Free migration prepared — 1 December 2026
+
+The repository now includes a Netlify-compatible deployment path without publishing the private dashboard or internal lead records.
+
+- `netlify.toml` builds with Node.js 24 and routes `/api/webhook` to the Netlify Function.
+- `netlify/functions/telegram-webhook.js` adapts Netlify's event/response format to the existing tested `api/webhook.js` handler. It normalizes header names, rejects unsupported methods, malformed JSON, and request bodies above 256 KiB.
+- `scripts/build-netlify.js` copies only an explicit public allowlist into `dist/`: `index.html`, `index-en.html`, and the Russian social-ad demonstration. It deliberately excludes `dashboard.html`, `dashboard-utils.js`, `api/`, `leads/`, tests, and repository notes.
+- `npm run build:netlify` creates the curated public directory. `npm test` checks the adapter, build allowlist, and existing webhook/dashboard logic.
+- The adapter does not add persistent storage or Telegram update idempotency. The existing webhook still catches Telegram API failures and returns HTTP 200; do not treat this as production-safe order storage.
+- The Netlify site has not been created or deployed. The owner must connect the GitHub repository, select the correct site/team, and set `BOT_TOKEN`, `WEBHOOK_SECRET`, and `ADMIN_CHAT_ID` in Netlify's protected environment-variable settings. Never send these values in chat.
+- After deployment, set Telegram's webhook to `https://<netlify-domain>/api/webhook` using the same secret token. Verify /start, /privacy, and an actual test request before advertising order intake.
+- The private dashboard is intentionally not published by this build. Keep it local until a separate authenticated admin deployment or server-side access control exists.
+
+Netlify's current Free plan is 300 monthly credits with a hard limit; when exhausted, projects pause until the next billing cycle. Check current usage and commercial terms before launch. The project is not yet live, and no hosting account or paid plan was created by this change.
