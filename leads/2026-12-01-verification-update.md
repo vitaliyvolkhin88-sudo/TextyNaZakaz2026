@@ -38,3 +38,38 @@
 - Добавлен ежедневный research report, отдельный файл черновиков и synthetic localization QA demo.
 - Добавлена запись в CSV ledger.
 - Изменения кода webhook, production-настроек и секретов не выполнялись.
+
+
+## Дополнительная техническая проверка — 1 декабря 2026
+
+### GitHub / Netlify migration
+
+Подготовлен и сохранён в репозитории путь миграции на Netlify:
+
+- `netlify.toml`: build command `npm run build:netlify`, public output `dist/`, functions directory `netlify/functions`, Node.js 24 и rewrite `/api/webhook` на Netlify Function.
+- `netlify/functions/telegram-webhook.js`: адаптер формата Netlify event/response к существующему `api/webhook.js`; нормализует заголовки, ограничивает body 256 KiB, отклоняет malformed JSON и методы кроме GET/POST.
+- `scripts/build-netlify.js`: формирует allowlist только из `index.html`, `index-en.html` и демонстрационного Markdown-файла.
+- Публичная сборка намеренно не содержит `dashboard.html`, `dashboard-utils.js`, `api/`, `leads/`, тесты и README.
+- Добавлены 8 тестов для адаптера, сборки и защиты пути; workflow теперь выполняет `npm run build:netlify` и проверяет отсутствие приватных файлов в dist.
+- Проверка содержимого GitHub подтвердила, что файлы и workflow сохранены. Доступный GitHub connector в этом запуске не показывает список push workflow runs; commit status показывает только Vercel check, поэтому новый CI run нельзя честно объявить успешным до появления результата GitHub Actions.
+
+### Vercel
+
+- `get_git_deployment_context`: команда `texty-na-zakaz2026`, team ID `team_sx2uuXdbn0gR50qGCAZZ8E1Z`, plan Hobby, `linkedProjects=[]`, `originConnections=[]`.
+- `open_deployments` для репозитория ответил: нет связанного Vercel project и нет preview deployment.
+- Не создавать коммерческий Production на Vercel Hobby; Pro требует платного решения. Создание проекта не выполнялось.
+
+### Netlify — юридические и эксплуатационные ограничения
+
+- Netlify официально разрешает коммерческие проекты на Free в опубликованном описании Free plan: https://www.netlify.com/blog/introducing-netlify-free-plan/
+- Текущий Free credit plan: 300 credits/month, hard limit; production deploy 15 credits, bandwidth 20 credits/GB, web requests 2 credits/10,000, compute 10 credits/GB-hour. При превышении лимита сайты приостанавливаются до следующего цикла; SLA на Free нет.
+- Netlify Functions по умолчанию работают в Ohio (`cmh`). Выбор EU Frankfurt (`fra`) для Functions доступен только на Pro/Enterprise: https://docs.netlify.com/build/functions/configuration/
+- Поэтому до включения Telegram webhook нужно проверить DPA/transfer safeguards и GDPR-основание для передачи персональных данных в США. Если требуется гарантированная EU data residency, Netlify Free не подходит для webhook; можно использовать Free только для статической публичной страницы без приёма заявок либо выбрать хостинг с подходящей EU-региональной конфигурацией.
+- Netlify AUP запрещает использовать Functions/Blobs/Database для сбора или обработки платёжных карточных данных; карточные платежи должны проходить на PCI DSS hosted payment page, если они появятся.
+- Ни аккаунт Netlify, ни сайт, ни deploy не созданы. В текущем наборе подключений нет Netlify action. Нужен вход владельца в Netlify и ручное связывание GitHub; секреты вводить только в защищённых настройках Netlify.
+
+### Telegram / dashboard
+
+- Реальный webhook не проверен.
+- В существующем `api/webhook.js` catch всё ещё возвращает HTTP 200 после ошибки Telegram. Не включать боевой приём заявок до постоянного хранилища и идемпотентности `update_id`.
+- Dashboard не публикуется Netlify allowlist build; это защищает его от случайного публичного размещения. Сам dashboard по-прежнему локальный и без авторизации.
