@@ -22,7 +22,7 @@ function listTextFiles(directory) {
 
 test("local secrets, Vercel metadata, and generated files are ignored", () => {
   const ignore = fs.readFileSync(path.join(root, ".gitignore"), "utf8").split(/\r?\n/);
-  for (const requiredRule of [".env", ".env.*", "!.env.example", ".vercel/", "node_modules/"]) {
+  for (const requiredRule of [".env", ".env.*", "!.env.example", ".vercel/", ".netlify/", "node_modules/", "dist/"]) {
     assert.ok(ignore.includes(requiredRule), `Missing .gitignore rule: ${requiredRule}`);
   }
 });
