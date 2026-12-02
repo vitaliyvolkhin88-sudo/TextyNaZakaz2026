@@ -147,3 +147,14 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - Telegram webhook обрабатывает имя, username, chat ID и текст заявки. До включения webhook нужно проверить DPA и механизм международной передачи данных по GDPR. Если требуется гарантированная EU data residency, не включать webhook на Netlify Free.
 - До отдельной проверки можно использовать Netlify только для статической публичной страницы; webhook оставить выключенным. Панель управления и внутренние лиды в public build не входят.
 - Подробности: [Netlify migration / GDPR checklist](leads/2026-12-01-netlify-migration.md).
+
+## Ежедневный поиск — 2 декабря 2026
+- [Исследование восьми международных возможностей](leads/2026-12-02-research.md)
+- [Восемь персональных черновиков откликов](leads/2026-12-02-outreach-drafts.md)
+- [Synthetic AI-agent task evaluation demo](portfolio/ai-agent-task-evaluation-demo.md)
+- Учёт на 2 декабря: 8 возможностей, 8 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплаченных работ и 0 подтверждённых поступлений.
+- Последний подтверждённый GitHub Actions run на момент проверки до сегодняшних документационных коммитов: [run #173](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46603746281), completed / success на commit `bddea63a99b32c657813aabedff9c94282e92f09`. Новые markdown/CSV-коммиты запускают CI повторно; их итог нужно проверить отдельно.
+- Vercel team `texty-na-zakaz2026`: `list_projects` = 0, `list_deployments` = 0 на 2 декабря. Production не подтверждён.
+- Telegram: исходный код читает токены только из environment variables; живой webhook и пересылка заявок в этом запуске не проверены. Известный catch всё ещё возвращает HTTP 200 после ошибки Telegram; не менять retry-поведение без постоянного хранилища и идемпотентности.
+- Панель `dashboard.html` остаётся локальной (localStorage) и без авторизации; не публиковать её открыто. Публичный Netlify build намеренно исключает dashboard, leads и API.
+- Не использовать Vercel Hobby для коммерческого production; README описывает ограничения и подготовленный Netlify migration path. Не создавать платный ресурс без отдельного подтверждения.
