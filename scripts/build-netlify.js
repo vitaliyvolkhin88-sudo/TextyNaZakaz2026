@@ -10,10 +10,11 @@ const PUBLIC_FILES = Object.freeze([
   "portfolio-russian-social-ad-editing-demo.md"
 ]);
 
-async function copyPublicFiles(outputDirectory) {
+async function copyPublicFiles(outputDirectory, sourceRoot = ROOT) {
+  const root = await fs.realpath(path.resolve(sourceRoot));
   const output = path.resolve(outputDirectory);
-  const isRepositoryOrParent = ROOT === output ||
-    ROOT.startsWith(output.endsWith(path.sep) ? output : output + path.sep);
+  const isRepositoryOrParent = root === output ||
+    root.startsWith(output.endsWith(path.sep) ? output : output + path.sep);
 
   if (isRepositoryOrParent) {
     throw new Error("Refusing to write the public build into the repository root or one of its parent directories");
@@ -22,14 +23,24 @@ async function copyPublicFiles(outputDirectory) {
   await fs.mkdir(output, { recursive: true });
 
   for (const relativePath of PUBLIC_FILES) {
-    const source = path.resolve(ROOT, relativePath);
-    if (!source.startsWith(ROOT + path.sep)) {
+    const source = path.resolve(root, relativePath);
+    if (!source.startsWith(root + path.sep)) {
       throw new Error("Public file path escaped the repository root");
+    }
+
+    const metadata = await fs.lstat(source);
+    if (metadata.isSymbolicLink() || !metadata.isFile()) {
+      throw new Error("Refusing to publish a non-regular file or symbolic link: " + relativePath);
+    }
+
+    const realSource = await fs.realpath(source);
+    if (!realSource.startsWith(root + path.sep)) {
+      throw new Error("Public source resolved outside the repository root");
     }
 
     const destination = path.join(output, relativePath);
     await fs.mkdir(path.dirname(destination), { recursive: true });
-    await fs.copyFile(source, destination);
+    await fs.copyFile(realSource, destination);
   }
 
   return [...PUBLIC_FILES];
