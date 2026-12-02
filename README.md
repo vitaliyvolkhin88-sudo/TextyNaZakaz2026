@@ -158,3 +158,4 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - Telegram: исходный код читает токены только из environment variables; живой webhook и пересылка заявок в этом запуске не проверены. Известный catch всё ещё возвращает HTTP 200 после ошибки Telegram; не менять retry-поведение без постоянного хранилища и идемпотентности.
 - Панель `dashboard.html` остаётся локальной (localStorage) и без авторизации; не публиковать её открыто. Публичный Netlify build намеренно исключает dashboard, leads и API.
 - Не использовать Vercel Hobby для коммерческого production; README описывает ограничения и подготовленный Netlify migration path. Не создавать платный ресурс без отдельного подтверждения.
+- [Проверка GitHub, Vercel, Telegram и панели — 2 декабря 2026](leads/2026-12-02-verification-update.md)
