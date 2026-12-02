@@ -42,3 +42,30 @@ test("Netlify build refuses to write into the repository or a parent directory",
   await assert.rejects(copyPublicFiles(ROOT), /repository root/i);
   await assert.rejects(copyPublicFiles(path.dirname(ROOT)), /repository root/i);
 });
+
+test("Netlify build refuses symbolic links in the public allowlist", async () => {
+  const temporaryRoot = await fs.mkdtemp(path.join(os.tmpdir(), "texty-netlify-symlink-"));
+  const sourceRoot = path.join(temporaryRoot, "source");
+  const output = path.join(temporaryRoot, "dist");
+  const privateFile = path.join(temporaryRoot, "private-not-for-publication.txt");
+
+  try {
+    await fs.mkdir(sourceRoot, { recursive: true });
+    await fs.writeFile(privateFile, "private fixture");
+    for (const relativePath of PUBLIC_FILES.slice(1)) {
+      const target = path.join(sourceRoot, relativePath);
+      await fs.mkdir(path.dirname(target), { recursive: true });
+      await fs.writeFile(target, "public fixture");
+    }
+
+    await fs.symlink(privateFile, path.join(sourceRoot, PUBLIC_FILES[0]));
+
+    await assert.rejects(
+      copyPublicFiles(output, sourceRoot),
+      /symbolic link/i
+    );
+    await assert.rejects(fs.access(path.join(output, PUBLIC_FILES[0])));
+  } finally {
+    await fs.rm(temporaryRoot, { recursive: true, force: true });
+  }
+});
