@@ -7,6 +7,7 @@
 - Подключение GitHub имеет права admin/maintain/push на этот репозиторий.
 - Последний commit на момент проверки: caaf11f2e65a0a5d0004b8ce65a4f1a1e9f31bf8 — “Update December 2 lead and draft counts”.
 - Для этого commit GitHub Actions run 46831645563 завершился completed/success.
+- После обновлений 3 декабря commit f8e822fc7560a89dfcba85f148de1449cc31d59e прошёл GitHub Actions run #47016189580: `npm test`, проверка entry points, curated Netlify build и исключение dashboard/leads/api/README из публичной сборки завершились success.
 - GitHub combined status содержит context “Vercel: success”, но это само по себе не доказывает наличие доступного Production deployment.
 
 ## Vercel
