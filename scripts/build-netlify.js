@@ -7,7 +7,8 @@ const ROOT = path.resolve(__dirname, "..");
 const PUBLIC_FILES = Object.freeze([
   "index.html",
   "index-en.html",
-  "portfolio-russian-social-ad-editing-demo.md"
+  "portfolio-russian-social-ad-editing-demo.md",
+  "portfolio-ai-platform-copy-demo-en.md"
 ]);
 
 async function copyPublicFiles(outputDirectory, sourceRoot = ROOT) {
