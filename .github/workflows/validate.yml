@@ -25,4 +25,4 @@ jobs:
       - name: Build curated Netlify site
         run: npm run build:netlify
       - name: Verify public build excludes private files
-        run: test -f dist/index.html && test -f dist/index-en.html && test -f dist/portfolio-russian-social-ad-editing-demo.md && test ! -e dist/dashboard.html && test ! -e dist/leads && test ! -e dist/api && test ! -e dist/README.md
+        run: test -f dist/index.html && test -f dist/index-en.html && test -f dist/portfolio-russian-social-ad-editing-demo.md && test -f dist/portfolio-ai-platform-copy-demo-en.md && test ! -e dist/dashboard.html && test ! -e dist/leads && test ! -e dist/api && test ! -e dist/README.md
