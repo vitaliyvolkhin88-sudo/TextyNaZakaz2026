@@ -3,7 +3,9 @@ const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
 
-const html = fs.readFileSync(path.join(__dirname, "..", "index.html"), "utf8");
+const root = path.resolve(__dirname, "..");
+const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
+const htmlEn = fs.readFileSync(path.join(root, "index-en.html"), "utf8");
 
 test("Russian landing page offers Telegram, prices, and a writing sample", () => {
   assert.match(html, /https:\/\/t\.me\/TextyNaZakaz2026Bot/);
@@ -19,4 +21,10 @@ test("Russian landing page keeps the published starting prices visible", () => {
   assert.match(html, /от 300 ₽/);
   assert.match(html, /от 500 ₽/);
   assert.match(html, /от 700 ₽/);
+});
+
+test("English landing page links to an existing English portfolio sample", () => {
+  const sample = "portfolio-ai-platform-copy-demo-en.md";
+  assert.match(htmlEn, new RegExp(sample.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+  assert.ok(fs.statSync(path.join(root, sample)).isFile());
 });
