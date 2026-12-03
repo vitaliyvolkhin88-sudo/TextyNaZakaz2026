@@ -4,6 +4,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 
 const root = path.resolve(__dirname, "..");
+const { PUBLIC_FILES } = require("../scripts/build-netlify.js");
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const htmlEn = fs.readFileSync(path.join(root, "index-en.html"), "utf8");
 
@@ -23,8 +24,9 @@ test("Russian landing page keeps the published starting prices visible", () => {
   assert.match(html, /от 700 ₽/);
 });
 
-test("English landing page links to an existing English portfolio sample", () => {
+test("English landing page links to an existing sample included in the public build", () => {
   const sample = "portfolio-ai-platform-copy-demo-en.md";
-  assert.match(htmlEn, new RegExp(sample.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
+  assert.ok(htmlEn.includes('href="/' + sample + '"'));
   assert.ok(fs.statSync(path.join(root, sample)).isFile());
+  assert.ok(PUBLIC_FILES.includes(sample));
 });
