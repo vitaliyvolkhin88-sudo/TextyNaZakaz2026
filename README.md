@@ -159,3 +159,14 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - Панель `dashboard.html` остаётся локальной (localStorage) и без авторизации; не публиковать её открыто. Публичный Netlify build намеренно исключает dashboard, leads и API.
 - Не использовать Vercel Hobby для коммерческого production; README описывает ограничения и подготовленный Netlify migration path. Не создавать платный ресурс без отдельного подтверждения.
 - [Проверка GitHub, Vercel, Telegram и панели — 2 декабря 2026](leads/2026-12-02-verification-update.md)
+
+## Ежедневный поиск — 3 декабря 2026
+
+- [Исследование восьми возможностей](leads/2026-12-03-research.md)
+- [Восемь условных черновиков предложений](leads/2026-12-03-outreach-drafts.md)
+- [Синтетическая демонстрация проверки русских UI-строк](portfolio/travel-app-ui-lqa-demo-ru.md)
+- [Внутренний checklist аудиозаписи OpenTrain](portfolio/open-train-audio-recording-preflight-ru-en.md)
+- [Проверка GitHub, Vercel, Telegram и панели](leads/2026-12-03-verification-update.md)
+- Учёт на 3 декабря: 8 возможностей, 8 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплаченных работ и 0 подтверждённых поступлений.
+- Важно: список 95 стран в объявлении OpenTrain не равен списку стран выплат; перед записью проверить официальный payout list. Условия Vettedlance по ID, записи интервью, передаче записи потенциальным клиентам и non-circumvention требуют письменного разъяснения. Не передавать ID до этого.
+- Веб-проверка и Vercel API на 3 декабря не подтвердили активный Production deployment; GitHub Vercel status success не считается доказательством работающего сайта.
