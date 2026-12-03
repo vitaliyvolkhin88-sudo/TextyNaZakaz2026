@@ -171,3 +171,13 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - Важно: список 95 стран в объявлении OpenTrain не равен списку стран выплат; перед записью проверить официальный payout list. Условия Vettedlance по ID, записи интервью, передаче записи потенциальным клиентам и non-circumvention требуют письменного разъяснения. Не передавать ID до этого.
 - Веб-проверка и Vercel API на 3 декабря не подтвердили активный Production deployment; GitHub Vercel status success не считается доказательством работающего сайта.
 - GitHub Actions [run #47016189580](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47016189580) завершился успешно после обновлений 3 декабря: `npm test`, проверка точек входа, сборка curated Netlify и исключение приватных файлов прошли. GitHub Vercel status check = success, но Vercel API всё ещё не находит project/deployment; Production не подтверждён.
+
+
+## Дополнительная проверка — 3 декабря 2026
+
+- [Утренний follow-up: исправление английской ссылки, проверка интеграций и новые возможности](leads/2026-12-03-morning-follow-up.md)
+- Исправлена несуществующая ссылка `/portfolio-en.md` на английской странице: теперь используется локальный `/portfolio-ai-platform-copy-demo-en.md`; образец включён в allowlist Netlify build.
+- GitHub Actions [run #201](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47056882904) завершился success: 37 тестов, 37 pass, 0 fail; сборка содержит обе языковые страницы и оба демонстрационных образца, исключает dashboard, leads, api и README.
+- Дополнительно проверены Prolific AI Training Russian/Germany и YPAI Russian Voice Recording. У YPAI подтверждена регистрация Your Personal AI AS в официальном норвежском реестре, но Contributor Terms §9 дают широкую perpetual/irrevocable лицензию на принятые голосовые данные; не записывать голос до прочтения конкретного consent и осознанного принятия прав.
+- Учёт на 3 декабря после дополнительного поиска: 10 возможностей, 8 условных черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплаченных работ и 0 подтверждённых поступлений.
+- Vercel API по-прежнему возвращает 0 проектов и 0 deployments; Netlify site не создан; Telegram live webhook не проверен. CI success не означает Production deployment.
