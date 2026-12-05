@@ -43,8 +43,6 @@
 - [Synthetic website localization QA mini-demo](portfolio/website-localization-qa-mini-demo.md)
 - [Учёт лидов, заявок и подтверждённых поступлений (CSV)](leads/ledger.csv)
 
-- [Учёт лидов, заявок и подтверждённых поступлений (CSV)](leads/ledger.csv)
-
 - [Ежедневный поиск международных заказов — 29 ноября 2026](leads/2026-11-29-research.md)
 - [Проверка интеграций и рисков площадок — 29 ноября 2026](leads/2026-11-29-verification-update.md)
 - [AI platform copywriting demo — FlowDraft (fictional, AI-assisted)](portfolio-ai-platform-copy-demo-en.md)
@@ -79,7 +77,7 @@ https://<домен-проекта>/api/webhook
 
 Webhook нужно установить запросом к Telegram Bot API setWebhook, передав тот же WEBHOOK_SECRET как параметр secret_token. Токен и секрет использовать только в защищённой среде. Не публиковать токен в репозитории и не отправлять его в чат.
 
-## Текущие ограничения — повторно проверено 29 ноября 2026
+## Текущие ограничения — актуализировано 5 декабря 2026
 - Без BOT_TOKEN бот не может отвечать.
 - Без ADMIN_CHAT_ID бот не пересылает заявки и честно сообщает, что приём ещё не подключён.
 - Хранилище заказов и онлайн-оплата пока не подключены; не сообщать клиенту, что заявка принята, если пересылка не удалась.
@@ -88,6 +86,7 @@ Webhook нужно установить запросом к Telegram Bot API set
 - Команда Vercel называется TextyNaZakaz2026; slug — `texty-na-zakaz2026`. Роль владельца OWNER подтверждена. `list_projects` и `list_deployments` возвращают 0; `linkedProjects` и `originConnections` пусты. Создание проекта через подключение ранее вернуло 403, Production не подтверждён. Дополнительное ограничение: Hobby разрешён только для personal/non-commercial use; для коммерческого TextyNaZakaz нужен Vercel Pro либо другой хостинг. Не импортировать коммерческий сайт в Hobby.
 - GitHub Actions workflow `.github/workflows/validate.yml` запускает `npm test` и проверяет наличие главных страниц. Проверки 29 ноября: [run #111](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46212820185) на кодовом HEAD `9070a79bb8316fa4e533ce9fe2b9c25bd9dbf235` подтвердил 21 тест, 21 pass, 0 fail; последующие документационные коммиты также прошли CI в [run #112](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237499107) и [run #113](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237502328). Проверяется наличие `index.html`, `index-en.html` и `dashboard.html`. CI не тестирует Production-сайт и живой Telegram webhook.
 - Telegram не подключён к доступному инструменту проверки в текущем запуске; живой webhook и пересылка заявок не проверены.
+- Повторная проверка 5 декабря: GitHub Actions [run #231](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47494113424) завершился success — 39 тестов, 39 pass, 0 fail; curated Netlify build и исключение внутренних файлов прошли. Vercel API снова вернул 0 проектов и 0 deployments; Netlify site не создан; Telegram live webhook и пересылка заявки не проверены.
 
 ## Локальная структура
 - index.html — посадочная страница.
