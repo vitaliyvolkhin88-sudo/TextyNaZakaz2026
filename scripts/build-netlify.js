@@ -23,6 +23,23 @@ async function copyPublicFiles(outputDirectory, sourceRoot = ROOT) {
 
   await fs.mkdir(output, { recursive: true });
 
+  // Check the resolved destination as well as its lexical path: an output
+  // symlink must not redirect a build into the source tree or its parent.
+  const realOutput = await fs.realpath(output);
+  const realOutputIsRepositoryOrParent = root === realOutput ||
+    root.startsWith(realOutput.endsWith(path.sep) ? realOutput : realOutput + path.sep);
+
+  if (realOutputIsRepositoryOrParent) {
+    throw new Error("Refusing to write the public build into the repository root or one of its parent directories");
+  }
+
+  // The only permitted destination inside the source tree is the dedicated
+  // dist directory used by buildSite().
+  const expectedBuildOutput = path.join(root, "dist");
+  if (realOutput.startsWith(root + path.sep) && realOutput !== expectedBuildOutput) {
+    throw new Error("Refusing to write the public build inside the source tree outside dist");
+  }
+
   for (const relativePath of PUBLIC_FILES) {
     const source = path.resolve(root, relativePath);
     if (!source.startsWith(root + path.sep)) {
@@ -39,7 +56,7 @@ async function copyPublicFiles(outputDirectory, sourceRoot = ROOT) {
       throw new Error("Public source resolved outside the repository root");
     }
 
-    const destination = path.join(output, relativePath);
+    const destination = path.join(realOutput, relativePath);
     await fs.mkdir(path.dirname(destination), { recursive: true });
     await fs.copyFile(realSource, destination);
   }
