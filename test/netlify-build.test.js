@@ -43,6 +43,49 @@ test("Netlify build refuses to write into the repository or a parent directory",
   await assert.rejects(copyPublicFiles(path.dirname(ROOT)), /repository root/i);
 });
 
+test("Netlify build refuses output symlinks that resolve to the source root or its parent", async () => {
+  const temporaryRoot = await fs.mkdtemp(path.join(os.tmpdir(), "texty-netlify-output-link-"));
+  const sourceRoot = path.join(temporaryRoot, "source");
+  const linkToSource = path.join(temporaryRoot, "output-source-link");
+  const linkToParent = path.join(temporaryRoot, "output-parent-link");
+
+  try {
+    await fs.mkdir(sourceRoot, { recursive: true });
+    await fs.symlink(sourceRoot, linkToSource, "dir");
+    await fs.symlink(temporaryRoot, linkToParent, "dir");
+
+    await assert.rejects(
+      copyPublicFiles(linkToSource, sourceRoot),
+      /repository root/i
+    );
+    await assert.rejects(
+      copyPublicFiles(linkToParent, sourceRoot),
+      /repository root/i
+    );
+    await assert.rejects(fs.readdir(sourceRoot).then(() => false, () => true).then((empty) => {
+      assert.equal(empty, false);
+    }));
+  } finally {
+    await fs.rm(temporaryRoot, { recursive: true, force: true });
+  }
+});
+
+test("Netlify build refuses to write inside the source tree outside dist", async () => {
+  const temporaryRoot = await fs.mkdtemp(path.join(os.tmpdir(), "texty-netlify-nested-output-"));
+  const sourceRoot = path.join(temporaryRoot, "source");
+  const nestedOutput = path.join(sourceRoot, "portfolio");
+
+  try {
+    await fs.mkdir(sourceRoot, { recursive: true });
+    await assert.rejects(
+      copyPublicFiles(nestedOutput, sourceRoot),
+      /outside dist/i
+    );
+  } finally {
+    await fs.rm(temporaryRoot, { recursive: true, force: true });
+  }
+});
+
 test("Netlify build refuses symbolic links in the public allowlist", async () => {
   const temporaryRoot = await fs.mkdtemp(path.join(os.tmpdir(), "texty-netlify-symlink-"));
   const sourceRoot = path.join(temporaryRoot, "source");
