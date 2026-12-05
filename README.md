@@ -201,3 +201,18 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - Учёт на 4 декабря после follow-up: 10 возможностей (8 исходных + 2 немецкоязычные AI-evaluation роли), 8 условных черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплаченных работ и 0 подтверждённых поступлений.
 - Vercel team остаётся на Hobby: 0 проектов и 0 deployments. Hobby нельзя использовать для коммерческого Production; платный Pro не включался. Netlify Free разрешает коммерческое использование, но site не создан, а Telegram webhook не включён.
 - Живой Telegram webhook не проверен. Не включать приём заявок до подключения постоянного хранилища, идемпотентности update_id, проверки GDPR/региона выполнения и тестовой заявки.
+
+
+## Ежедневный поиск — 5 декабря 2026
+
+- [Исследование восьми международных и условных возможностей](leads/2026-12-05-research.md)
+- [Восемь персональных черновиков — не отправлены](leads/2026-12-05-outreach-drafts.md)
+- [Демонстрационный раздел о SMS-фишинге с источниками NCSC](portfolio/cybersecurity-phishing-section-demo-2026-12-05.md) — учебный AI-assisted образец, не клиентская работа и не подтверждение профессиональной квалификации по кибербезопасности.
+- [Техническая проверка GitHub, Vercel и Telegram](leads/2026-12-05-verification-update.md)
+- Учёт на 5 декабря: 8 возможностей, 8 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплачиваемых работ и 0 подтверждённых поступлений.
+- Наиболее практичные варианты: OpenTrain audio $50 за принятую запись (95 стран задания; Германия присутствует и в списке выплат), Prolific Russian AI Training до $18/ч (региональная вакансия Germany, PayPal only, записываемые видеоразговоры), Productive Playhouse $15/ч (C2 Russian, strong English, batch work) и Connect lead-magnet bot (10–25 тыс. ₽ — только оценка Connect AI).
+- Freelance.ru #16379 требует осторожности: безопасная сделка и выплата требуют карты российского банка. Не подходит без такой собственной карты; чужие карты не использовать.
+- Две свежие Connect-задачи по разработке простых Telegram-ботов на момент проверки уже закрылись.
+- Vercel team Hobby: 0 linked projects и 0 deployments; старый hostname вернул 404 not_found. Production не подтверждён.
+- GitHub Actions [run #47288059124](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47288059124) завершился success: проверка синтаксиса webhook, проверка website entry points, сборка curated Netlify и исключение приватных файлов прошли.
+- Telegram live webhook, /start и пересылка заявки не проверены. В webhook остаётся риск: catch возвращает HTTP 200 после ошибки Telegram; без durable storage и idempotency менять retry-поведение небезопасно.
