@@ -62,9 +62,7 @@ test("Netlify build refuses output symlinks that resolve to the source root or i
       copyPublicFiles(linkToParent, sourceRoot),
       /repository root/i
     );
-    await assert.rejects(fs.readdir(sourceRoot).then(() => false, () => true).then((empty) => {
-      assert.equal(empty, false);
-    }));
+    assert.deepEqual(await fs.readdir(sourceRoot), []);
   } finally {
     await fs.rm(temporaryRoot, { recursive: true, force: true });
   }
