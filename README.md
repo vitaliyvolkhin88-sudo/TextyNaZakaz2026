@@ -208,8 +208,9 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - [Восемь персональных черновиков — не отправлены](leads/2026-12-05-outreach-drafts.md)
 - [Демонстрационный раздел о SMS-фишинге с источниками NCSC](portfolio/cybersecurity-phishing-section-demo-2026-12-05.md) — учебный AI-assisted образец, не клиентская работа и не подтверждение профессиональной квалификации по кибербезопасности.
 - [Техническая проверка GitHub, Vercel и Telegram](leads/2026-12-05-verification-update.md)
-- Учёт на 5 декабря: 8 возможностей, 8 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплачиваемых работ и 0 подтверждённых поступлений.
+- Учёт на 5 декабря: 11 возможностей, 8 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплачиваемых работ и 0 подтверждённых поступлений.
 - Наиболее практичные варианты: OpenTrain audio $50 за принятую запись (95 стран задания; Германия присутствует и в списке выплат), Prolific Russian AI Training до $18/ч (региональная вакансия Germany, PayPal only, записываемые видеоразговоры), Productive Playhouse $15/ч (C2 Russian, strong English, batch work) и Connect lead-magnet bot (10–25 тыс. ₽ — только оценка Connect AI).
+- Дополнительный скрининг добавил CXG English→Russian freelance translator (Remote Germany, $15/ч; требуется сильный английский и желателен переводческий опыт), Turing Russian group-audio (ставка и география не опубликованы) и Sigma AI Russian Data Collection (карточка помечена United States; участие из Германии не подтверждено). Подробности и ограничения — в research-файле.
 - Freelance.ru #16379 требует осторожности: безопасная сделка и выплата требуют карты российского банка. Не подходит без такой собственной карты; чужие карты не использовать.
 - Две свежие Connect-задачи по разработке простых Telegram-ботов на момент проверки уже закрылись.
 - Vercel team Hobby: 0 linked projects и 0 deployments; старый hostname вернул 404 not_found. Production не подтверждён.
