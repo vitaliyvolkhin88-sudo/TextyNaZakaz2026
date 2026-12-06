@@ -1,6 +1,6 @@
 # Персональные черновики откликов — 6 декабря 2026
 
-Подготовлено 8 черновиков по актуальным публичным карточкам. **Ни одно сообщение не отправлено.** Черновики не содержат неподтверждённого опыта, отзывов, клиентских результатов или профессиональных квалификаций. Перед отправкой нужно проверить текущий статус объявления и заполнить только достоверные сведения.
+Подготовлено 9 черновиков по актуальным публичным карточкам. **Ни одно сообщение не отправлено.** Черновики не содержат неподтверждённого опыта, отзывов, клиентских результатов или профессиональных квалификаций. Перед отправкой нужно проверить текущий статус объявления и заполнить только достоверные сведения.
 
 ## 1. Connect — Редактура текстов и юмора на сайте, 2 000 ₽
 
@@ -84,6 +84,20 @@ I am comfortable with natural video conversations in Russian and understand that
 Could you confirm whether the Germany-region intake is still accepting candidates and whether any additional language assessment is required before paid tasks become available?
 
 **Do not submit unless** the actual residence country is eligible, the participant payment profile is in the user's own name and country, English fluency is genuine, and the user accepts recorded video conversations. Prolific pays participants through Hyperwallet (a PayPal company); verify the current cash-out setup in the official help centre.
+
+
+
+## 9. Upwork — Translation Services for App and Website ($15–30/hour)
+
+Карточка: https://www.upwork.com/freelance-jobs/apply/Translation-Services-for-App-and-Website_~022127835189785069622/
+
+Hello. I am interested in reviewing the Russian text in your app and website. I can check clarity, natural wording, consistency of terminology, spelling, punctuation, and the wording of buttons and short interface messages. I can return a spreadsheet with the source text, current Russian version, suggested revision, and a short reason for each substantive change.
+
+My relevant experience is [describe only verifiable experience]. I can also share a synthetic AI-assisted localization QA example; it is a demonstration, not paid client work: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/blob/main/portfolio-app-localization-qa-demo.md
+
+Could you confirm the approximate word/string count, whether you provide the English source and terminology list, the required turnaround, and whether you prefer hourly work or a capped first milestone?
+
+**Do not submit** unless the user's English comprehension is sufficient to compare the source and Russian text. Keep all communication and payment on Upwork; begin only after the contract is active and the agreed payment protection is in place.
 
 ## Общие правила перед отправкой
 
