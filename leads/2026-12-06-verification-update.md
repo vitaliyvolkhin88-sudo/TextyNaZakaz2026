@@ -5,8 +5,9 @@
 Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 
 - Публичный репозиторий доступен через GitHub connector.
-- Последний подтверждённый commit до сегодняшних записей: `becef30c27b2b441eef420afcb77803d9d1e1bed` — “Add low-priority Kwork watchlist item”, создан 5 декабря 2026.
-- GitHub Actions run #237 для этого commit завершился `success`: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47494464451
+- В этот запуск добавлены исследование 8 возможностей, 8 черновиков, один синтетический образец сайта/лендинга/карточки товара и запись в финансовом журнале.
+- Последний подтверждённый commit: `191a05cb0bf887c6393eee30c47c2d722f669eb5` — “Record December 6 lead and income snapshot”, 6 декабря 2026.
+- GitHub Actions run #242 завершился `success`: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47595577822
 - Workflow проверяет синтаксис webhook, тесты, главные страницы и curated Netlify build; CI не доказывает, что публичный сайт или Telegram webhook работает в production.
 - Проверены README, ledger.csv, api/webhook.js, package.json и .github/workflows/validate.yml.
 
@@ -15,7 +16,7 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 - Team slug: `texty-na-zakaz2026`.
 - `list_projects`: 0 проектов.
 - `list_deployments`: 0 deployments.
-- GitHub commit status содержит Vercel success target, но API не возвращает проект или deployment. Не считать это доказательством доступного production-сайта.
+- GitHub commit status на последнем commit показывает Vercel `success`, но API не возвращает проект или deployment. Не считать это доказательством доступного production-сайта.
 - Платный план не подключался, новые проекты не создавались.
 
 ## Telegram
@@ -41,7 +42,7 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 
 ## Итог
 
-- Техническая проверка GitHub/CI пройдена для commit 5 декабря.
-- Vercel production не подтверждён.
+- GitHub Actions run #242 прошёл успешно после сегодняшних записей.
+- Vercel production не подтверждён, несмотря на отдельный GitHub status check `success`: список проектов и deployments пуст.
 - Telegram live operation не подтверждена.
 - Никакие секреты, платные тарифы, домены или финансовые настройки не менялись.
