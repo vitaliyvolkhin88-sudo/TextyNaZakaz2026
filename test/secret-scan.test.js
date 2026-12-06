@@ -37,7 +37,7 @@ test("does not flag environment lookups or obvious test placeholders", () => {
     'const fixture = "test-token-not-a-real-credential";',
     "WEBHOOK_SECRET is read from the environment.",
     "ADMIN_CHAT_ID is an ordinary configuration name."
-  ].join("\\n");
+  ].join("\n");
 
   assert.deepEqual(findSecretsInText(benign), []);
 });
