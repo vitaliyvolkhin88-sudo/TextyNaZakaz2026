@@ -38,6 +38,9 @@
 
 ## Поиск заказов и учёт
 
+- [Международный поиск заказов и повторная проверка Connect — 6 декабря 2026](leads/2026-12-06-research.md)
+- [Одиннадцать условных черновиков откликов — 6 декабря 2026](leads/2026-12-06-outreach-drafts.md)
+- [Проверка GitHub, Vercel, Netlify, Telegram и secret scan — 6 декабря 2026](leads/2026-12-06-verification-update.md)
 - [Поиск международных заказов — 1 декабря 2026](leads/2026-12-01-research.md)
 - [Семь условных черновиков откликов — 1 декабря 2026](leads/2026-12-01-outreach-drafts.md)
 - [Проверка GitHub, Vercel, Telegram и Netlify — 1 декабря 2026](leads/2026-12-01-verification-update.md)
@@ -89,7 +92,7 @@ Webhook нужно установить запросом к Telegram Bot API set
 - GitHub Actions workflow `.github/workflows/validate.yml` запускает `npm test` и проверяет наличие главных страниц. Проверки 29 ноября: [run #111](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46212820185) на кодовом HEAD `9070a79bb8316fa4e533ce9fe2b9c25bd9dbf235` подтвердил 21 тест, 21 pass, 0 fail; последующие документационные коммиты также прошли CI в [run #112](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237499107) и [run #113](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237502328). Проверяется наличие `index.html`, `index-en.html` и `dashboard.html`. CI не тестирует Production-сайт и живой Telegram webhook.
 - Telegram не подключён к доступному инструменту проверки в текущем запуске; живой webhook и пересылка заявок не проверены.
 - `npm test` теперь включает `scripts/scan-secrets.js`: проверяются только высоконадёжные форматы распространённых Telegram/GitHub/AWS/Google/Slack/Stripe ключей в отслеживаемых текстовых файлах. Это не полная проверка секретов и не сканирование истории Git.
-- Повторная проверка 6 декабря: GitHub Actions [run #255](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47625695574) завершился success — 45 тестов, 45 pass, 0 fail; новый high-confidence secret scan не обнаружил известных форматов токенов/ключей в отслеживаемых текстовых файлах; curated Netlify build и исключение внутренних файлов прошли. Сканер не проверяет историю Git и не обнаруживает все виды секретов. Vercel API вернул 0 проектов и 0 deployments; старый hostname вернул 404; Netlify site не создан; Telegram live webhook и пересылка заявки не проверены.
+- Повторная проверка 6 декабря: GitHub Actions [run #260](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47625918653) завершился success — 45 тестов, 45 pass, 0 fail; новый high-confidence secret scan не обнаружил известных форматов токенов/ключей в отслеживаемых текстовых файлах; curated Netlify build и исключение внутренних файлов прошли. Сканер не проверяет историю Git и не обнаруживает все виды секретов. Vercel API вернул 0 проектов и 0 deployments; старый hostname вернул 404; Netlify site не создан; Telegram live webhook и пересылка заявки не проверены.
 
 ## Локальная структура
 - index.html — посадочная страница.
