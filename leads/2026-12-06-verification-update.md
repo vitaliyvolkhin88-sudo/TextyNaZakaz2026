@@ -5,8 +5,8 @@
 Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 
 - Публичный репозиторий доступен через GitHub connector.
-- Кодовый и документационный HEAD до этой записи: `7380c9c62dbb37b9995a55541e387650415ba6ba`.
-- GitHub Actions [run #260](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47625918653) завершился `success`.
+- Кодовый и документационный HEAD до этой записи: `0ee00413103746afdd5f87a64a9595e14ed9cee0`.
+- GitHub Actions [run #262](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47625990866) завершился `success`.
 - `npm test`: **45 tests, 45 pass, 0 fail**.
 - Новый скрипт `scripts/scan-secrets.js` прошёл: `No high-confidence credential patterns detected in tracked text files.` Сканер подавляет значения и проверяет только несколько распространённых форматов токенов/ключей в отслеживаемых текстовых файлах до 1 MiB. Он не сканирует Git history, бинарные файлы и не покрывает все виды секретов; отсутствие срабатываний не является доказательством отсутствия любых секретов.
 - Curated Netlify build прошёл; workflow подтвердил наличие главных страниц и исключение `dashboard.html`, `leads/`, `api/` и README из публичной сборки.
@@ -46,7 +46,7 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 
 ## Итог
 
-- GitHub Actions run #260 прошёл; 45/45 тестов успешны, high-confidence scan не нашёл известных форматов ключей в отслеживаемых текстовых файлах.
+- GitHub Actions run #262 прошёл; 45/45 тестов успешны, high-confidence scan не нашёл известных форматов ключей в отслеживаемых текстовых файлах.
 - Vercel Production не подтверждён: 0 проектов, 0 deployments, старый hostname 404.
 - Netlify site и Telegram live operation не подтверждены.
 - Никакие секреты, платные тарифы, домены или финансовые настройки не менялись.
