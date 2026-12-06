@@ -7,8 +7,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "check": "node --check api/webhook.js && node --check netlify/functions/telegram-webhook.js && node --check scripts/build-netlify.js",
-    "test": "npm run check && node --test",
+    "check": "node --check api/webhook.js && node --check netlify/functions/telegram-webhook.js && node --check scripts/build-netlify.js && node --check scripts/scan-secrets.js",
+    "test": "npm run check && node scripts/scan-secrets.js && node --test",
     "build:netlify": "node scripts/build-netlify.js"
   }
 }
