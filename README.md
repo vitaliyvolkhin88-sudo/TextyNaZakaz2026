@@ -226,12 +226,12 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 
 ## Ежедневный поиск — 8 декабря 2026
 
-- [Исследование десяти проверенных возможностей; шесть включены в shortlist](leads/2026-12-08-research.md)
-- [Шесть персональных черновиков откликов — не отправлены](leads/2026-12-08-outreach-drafts.md)
+- [Исследование четырнадцати проверенных возможностей; шесть основных кандидатов и дополнительные резервные варианты](leads/2026-12-08-research.md)
+- [Семь персональных черновиков откликов — не отправлены](leads/2026-12-08-outreach-drafts.md)
 - [Синтетический пример Instagram Stories/Reels и контент-рубрикатора](portfolio/instagram-stories-reels-demo-2026-12-08.md) — учебный AI-assisted образец, не клиентская работа и не подтверждение опыта графического дизайна.
 - [Проверка GitHub, Vercel, Netlify и Telegram](leads/2026-12-08-verification-update.md)
-- Учёт на 8 декабря: 10 проверенных возможностей, 6 черновиков, 0 отправленных заявок, 0 ответов, 0 договоров, 0 оплачиваемых работ и 0 подтверждённых поступлений.
-- Самые практичные варианты: Connect assistant stories/content (10 000 ₽, дедлайн 8 декабря, 2 отклика, до 2 ч/день); Connect AI content-maker (50–90 тыс. ₽ — только оценка Connect AI); Connect landing copywriter (40–80 тыс. ₽ — оценка Connect AI); Upwork Russian linguistic evaluator ($5/ч, высокая конкуренция); OpenTrain audio ($50 за принятую запись, 95 стран задания, payout Germany supported); Prolific Russian AI training (до $18/ч за отдельные задания, запись видео и проверка проживания).
+- Учёт на 8 декабря после дополнительных проверок: 14 возможностей, 7 черновиков, 0 отправленных заявок, 0 ответов на наши заявки, 0 договоров, 0 оплачиваемых работ и 0 подтверждённых поступлений.
+- Самые практичные варианты: Connect video-publishing assistant (20 000 ₽/месяц и заявленная оплачиваемая пробная неделя 5 000 ₽; 21 размещение ежедневно на семи площадках, Германия/выплаты/доступ нужно подтвердить); Connect assistant stories/content (10 000 ₽, дедлайн 8 декабря, 3 отклика, до 2 ч/день); Connect AI content-maker и landing copywriter (50–90 тыс. ₽ и 40–80 тыс. ₽ — только оценки Connect AI); Upwork Russian linguistic evaluator ($5/ч, высокая конкуренция); OpenTrain audio ($50 за принятую запись, 95 стран задания, payout Germany supported); Prolific Russian AI training (до $18/ч за отдельные задания, запись видео и проверка проживания). Reels scriptwriter отклонён без трёх реальных сценариев и подтверждённых результатов; e-commerce content manager отклонён из-за 1C-Bitrix и низкой расчётной ставки.
 - Alignerr Gmail evaluator не включён в shortlist из-за backend-проверки личного почтового ящика; не подключать личный Gmail без изучения точного объёма доступа и осознанного согласия.
 - Vercel API на 8 декабря: 0 проектов и 0 deployments. Production не подтверждён; старый hostname не удалось подтвердить. Платный план и новые ресурсы не создавались.
 - Netlify site не создан и не опубликован; CI build не означает Production.
@@ -239,4 +239,4 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - Telegram live webhook, /start и пересылка заявки не проверены. В api/webhook.js catch по-прежнему возвращает HTTP 200 после ошибки Telegram API; durable storage и update_id idempotency не подтверждены. Не включать приём реальных заказов до безопасной доработки и живого теста.
 
 
-- После обновления публичного портфолио 8 декабря GitHub Actions [run #48008682690](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48008682690) завершился success: npm test — 46/46, secret-pattern scan прошёл, пять разрешённых файлов собраны в `dist/`, внутренние `dashboard.html`, `leads/`, `api/` и README исключены.
+- После обновления публичного портфолио 8 декабря GitHub Actions [run #48008983533](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48008983533) завершился success: npm test — 46/46, secret-pattern scan прошёл, пять разрешённых файлов собраны в `dist/`, внутренние `dashboard.html`, `leads/`, `api/` и README исключены.
