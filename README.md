@@ -143,7 +143,7 @@ The repository now includes a Netlify-compatible deployment path without publish
 
 - `netlify.toml` builds with Node.js 24 and routes `/api/webhook` to the Netlify Function.
 - `netlify/functions/telegram-webhook.js` adapts Netlify's event/response format to the existing tested `api/webhook.js` handler. It normalizes header names, rejects unsupported methods, malformed JSON, and request bodies above 256 KiB.
-- `scripts/build-netlify.js` copies only an explicit public allowlist into `dist/`: `index.html`, `index-en.html`, and the Russian social-ad demonstration. It deliberately excludes `dashboard.html`, `dashboard-utils.js`, `api/`, `leads/`, tests, and repository notes.
+- `scripts/build-netlify.js` copies only an explicit public allowlist into `dist/`: `index.html`, `index-en.html`, the Russian social-ad demonstration, the English AI-platform copy demonstration, and the synthetic Instagram Stories/Reels sample. It deliberately excludes `dashboard.html`, `dashboard-utils.js`, `api/`, `leads/`, tests, and repository notes.
 - `npm run build:netlify` creates the curated public directory. `npm test` checks the adapter, build allowlist, and existing webhook/dashboard logic.
 - The adapter does not add persistent storage or Telegram update idempotency. The existing webhook still catches Telegram API failures and returns HTTP 200; do not treat this as production-safe order storage.
 - The Netlify site has not been created or deployed. The owner must connect the GitHub repository, select the correct site/team, and set `BOT_TOKEN`, `WEBHOOK_SECRET`, and `ADMIN_CHAT_ID` in Netlify's protected environment-variable settings. Never send these values in chat.
