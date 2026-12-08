@@ -8,7 +8,8 @@ const PUBLIC_FILES = Object.freeze([
   "index.html",
   "index-en.html",
   "portfolio-russian-social-ad-editing-demo.md",
-  "portfolio-ai-platform-copy-demo-en.md"
+  "portfolio-ai-platform-copy-demo-en.md",
+  "instagram-stories-reels-demo-2026-12-08.md"
 ]);
 
 async function copyPublicFiles(outputDirectory, sourceRoot = ROOT) {
