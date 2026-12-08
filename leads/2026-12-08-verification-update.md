@@ -65,3 +65,18 @@ Bot link: https://t.me/TextyNaZakaz2026Bot
 - Secret-pattern scan passed.
 - Curated Netlify build completed and public-build exclusion checks passed.
 - No application messages were sent; no paid work or revenue was recorded.
+
+## Дополнительная проверка после обновления портфолио — 8 декабря 2026
+
+- HEAD на момент записи: ddb5344d52fdcafa7e1f79a6fa6d98cf75405382.
+- GitHub Actions [run #48008793011](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48008793011) completed / success.
+- npm test: 46 tests, 46 pass, 0 fail.
+- Secret-pattern scan завершился без срабатываний известных высоконадёжных шаблонов в отслеживаемых текстовых файлах; история Git отдельно не сканировалась.
+- В curated Netlify allowlist добавлен синтетический portfolio/instagram-stories-reels-demo-2026-12-08.md; главная русская страница ссылается на корректный путь.
+- Тест сборки теперь рекурсивно сравнивает вложенные файлы с точным allowlist. Первые промежуточные CI-запуски обнаружили неправильный путь и плоскую проверку каталога; ошибки исправлены, финальный запуск успешен.
+- Публичная сборка содержит пять разрешённых файлов; dashboard.html, leads/, api/, тесты и README не попадают в dist/.
+- Vercel API: team texty-na-zakaz2026 доступна, но list_projects и list_deployments возвращают 0.
+- Netlify site/deployment не подтверждены; доступного Netlify connector нет.
+- Telegram live webhook, /start и реальная доставка заявки не проверялись. Не включать реальный сбор заявок до durable storage, idempotency по update_id, проверки правового основания/срока хранения/региона обработки и живого теста.
+- Репозиторий остаётся публичным. leads/, черновики и финансовый журнал видны посетителям GitHub; их перенос в закрытое хранилище требует отдельного решения владельца.
+- Заявки не отправлялись, платные ресурсы не создавались, секреты не читались и не менялись.
