@@ -32,7 +32,7 @@ test("English landing page links to an existing sample included in the public bu
 });
 
 test("Russian landing page links to the Stories and Reels sample included in the public build", () => {
-  const sample = "instagram-stories-reels-demo-2026-12-08.md";
+  const sample = "portfolio/instagram-stories-reels-demo-2026-12-08.md";
   assert.ok(html.includes('href="/' + sample + '"'));
   assert.ok(fs.statSync(path.join(root, sample)).isFile());
   assert.ok(PUBLIC_FILES.includes(sample));
