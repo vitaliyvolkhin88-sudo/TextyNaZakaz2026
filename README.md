@@ -239,4 +239,4 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - Telegram live webhook, /start и пересылка заявки не проверены. В api/webhook.js catch по-прежнему возвращает HTTP 200 после ошибки Telegram API; durable storage и update_id idempotency не подтверждены. Не включать приём реальных заказов до безопасной доработки и живого теста.
 
 
-- После документального коммита 8 декабря GitHub Actions [run #47966437585](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47966437585) завершился success: npm test — 45/45, secret-pattern scan прошёл, curated Netlify build и исключение приватных файлов прошли.
+- После обновления публичного портфолио 8 декабря GitHub Actions [run #48008682690](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48008682690) завершился success: npm test — 46/46, secret-pattern scan прошёл, пять разрешённых файлов собраны в `dist/`, внутренние `dashboard.html`, `leads/`, `api/` и README исключены.
