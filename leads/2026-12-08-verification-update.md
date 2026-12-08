@@ -55,3 +55,13 @@ Bot link: https://t.me/TextyNaZakaz2026Bot
 - Telegram live operation не подтверждена.
 - Секреты, платные тарифы, домены и финансовые настройки не менялись.
 - Новые CI-проверки будут выполнены после документального коммита.
+
+
+## Post-commit CI result — 8 December 2026
+
+- Documentation commit: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/6a98a8e23b95b5d522efaaa1a66e73dcd733ef62
+- GitHub Actions [run #47966437585](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47966437585) completed successfully.
+- npm test: 45 tests, 45 pass, 0 fail.
+- Secret-pattern scan passed.
+- Curated Netlify build completed and public-build exclusion checks passed.
+- No application messages were sent; no paid work or revenue was recorded.
