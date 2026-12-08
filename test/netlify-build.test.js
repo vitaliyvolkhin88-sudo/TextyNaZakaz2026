@@ -7,12 +7,28 @@ const path = require("node:path");
 const { copyPublicFiles, PUBLIC_FILES } = require("../scripts/build-netlify.js");
 const ROOT = path.resolve(__dirname, "..");
 
+async function listFiles(directory, relativeDirectory = "") {
+  const entries = await fs.readdir(directory, { withFileTypes: true });
+  const files = [];
+
+  for (const entry of entries) {
+    const relativePath = path.posix.join(relativeDirectory, entry.name);
+    if (entry.isDirectory()) {
+      files.push(...await listFiles(path.join(directory, entry.name), relativePath));
+    } else {
+      files.push(relativePath);
+    }
+  }
+
+  return files.sort();
+}
+
 test("Netlify build publishes only the explicit public allowlist", async () => {
   const output = await fs.mkdtemp(path.join(os.tmpdir(), "texty-netlify-build-"));
 
   try {
     const copied = await copyPublicFiles(output);
-    const published = (await fs.readdir(output)).sort();
+    const published = await listFiles(output);
 
     assert.deepEqual(copied, [...PUBLIC_FILES]);
     assert.deepEqual(published, [...PUBLIC_FILES].sort());
