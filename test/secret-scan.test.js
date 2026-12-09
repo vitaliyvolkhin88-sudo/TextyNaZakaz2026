@@ -41,3 +41,27 @@ test("does not flag environment lookups or obvious test placeholders", () => {
 
   assert.deepEqual(findSecretsInText(benign), []);
 });
+
+test("detects a fine-grained GitHub access token format", () => {
+  const candidate = "github_pat_" + "A".repeat(36);
+  const findings = findSecretsInText(candidate);
+
+  assert.deepEqual(findings, ["GitHub access token"]);
+  assert.equal(findings.includes(candidate), false);
+});
+
+test("detects a Slack token format", () => {
+  const candidate = "xoxb-" + "A".repeat(20);
+  const findings = findSecretsInText(candidate);
+
+  assert.deepEqual(findings, ["Slack token"]);
+  assert.equal(findings.includes(candidate), false);
+});
+
+test("detects a Stripe live secret key format", () => {
+  const candidate = "sk_live_" + "A".repeat(24);
+  const findings = findSecretsInText(candidate);
+
+  assert.deepEqual(findings, ["Stripe live secret key"]);
+  assert.equal(findings.includes(candidate), false);
+});
