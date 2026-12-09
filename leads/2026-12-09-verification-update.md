@@ -8,7 +8,7 @@
 
 - Видимость: public.
 - Ветка по умолчанию: main.
-- HEAD на момент итоговой проверки: `e84fa5da1f75c1804bf4ad16443891300e9a82e7`.
+- Кодовый коммит, проверенный run #296: `e84fa5da1f75c1804bf4ad16443891300e9a82e7`. Последующие изменения этого отчёта и README — только документационные.
 - GitHub Actions run [#296](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48254345984) — completed / success.
 - `npm test`: 54 tests, 54 pass, 0 fail.
 - Secret-pattern scan: известных высоконадёжных шаблонов credential не найдено в отслеживаемых текстовых файлах; история Git отдельно не сканировалась.
