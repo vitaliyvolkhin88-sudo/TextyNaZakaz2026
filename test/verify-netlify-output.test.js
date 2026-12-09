@@ -47,7 +47,7 @@ test("rejects missing files from the public build", (t) => {
   );
 });
 
-test("rejects symbolic links in the public build", (t) => {
+test("rejects symbolic links inside the public build", (t) => {
   const directory = makeDirectory(t);
   const target = path.join(directory, "target.txt");
   fs.writeFileSync(target, "target");
@@ -56,5 +56,18 @@ test("rejects symbolic links in the public build", (t) => {
   assert.throws(
     () => verifyPublicBuild(directory, ["linked.txt"]),
     /symbolic link/
+  );
+});
+
+test("rejects a symbolic link used as the public build root", (t) => {
+  const directory = makeDirectory(t);
+  const target = path.join(directory, "target");
+  const link = path.join(directory, "dist-link");
+  fs.mkdirSync(target);
+  fs.symlinkSync(target, link, "dir");
+
+  assert.throws(
+    () => verifyPublicBuild(link, []),
+    /real directory, not a symbolic link/
   );
 });
