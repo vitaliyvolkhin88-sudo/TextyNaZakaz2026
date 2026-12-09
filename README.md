@@ -109,7 +109,7 @@ Netlify site ещё не создан; подключённого Netlify-инс
 
 ## Проверка 9 декабря 2026
 
-- GitHub Actions [run #293](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48254174095) завершился успешно: 51 тест, 51 pass, 0 fail; точный allowlist публичной сборки подтверждён.
+- GitHub Actions [run #296](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48254345984) завершился успешно: 54 теста, 54 pass, 0 fail; точный allowlist публичной сборки подтверждён.
 - Vercel: команда существует, но `list_projects` и `list_deployments` возвращают 0; GitHub Vercel status check не подтверждает Production, так как deployment ID при прямом запросе вернул 404.
 - Netlify site не создан. Netlify Free официально разрешает коммерческое использование в пределах текущего лимита 300 credits/month; при исчерпании сайты приостанавливаются до следующего цикла. Создание требует входа владельца.
 - Telegram live webhook не проверен; `catch` в обработчике пока возвращает HTTP 200 после некоторых ошибок. До постоянного хранилища и идемпотентности заявки не включать.
