@@ -28,9 +28,9 @@ function collectPublicFiles(directory, root = directory) {
 
 function verifyPublicBuild(outputDirectory = path.resolve(__dirname, "..", "dist"), expectedFiles = PUBLIC_FILES) {
   const output = path.resolve(outputDirectory);
-  const metadata = fs.statSync(output);
-  if (!metadata.isDirectory()) {
-    throw new Error("Public build output is not a directory");
+  const metadata = fs.lstatSync(output);
+  if (metadata.isSymbolicLink() || !metadata.isDirectory()) {
+    throw new Error("Public build output must be a real directory, not a symbolic link");
   }
 
   const expected = [...expectedFiles].sort();
