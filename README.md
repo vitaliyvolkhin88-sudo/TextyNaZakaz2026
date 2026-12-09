@@ -35,8 +35,13 @@
 - [Marketplace listing demo EN/RU](portfolio-marketplace-listing-demo-en-ru.md) — fictional eBay/Facebook Marketplace listing and fact-check checklist; not a real seller listing or client work.
 - [Product data preparation how-to demo](portfolio-product-data-howto-demo-en.md) — synthetic beginner guide for organizing product facts and QA; not client work.
 - [Russian audio quality-review demo](portfolio-audio-quality-review-demo-ru.md) — synthetic text-only worksheet; no real audio was recorded or assessed.
+- [Instagram Stories & Reels copy kit — 8 December 2026](portfolio/instagram-stories-reels-demo-2026-12-08.md) — synthetic content-planning sample, not client work.
 
 ## Поиск заказов и учёт
+
+- [Исследование вакансий и способов заработка — 9 декабря 2026](leads/2026-12-09-research.md)
+- [Черновики откликов Seotrust и лендинг — 9 декабря 2026](leads/2026-12-09-outreach-drafts.md)
+- [Проверка GitHub, CI, Vercel, Netlify и Telegram — 9 декабря 2026](leads/2026-12-09-verification-update.md)
 
 - [Международный поиск заказов и повторная проверка Connect — 6 декабря 2026](leads/2026-12-06-research.md)
 - [Одиннадцать условных черновиков откликов — 6 декабря 2026](leads/2026-12-06-outreach-drafts.md)
@@ -69,18 +74,26 @@
 **Ограничение:** записи панели сохраняются только в локальном хранилище браузера на одном устройстве. Это не общая база, не резервная копия и не синхронизация с Telegram. Не заносите туда пароли, платёжные реквизиты или другие секреты.
 **Защита панели:** noindex/nofollow не является авторизацией. В самом dashboard.html нет пароля; до Production нужно включить Vercel Deployment Protection или серверную авторизацию. Не хранить в панели конфиденциальные данные.
 
-## Настройка Vercel (только Pro для коммерческого Production)
-**Важно:** Vercel Hobby разрешён только для личного/некоммерческого использования. TextyNaZakaz рекламирует платные услуги и принимает коммерческие заявки, поэтому не публиковать коммерческий Production на Hobby. Для Vercel нужен Pro (от $20/мес. до налогов и дополнительного usage) либо другой хостинг, чьи условия разрешают коммерческие проекты.
+## Развёртывание: выбор хостинга без лишних расходов
 
-Добавить переменные окружения для Production (и Preview при необходимости) только после выбора подходящего плана:
+**Vercel:** Hobby разрешён только для личного/некоммерческого использования. TextyNaZakaz предлагает платные услуги, поэтому не публиковать коммерческий Production на Hobby. Vercel Pro начинается от $20/мес. до налогов и возможного дополнительного usage. См. [правила Hobby](https://vercel.com/docs/plans/hobby) и [Fair Use Guidelines](https://vercel.com/docs/limits/fair-use-guidelines).
+
+**Netlify:** актуальная официальная документация подтверждает, что Free можно использовать для коммерческого проекта. Текущий Free включает 300 кредитов в месяц с жёстким лимитом; автоматическое пополнение недоступно, а сайты при достижении лимита приостанавливаются до следующего цикла. Это сейчас наиболее экономичный кандидат для статической коммерческой страницы. Условия и лимиты могут меняться: [Netlify Pricing](https://www.netlify.com/pricing/) и [официальный ответ о коммерческом использовании Free](https://www.netlify.com/platform/).
+
+Рекомендуемый первый этап — опубликовать только статическую посадочную страницу из curated build:
+- Build command: `npm run build:netlify`.
+- Publish directory: `dist`.
+- Не включать `dashboard.html`, `leads/`, `api/` и другие внутренние файлы.
+- Не включать живой Telegram webhook и не принимать персональные данные, пока не подготовлены постоянное хранилище, идемпотентность, корректная обработка ошибок и проверка договорных условий обработки данных.
+
+Netlify site ещё не создан; подключённого Netlify-инструмента сейчас нет. Создание сайта и привязка GitHub требуют входа владельца.
+
+Переменные окружения для Telegram (только после отдельного безопасного production review):
 - BOT_TOKEN — токен Telegram-бота от BotFather.
-- WEBHOOK_SECRET — случайная секретная строка (1–256 символов) для проверки заголовка Telegram webhook.
-- ADMIN_CHAT_ID — числовой chat ID администратора или ID закрытой группы, куда пересылать заявки.
+- WEBHOOK_SECRET — случайная секретная строка для проверки заголовка Telegram webhook.
+- ADMIN_CHAT_ID — числовой chat ID администратора или ID закрытой группы.
 
-После добавления переменных выполнить повторное Production-развёртывание и установить Telegram webhook на адрес:
-https://<домен-проекта>/api/webhook
-
-Webhook нужно установить запросом к Telegram Bot API setWebhook, передав тот же WEBHOOK_SECRET как параметр secret_token. Токен и секрет использовать только в защищённой среде. Не публиковать токен в репозитории и не отправлять его в чат.
+Не вставлять значения переменных в GitHub, README или переписку.
 
 ## Текущие ограничения — актуализировано 6 декабря 2026
 - Без BOT_TOKEN бот не может отвечать.
