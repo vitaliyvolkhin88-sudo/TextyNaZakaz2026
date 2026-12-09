@@ -7,8 +7,9 @@
     "node": ">=20"
   },
   "scripts": {
-    "check": "node --check api/webhook.js && node --check netlify/functions/telegram-webhook.js && node --check scripts/build-netlify.js && node --check scripts/scan-secrets.js",
+    "check": "node --check api/webhook.js && node --check netlify/functions/telegram-webhook.js && node --check scripts/build-netlify.js && node --check scripts/scan-secrets.js && node --check scripts/verify-netlify-output.js",
     "test": "npm run check && node scripts/scan-secrets.js && node --test",
-    "build:netlify": "node scripts/build-netlify.js"
+    "build:netlify": "node scripts/build-netlify.js",
+    "verify:netlify-build": "node scripts/verify-netlify-output.js"
   }
 }
