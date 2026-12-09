@@ -8,9 +8,9 @@
 
 - Видимость: public.
 - Ветка по умолчанию: main.
-- HEAD на момент итоговой проверки: `316f84a5513ed7b0687c8703cfe713c5d144d84b`.
-- GitHub Actions run [#293](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48254174095) — completed / success.
-- `npm test`: 51 tests, 51 pass, 0 fail.
+- HEAD на момент итоговой проверки: `e84fa5da1f75c1804bf4ad16443891300e9a82e7`.
+- GitHub Actions run [#296](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48254345984) — completed / success.
+- `npm test`: 54 tests, 54 pass, 0 fail.
 - Secret-pattern scan: известных высоконадёжных шаблонов credential не найдено в отслеживаемых текстовых файлах; история Git отдельно не сканировалась.
 - Curated Netlify build собран успешно.
 - Новый шаг `verify:netlify-build` подтвердил точное совпадение содержимого `dist` с публичным allowlist — ровно 5 файлов.
@@ -21,6 +21,7 @@
 Добавлены:
 - `scripts/verify-netlify-output.js` — рекурсивная проверка точного набора файлов из `PUBLIC_FILES`;
 - `test/verify-netlify-output.test.js` — проверки отсутствующих и лишних файлов, символических ссылок внутри сборки и символической ссылки вместо корня `dist`;
+- `test/secret-scan.test.js` — дополнительно покрыты fine-grained GitHub PAT, Slack token и Stripe live secret key.
 - команда `npm run verify:netlify-build`;
 - отдельный шаг в `.github/workflows/validate.yml`.
 
@@ -86,7 +87,7 @@
 ## Изменения этого запуска
 
 - Добавлена точная проверка allowlist публичной сборки и защита от symlink-обхода.
-- Добавлены новые тесты; итоговый GitHub Actions run #293 прошёл 51/51.
+- Добавлены новые тесты; итоговый GitHub Actions run #296 прошёл 54/54.
 - Добавлено исследование реальных вакансий на 9 декабря и два честных черновика откликов.
 - README обновлён: Netlify Free разрешает коммерческое использование в пределах текущего лимита, а Vercel Hobby — только личное/некоммерческое.
 - Ни один отклик от имени владельца не отправлен.
