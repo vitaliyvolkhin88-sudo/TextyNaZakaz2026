@@ -74,3 +74,14 @@ Vercel Hobby предназначен для personal/non-commercial use; ком
 - npm test: 54 tests, 54 pass, 0 fail.
 - Проверка entry points, curated Netlify build, exact public allowlist и исключение внутренних файлов — все шаги success.
 - Новый отчёт, CSV-демо и черновики присутствуют в репозитории; секретные значения не добавлялись.
+
+
+## Дополнительная техническая проверка — 10 декабря 2026
+
+- В GitHub default branch `main` добавлен `test/netlify-webhook.test.js` — девять регрессионных тестов для реального Netlify Function adapter.
+- Проверяются GET health response, отклонение неподдерживаемых методов, отсутствующее тело, неверный JSON, тело больше 256 KiB, нормализация регистра заголовка Telegram, неверный secret header, base64 JSON и неполная конфигурация.
+- Коммит: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/7b49289dac5bd3739c9822dd8a29e69133a3ee69
+- GitHub Actions run #48499398730: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48499398730 — completed / success; 63 tests, 63 pass, 0 fail; все восемь workflow steps завершились success.
+- Фактический deployment по-прежнему не подтверждён. Vercel API: 0 проектов и 0 deployments; команда Hobby, linkedProjects пусто. Netlify site не создан и production URL не проверен.
+- Важное уточнение по webhook: Netlify redirect `/api/webhook` ведёт на `/.netlify/functions/telegram-webhook`; адаптер уже проверяет методы, JSON, base64 и лимит 256 KiB. Однако он вызывает `api/webhook.js`, где catch по-прежнему поглощает ошибки Telegram и возвращает HTTP 200. Durable storage и update_id idempotency отсутствуют. Поэтому retry-поведение не менялось, а реальный приём заказов не включать.
+- Значения BOT_TOKEN, ADMIN_CHAT_ID и WEBHOOK_SECRET не читались и не выводились.
