@@ -85,3 +85,11 @@ Vercel Hobby предназначен для personal/non-commercial use; ком
 - Фактический deployment по-прежнему не подтверждён. Vercel API: 0 проектов и 0 deployments; команда Hobby, linkedProjects пусто. Netlify site не создан и production URL не проверен.
 - Важное уточнение по webhook: Netlify redirect `/api/webhook` ведёт на `/.netlify/functions/telegram-webhook`; адаптер уже проверяет методы, JSON, base64 и лимит 256 KiB. Однако он вызывает `api/webhook.js`, где catch по-прежнему поглощает ошибки Telegram и возвращает HTTP 200. Durable storage и update_id idempotency отсутствуют. Поэтому retry-поведение не менялось, а реальный приём заказов не включать.
 - Значения BOT_TOKEN, ADMIN_CHAT_ID и WEBHOOK_SECRET не читались и не выводились.
+
+
+## Финальная проверка после обновления исследования — 10 декабря 2026
+
+- Дневной research-файл приведён к единому итогу: 21 просмотренная карточка, 4 черновика, 0 отправленных заявок и 0 подтверждённой выручки.
+- Финальный commit README: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/9c52bbcf68230e076a12f7c35c361fb75c601cfb
+- GitHub Actions run #48499714818: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48499714818 — completed / success; 63 tests, 63 pass, 0 fail; все workflow steps success.
+- Vercel остаётся без проектов и deployments; Netlify site не создан; Telegram live delivery не проверена.
