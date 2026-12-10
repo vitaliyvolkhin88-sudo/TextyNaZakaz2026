@@ -275,3 +275,11 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - GitHub Actions run #306: [48445627634](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48445627634) — success; 54 tests, 54 pass, 0 fail; проверка синтаксиса, curated Netlify build, allowlist и исключение внутренних файлов прошли. Предыдущий run #299 также завершился success.
 - Vercel team Hobby: 0 projects, 0 deployments, нет linked Git projects. Production не подтверждён; коммерческий сайт не развёртывать на Hobby.
 - Telegram live webhook, /start и пересылка заявки не проверены. В api/webhook.js catch всё ещё возвращает HTTP 200 после ошибки Telegram API; durable storage и update_id idempotency не подтверждены. Не включать приём реальных заказов до безопасной доработки и живого теста.
+
+
+## Дополнение к проверке — 10 декабря 2026
+
+- Дополнительно просмотрены ещё 9 карточек: Outlier Russian Writers, Turing Russian Audio/Voice Trainer, Connect Project Wave PR copywriter, Upwork Russian Translation/Video Editing, Codekeeper Marketing Copywriter, The Keenfolks Copywriter, Connect VK content creator, московский SMM для цветочного магазина и Sigma AI Russian Data Collection. Всего в исследовании за день теперь 19 карточек; требования и причины приоритета/исключения записаны в [исследовании](leads/2026-12-10-research.md).
+- Outlier указывает Germany в списке стран и средний ориентир около $30/час по core project work, но ставки зависят от навыков и заданий; требуется опытный русскоязычный автор, а объём работы не гарантирован. Не считать это оффером.
+- Добавлен `test/netlify-webhook.test.js`; GitHub Actions run #48499398730 завершился success: 63 tests, 63 pass, 0 fail. Технические детали — в [verification update](leads/2026-12-10-verification-update.md).
+- Ни одной заявки по новым объявлениям не отправлено. Подтверждённая выручка остаётся 0 ₽.
