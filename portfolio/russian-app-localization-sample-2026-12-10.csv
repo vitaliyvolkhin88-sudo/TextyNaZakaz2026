@@ -1,0 +1,9 @@
+id,source_en,ai_draft_ru,suggested_ru,issue_type,reviewer_note,status
+001,"I'm running late.","Я бегу поздно.","Я опаздываю.","literal calque","The draft is literal; suggested wording expresses the intended meaning naturally.","sample"
+002,"Could you give me a hand?","Можешь дать мне руку?","Можешь мне помочь?","idiom","Localize by meaning; informal singular register assumed.","sample"
+003,"I used to live here.","Я использовал жить здесь.","Раньше я здесь жил / жила.","grammar and gender","Russian past tense marks gender; confirm app context and whether variants are needed.","sample"
+004,"It depends on the weather.","Это зависит от погоды.","Это зависит от погоды.","no issue","Acceptable as written; no change needed.","sample"
+005,"No worries.","Нет забот.","Ничего страшного.","context and idiom","Depending on context, 'Не переживай' may be more appropriate.","sample"
+006,"Take your time.","Возьми своё время.","Не торопись.","literal calque","Natural Russian imperative; confirm informal or formal address.","sample"
+007,"I'll get back to you tomorrow.","Я вернусь к тебе завтра.","Я отвечу тебе завтра.","meaning","In a conversation, 'get back to you' means reply/contact, not physically return.","sample"
+008,"Can I book a table for two?","Могу ли я забронировать стол для двух?","Можно забронировать столик на двоих?","naturalness","Natural restaurant phrasing; 'на двоих' is idiomatic.","sample"
