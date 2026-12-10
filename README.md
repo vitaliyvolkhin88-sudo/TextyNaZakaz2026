@@ -261,3 +261,17 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 
 
 - После обновления портфолио и реестра заказов 8 декабря GitHub Actions [run #48009247091](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48009247091) завершился success: npm test — 46/46, secret-pattern scan прошёл, пять разрешённых файлов собраны в `dist/`, внутренние `dashboard.html`, `leads/`, `api/` и README исключены.
+
+
+## Ежедневный международный поиск — 10 декабря 2026
+
+- [Исследование 10 возможностей: Upwork, Connect, OpenTrain, HirexLabs и Prolific](leads/2026-12-10-research.md)
+- [Четыре персональных черновика и preflight-памятки — не отправлены](leads/2026-12-10-outreach-drafts.md)
+- [Synthetic Russian app localization QA demo](portfolio/russian-app-localization-csv-qa-demo-2026-12-10.md) и [пример CSV](portfolio/russian-app-localization-sample-2026-12-10.csv) — вымышленные строки, AI-assisted, не клиентская работа и не human-validated профессиональный перевод.
+- [Проверка GitHub, CI, Vercel, Netlify и Telegram](leads/2026-12-10-verification-update.md)
+- Учёт на 10 декабря: 10 возможностей проверено, 4 персональных черновика подготовлено, 0 заявок отправлено, 0 ответов, 0 договоров, 0 оплачиваемых работ и 0 подтверждённых поступлений.
+- Лучшие кандидаты: Upwork English→Russian app localization ($6–16/ч, Worldwide, 50+ предложений, сильная конкуренция); Connect remote text editor (в объявлении от 76 000 ₽, но работодатель и выплата в Германию не подтверждены); Connect AI trainer/editor (от 70 000 ₽ в тексте объявления, Connect AI оценивает 70–120 тыс. ₽, 3 отклика); OpenTrain audio ($50 за принятую запись, Германия допустима для задания и выплат); HirexLabs Russian Linguistic Expert ($40/ч, Германия в списке, но нужен профессиональный лингвистический опыт); Prolific Russian AI Trainer (до $18/ч за отдельные задания, видео записывается, свободный английский обязателен).
+- Connect Substack/YouTube не получил AI-assisted теста: объявление прямо запрещает ИИ при выполнении тестового задания. Hire in Global AI Prompt Evaluation Associate ограничен кандидатами в России и не подходит для работы из Германии.
+- GitHub Actions run #299: [48254471031](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48254471031) — success; 54 tests, 54 pass, 0 fail; проверка синтаксиса, curated Netlify build, allowlist и исключение внутренних файлов прошли.
+- Vercel team Hobby: 0 projects, 0 deployments, нет linked Git projects. Production не подтверждён; коммерческий сайт не развёртывать на Hobby.
+- Telegram live webhook, /start и пересылка заявки не проверены. В api/webhook.js catch всё ещё возвращает HTTP 200 после ошибки Telegram API; durable storage и update_id idempotency не подтверждены. Не включать приём реальных заказов до безопасной доработки и живого теста.
