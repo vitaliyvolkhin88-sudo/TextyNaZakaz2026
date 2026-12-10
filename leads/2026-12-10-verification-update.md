@@ -93,3 +93,16 @@ Vercel Hobby предназначен для personal/non-commercial use; ком
 - Финальный commit README: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/9c52bbcf68230e076a12f7c35c361fb75c601cfb
 - GitHub Actions run #48499714818: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/48499714818 — completed / success; 63 tests, 63 pass, 0 fail; все workflow steps success.
 - Vercel остаётся без проектов и deployments; Netlify site не создан; Telegram live delivery не проверена.
+
+
+## Повторная проверка условий Netlify — 10 декабря 2026
+
+Официальные страницы тарифов и документации Netlify перепроверены сегодня:
+
+- Free: $0/месяц, 300 кредитов в месяц, жёсткий лимит без автоматического пополнения; после исчерпания лимита сайты приостанавливаются до следующего расчётного периода.
+- Netlify прямо указывает, что Free можно использовать для коммерческого продукта в пределах лимита.
+- На Free доступен один Team Owner; для небольшого статического сайта и начального теста этого достаточно, но нужно следить за расходом кредитов и не обещать непрерывную доступность при исчерпании лимита.
+- Платные тарифы не подключались. Netlify site не создавался.
+- Рекомендация: начать со статического публичного портфолио на Free, оставить webhook выключенным до появления durable storage, проверки GDPR/договоров обработки данных и живого тестирования.
+
+Источники: https://www.netlify.com/pricing/ ; https://www.netlify.com/solutions/web-applications/ ; https://docs.netlify.com/manage/accounts-and-billing/billing/billing-for-credit-based-plans/credit-based-pricing-plans/
