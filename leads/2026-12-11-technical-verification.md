@@ -7,7 +7,7 @@
 - Последний commit перед сегодняшними изменениями: 4b3c2a21d0717fa7bb0e670233beb72d727fdb92 — «Record current Netlify Free plan constraints».
 - Последний workflow run перед сегодняшними изменениями: #48499898217 — completed / success; все шаги job validate завершились success.
 - Предыдущий тестовый run #48499714818: 63 tests, 63 pass, 0 fail.
-- Сегодняшние изменения только в Markdown/CSV; runtime-код не менялся.
+- На момент первоначальной проверки изменения были только в Markdown/CSV; позднее отдельно изменены статическая главная страница и allowlist Netlify-сборки (см. дополнение ниже). Код Telegram webhook, секреты и production-конфигурация не менялись.
 
 ## Vercel
 
