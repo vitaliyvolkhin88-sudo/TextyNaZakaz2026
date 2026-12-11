@@ -56,3 +56,10 @@ API текущего подключённого аккаунта вернул:
 - Vercel API again returned 0 projects and 0 deployments.
 - No GitHub Actions run was returned for the latest documentation/ledger commit. The previous Actions run #48499898217 completed successfully; the preceding full regression run #48499714818 reported 63/63 tests passing.
 - No code, secrets, environment variables, domains, paid services or webhook settings were changed.
+
+
+## Source correction after final vacancy-page inspection
+
+- OpenTrain's official Bilingual Audio Contributor page states **$50 USD per audio contribution/task**, not per label. The research and outreach draft were corrected in commit https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/cfa786037bb76dea45dded269114fe824a1b9241
+- The role page lists Germany among 95 eligible countries, requires a natural Russian-influenced English accent, and accepts a smartphone or computer with a working microphone.
+- The latest content/draft commit is a documentation change only; no application was sent.
