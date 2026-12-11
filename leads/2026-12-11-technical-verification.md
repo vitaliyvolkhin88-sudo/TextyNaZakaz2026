@@ -63,3 +63,11 @@ API текущего подключённого аккаунта вернул:
 - OpenTrain's official Bilingual Audio Contributor page states **$50 USD per audio contribution/task**, not per label. The research and outreach draft were corrected in commit https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/cfa786037bb76dea45dded269114fe824a1b9241
 - The role page lists Germany among 95 eligible countries, requires a natural Russian-influenced English accent, and accepts a smartphone or computer with a working microphone.
 - The latest content/draft commit is a documentation change only; no application was sent.
+
+
+## Babel payout and rights check
+
+- Babel's public homepage currently lists PayPal, Venmo or bank transfer as payout methods: https://dashboard.babel.audio/
+- Babel's Terms of Use separately states that Dots is currently used as the Payment Processor. The public Dots coverage map lists Germany with SEPA EUR, PayPal, push-to-card, AirTM, SWIFT and Payoneer, but this does not prove which methods Babel enables for a specific contributor.
+- Therefore Germany-specific payout availability is not confirmed until the actual Babel account shows the method or Babel support confirms it.
+- Babel Terms grant a worldwide, perpetual, royalty-free, sublicensable and transferable license to User Submissions, including after account termination. This must be reviewed before uploading transcripts, recordings or personal data.
