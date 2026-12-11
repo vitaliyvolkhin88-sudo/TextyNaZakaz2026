@@ -44,7 +44,7 @@ Hello, I am interested in the Russian Transcriber project. I can work carefully 
 Источник: https://www.opentrain.ai/jobs/russian-english-bilingual-audio-contributor--cmwapj3a800ay08l6n3pv51d4/
 Условие: отправлять только если естественное произношение действительно соответствует критерию вакансии и есть рабочий микрофон.
 
-Hello, I am interested in the Russian/English audio contribution. I can record my own natural English speech and follow the provided instructions. I will not imitate or fabricate an accent. Before recording, please confirm what one paid label includes, the expected recording length, acceptance criteria, retake limits, rights granted to the recording and whether the milestone is funded before work begins.
+Hello, I am interested in the Russian/English audio contribution. I can record my own natural English speech and follow the provided instructions. I will not imitate or fabricate an accent. Before recording, please confirm what one paid audio contribution/task includes, the expected recording length, acceptance criteria, retake limits, rights granted to the recording and whether the milestone is funded before work begins.
 
 ## 9. Prolific — Russian AI Training, Germany
 Источник: https://job-boards.greenhouse.io/prolificacademicltd/jobs/4950642101
