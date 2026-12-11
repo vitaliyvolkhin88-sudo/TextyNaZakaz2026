@@ -36,6 +36,7 @@
 - [Product data preparation how-to demo](portfolio-product-data-howto-demo-en.md) — synthetic beginner guide for organizing product facts and QA; not client work.
 - [Russian audio quality-review demo](portfolio-audio-quality-review-demo-ru.md) — synthetic text-only worksheet; no real audio was recorded or assessed.
 - [Instagram Stories & Reels copy kit — 8 December 2026](portfolio/instagram-stories-reels-demo-2026-12-08.md) — synthetic content-planning sample, not client work.
+- [Пакет демонстрационных текстов — 11 декабря 2026](portfolio/2026-12-11-demo-pack.md) — synthetic property-ad, lesson-summary, student-channel and product-card samples; not client work.
 
 ## Поиск заказов и учёт
 
