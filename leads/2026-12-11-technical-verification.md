@@ -71,3 +71,11 @@ API текущего подключённого аккаунта вернул:
 - Babel's Terms of Use separately states that Dots is currently used as the Payment Processor. The public Dots coverage map lists Germany with SEPA EUR, PayPal, push-to-card, AirTM, SWIFT and Payoneer, but this does not prove which methods Babel enables for a specific contributor.
 - Therefore Germany-specific payout availability is not confirmed until the actual Babel account shows the method or Babel support confirms it.
 - Babel Terms grant a worldwide, perpetual, royalty-free, sublicensable and transferable license to User Submissions, including after account termination. This must be reviewed before uploading transcripts, recordings or personal data.
+
+
+## Final check after vacancy and payout corrections
+
+- Latest research correction commit: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/acb3ca253362e60db5a6299b58b0a47a6a90551a
+- Its combined GitHub status shows Vercel pending; Vercel API still returns 0 projects and 0 deployments.
+- No GitHub Actions run was returned for the latest documentation commit. Latest completed Actions run before the documentation updates: #48499898217, success. The previous full npm test run #48499714818 logged 63 tests, 63 pass, 0 fail.
+- The latest change only corrected public job activity and Babel payout disclosures; no runtime code or secret values changed.
