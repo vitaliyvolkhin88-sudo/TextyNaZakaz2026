@@ -286,3 +286,14 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 
 
 - Финальное дополнение к дневному скринингу 10 декабря: проверены ещё две карточки Connect — Threads с публикациями от лица бренда в личном профиле (не рекомендован без отдельного брендового аккаунта) и поиск 50 компаний с холодной email-рассылкой (не рекомендован без проверки законного основания и антиспам-требований). Итого 21 просмотренная возможность; ни одной новой заявки не отправлено. Подробности — в [исследовании](leads/2026-12-10-research.md).
+
+
+## 2026-12-11 — Daily research and portfolio
+
+- [Research: 10 current opportunities](leads/2026-12-11-research.md)
+- [10 personalized outreach drafts](leads/2026-12-11-outreach-drafts.md)
+- [Synthetic demo pack: property ads, lesson notes, Telegram post, product card](portfolio/2026-12-11-demo-pack.md)
+- [Technical verification](leads/2026-12-11-technical-verification.md)
+- No applications were sent; no replies, contracts, paid work or confirmed receipts.
+- Vercel API returned 0 projects and 0 deployments. A historical GitHub Vercel status check is not treated as proof of a current production deployment.
+- Telegram live delivery remains unverified; webhook error handling and update idempotency need safe remediation before accepting real customer requests.
