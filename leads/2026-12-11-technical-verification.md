@@ -87,7 +87,7 @@ API текущего подключённого аккаунта вернул:
 - Добавлен тест `test/public-portfolio.test.js`, который проверяет наличие файла, ссылку с главной и включение в allowlist.
 - GitHub Actions workflow дополнен явной проверкой наличия `dist/portfolio/2026-12-11-demo-pack.md` после сборки.
 - Последний коммит с проверкой workflow: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/548936f4a1bb94019ab60d3500fc30fba9ea3e8f
-- Для этого коммита GitHub Actions run пока не вернулся через доступный список workflow runs. Поэтому новый тест и сборка после изменения allowlist **ещё не считаются подтверждёнными**. Последний подтверждённый полный запуск до этого изменения — #48499898217, success; он проверял 63 теста.
-- Combined status последнего коммита показывает только Vercel: pending. Vercel API по-прежнему возвращает 0 проектов и 0 deployments; pending/success Vercel status check не является доказательством Production.
+- GitHub Actions run #48739634384 завершился success: 64 теста, 64 pass, 0 fail. Подтверждены синтаксическая проверка, curated Netlify build, точный allowlist и исключение внутренних файлов. В логах явно проверено наличие `dist/portfolio/2026-12-11-demo-pack.md`.
+- Combined status коммита показывает Vercel: success, однако прямые списки Vercel по-прежнему возвращают 0 проектов и 0 deployments. Поэтому status check не считается доказательством существующего Production deployment.
 - Создан публичный issue #1: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/issues/1 — durable idempotency, outbox и безопасная обработка повторных Telegram webhook updates. Runtime-код бота, токены и webhook-настройки не менялись.
 - Netlify site не создан; публикация Production не подтверждена.
