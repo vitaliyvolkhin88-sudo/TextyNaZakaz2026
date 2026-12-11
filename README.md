@@ -297,3 +297,10 @@ Netlify's current Free plan is 300 monthly credits with a hard limit; when exhau
 - No applications were sent; no replies, contracts, paid work or confirmed receipts.
 - Vercel API returned 0 projects and 0 deployments. A historical GitHub Vercel status check is not treated as proof of a current production deployment.
 - Telegram live delivery remains unverified; webhook error handling and update idempotency need safe remediation before accepting real customer requests.
+
+
+## Повторная проверка — 11 декабря 2026
+
+- [Дополнительная проверка статусов заказов, Kwork и международных AI-заданий](leads/2026-12-11-follow-up.md): две карточки Connect повторно подтверждены как закрытые, добавлен новый черновик редактору, проверены условия Kwork и права/выплаты Babel.
+- Создан публичный GitHub issue [#1 — durable Telegram webhook idempotency and retry handling](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/issues/1). Production-приём заявок остаётся заблокирован до выбора постоянного хранилища, идемпотентности и staging-теста.
+- По последней повторной проверке: 12 возможностей исследовано, 11 черновиков подготовлено, 0 заявок отправлено, 0 ответов, 0 договоров, 0 оплаченных работ и 0 подтверждённых поступлений.
