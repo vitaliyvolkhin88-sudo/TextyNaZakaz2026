@@ -47,3 +47,12 @@ API текущего подключённого аккаунта вернул:
 - Договоров: 0.
 - Выполненных оплаченных работ: 0.
 - Подтверждённых поступлений: 0 ₽ / $0 / €0.
+
+
+## Post-write verification — 11 December 2026
+
+- Research, drafts, demo pack, README and ledger were committed on main. The last content/ledger commit before this verification note was: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/113fbe92d4b9ebe63ca9066f058fffc46663713e
+- Combined commit status at the time of the check: Vercel = pending. This status is not treated as a successful production deployment.
+- Vercel API again returned 0 projects and 0 deployments.
+- No GitHub Actions run was returned for the latest documentation/ledger commit. The previous Actions run #48499898217 completed successfully; the preceding full regression run #48499714818 reported 63/63 tests passing.
+- No code, secrets, environment variables, domains, paid services or webhook settings were changed.
