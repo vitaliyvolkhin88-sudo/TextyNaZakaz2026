@@ -38,7 +38,7 @@
 Источник: https://dashboard.babel.audio/jobs/russian_transcriber
 Условие: не подавать до ознакомления с лицензией на User Submissions.
 
-Hello, I am interested in the Russian Transcriber project. I can work carefully from structured annotation guidelines and review speech for words, speaker changes, overlapping speech, noises and non-speech events. Before starting, I would like to confirm the country eligibility, the exact payout methods available to my account through Dots, the expected time required per audio hour, quality thresholds and how the advertised rate is calculated. I will review the Terms of Use and Privacy Policy before uploading any personal or voice data. I will only state transcription experience that I can document.
+Hello, I am interested in the Russian Transcriber project. I can work carefully from structured annotation guidelines and review speech for words, speaker changes, overlapping speech, noises and non-speech events. Before starting, I would like to confirm country eligibility, the exact payout methods available to my account (the public homepage lists PayPal, Venmo and bank transfer, while the Terms of Use names Dots as the payment processor), the expected time required per audio hour, quality thresholds and how the advertised rate is calculated. I will review the Terms of Use and Privacy Policy before uploading any personal, voice or transcript data. I will only state transcription experience that I can document.
 
 ## 8. OpenTrain — Bilingual Audio Contributor
 Источник: https://www.opentrain.ai/jobs/russian-english-bilingual-audio-contributor--cmwapj3a800ay08l6n3pv51d4/
