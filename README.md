@@ -40,6 +40,9 @@
 
 ## Поиск заказов и учёт
 
+- [Исследование заказов и удалённой работы — 12 декабря 2026](leads/2026-12-12-research.md)
+- [Черновики откликов — 12 декабря 2026](leads/2026-12-12-outreach-drafts.md)
+- [Проверка GitHub и интеграций — 12 декабря 2026](leads/2026-12-12-verification-update.md)
 - [Исследование вакансий и способов заработка — 9 декабря 2026](leads/2026-12-09-research.md)
 - [Черновики откликов Seotrust и лендинг — 9 декабря 2026](leads/2026-12-09-outreach-drafts.md)
 - [Проверка GitHub, CI, Vercel, Netlify и Telegram — 9 декабря 2026](leads/2026-12-09-verification-update.md)
