@@ -16,3 +16,17 @@ test("the Dec 11 synthetic sample pack is linked and included in the public buil
   assert.ok(index.includes(`href="/${samplePath}"`));
   assert.ok(PUBLIC_FILES.includes(samplePath));
 });
+
+test("Russian and English landing pages describe Telegram as an inquiry, not order acceptance", () => {
+  const ru = fs.readFileSync(path.join(root, "index.html"), "utf8");
+  const en = fs.readFileSync(path.join(root, "index-en.html"), "utf8");
+
+  assert.match(ru, /Обсудить задачу в Telegram/);
+  assert.match(ru, /только запрос на обсуждение/);
+  assert.match(ru, /после согласования объёма, цены и срока/);
+  assert.match(en, /Discuss a project on Telegram/);
+  assert.match(en, /inquiry only/);
+  assert.match(en, /scope, price and deadline are agreed/);
+  assert.doesNotMatch(ru, /Оставить заявку в Telegram/);
+  assert.doesNotMatch(en, /Request a quote on Telegram/);
+});
