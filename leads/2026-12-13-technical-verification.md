@@ -1,0 +1,37 @@
+# Technical verification — 13 December 2026
+
+## GitHub
+- Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
+- Visibility: public.
+- Default branch: main.
+- Latest commit found: f8cf60cec309c7d258efbe74127519fae22d7c33 (12 Dec 2026 08:00:55 UTC), message: "Link Dec 12 research, outreach and verification notes".
+- Latest GitHub Actions run found: #48949969515, workflow "Validate", completed successfully on that commit.
+- No code change was made during this run; only dated research, drafts and synthetic portfolio documents are being added.
+- Do not store private client messages, identity documents, payment details or secrets in this public repository.
+
+## Vercel
+- Team "TextyNaZakaz2026" exists on Hobby plan.
+- Team-linked project search for `texstnazakaz2026`: 0 results.
+- Team deployments: 0.
+- Personal-account project search: 0 results.
+- Personal-account deployments: 0.
+- Vercel's repository lookup reports that no project is linked to this repository; no preview deployment is available.
+- No project, deployment, environment variable, domain, plan or payment setting was created or changed.
+
+## Telegram webhook code inspection
+- Public bot link: https://t.me/TextyNaZakaz2026Bot (the live bot conversation was not testable from this run).
+- `api/webhook.js` reads `BOT_TOKEN`, `ADMIN_CHAT_ID` and `WEBHOOK_SECRET` from environment variables.
+- The API handler returns HTTP 503 when either `BOT_TOKEN` or `WEBHOOK_SECRET` is missing.
+- Vercel environment variables could not be inspected because no Vercel project is linked/visible in the connected account. Do not assume `WEBHOOK_SECRET` is configured just because an earlier run recorded `BOT_TOKEN`.
+- The catch block logs a Telegram/API error and returns HTTP 200. This may stop Telegram retries after a failed send.
+- Simply changing the error response to 500 is not safe without durable idempotency: a partial success followed by a retry could duplicate admin notifications.
+- The code says no separate persistent order database is connected. Live message delivery, webhook secret configuration, retry behaviour and duplicate handling remain unverified.
+
+## Safe next technical work
+1. Restore/identify the correct Vercel project linkage before any deployment or environment-variable changes.
+2. Verify that `WEBHOOK_SECRET` exists in the actual deployment environment without reading or displaying secret values.
+3. Add a durable idempotency store (or a queue with deduplication) before changing retry status behaviour.
+4. Test with a non-sensitive test Telegram account and a test admin destination, then verify both customer acknowledgement and admin delivery.
+5. Keep private operational logs and real leads out of this public repository.
+
+No secrets were retrieved, copied or displayed. No production settings were modified.
