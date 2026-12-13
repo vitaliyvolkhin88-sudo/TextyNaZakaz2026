@@ -57,3 +57,12 @@ The previous draft remains in `leads/2026-12-12-outreach-drafts.md`. Reuse only 
 - Replies: 0.
 - Contracts: 0.
 - Paid work / confirmed receipts: 0.
+
+
+## 7) Freelancer — Clear App Product Descriptions -- 2
+Listing: https://www.freelancer.com/projects/content-creation/clear-app-product-descriptions
+
+Hello, I can turn your supplied feature list into a clear, benefit-led description for your app or product page. I’ll keep every claim tied to the source information, explain the main features in plain language, and format the copy so it is easy to scan. Could you confirm how many descriptions you need, the target language, expected word count, source materials and whether SEO keywords are required? I suggest starting with one funded pilot description, then agreeing on a batch rate only after the scope is clear.
+
+**Eligibility/risk gate:** the direct page showed 47 proposals and a new client whose payment verification was not confirmed in the public section inspected. Apply only through the user's own eligible Freelancer account and begin only after a funded platform milestone. The draft is in English; use only if the user can personally review and stand behind the final English text.
+
