@@ -49,3 +49,12 @@ No secrets were retrieved, copied or displayed. No production settings were modi
 - Latest commit: b105a9c72b7894ebd25107a05e44bb5ceef4439f.
 - Latest GitHub Actions run #49053964608 completed successfully: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49053964608
 - The three latest research/draft correction runs (#49053950567, #49053953494, #49053964608) all completed successfully.
+
+
+## Code and integration verification — 13 Dec 2026, 08:49 Europe/Berlin
+- Current code change commits: 8821816a58829e2cbd6f18207852606e5eb4151c (Russian landing-page link), 17927f25cea5dd5ccc48683e35e006234831bee7 (curated build allowlist), 00f5ccf1ead5139fbc9d18871aa6a686d0bcab20 (portfolio tests), 54fc3142edc24b6ce38d0e61f5a82dfa6c631433 (workflow output check).
+- Latest code validation run: #49083957139, success; 66 tests passed, 0 failed. Credential-pattern scan found no high-confidence matches in tracked text files. Exact Netlify build allowlist contains seven files, including the Dec 13 fictional product-card sample; internal dashboard, leads, API source and README remain excluded from the Netlify build.
+- Vercel team context: team exists on Hobby; linkedProjects is empty; team deployments query returned zero. No Vercel project or deployment was created or modified.
+- Netlify: repository build configuration exists, but no Netlify account/site management connection is available in this environment; publication is not confirmed.
+- Telegram: GitHub issue #1 remains open. The API webhook still catches Telegram API errors and acknowledges with HTTP 200; no durable idempotency store or live staging test is present. Do not enable production intake.
+- Repository visibility remains public. leads/ and financial records are therefore public GitHub content; do not add customer-identifying data or secrets. No secrets were retrieved or displayed.
