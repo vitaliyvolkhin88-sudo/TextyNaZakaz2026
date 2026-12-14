@@ -22,6 +22,7 @@
 - Портфолио с демонстрационными примерами (они не выдаются за оплаченные клиентские работы).
 
 ## Портфолио
+- [Редактура коротких постов и B2B-копирайтинг — 14 декабря 2026](portfolio/2026-12-14-editorial-b2b-demo.md) — синтетические образцы, не клиентская работа.
 - [Russian cybersecurity guide sample](portfolio-cybersecurity-guide-demo-ru.md) — AI-assisted educational sample with NCSC source links; not client work.
 - [Jiomart / Meesho product-copy demo](portfolio-jiomart-product-copy-demo-en.md) — fictional marketplace listing and fact-check checklist; not client work.
 - [Русские примеры текстов](portfolio.md)
@@ -39,6 +40,9 @@
 - [Пакет демонстрационных текстов — 11 декабря 2026](portfolio/2026-12-11-demo-pack.md) — synthetic property-ad, lesson-summary, student-channel and product-card samples; not client work.
 
 ## Поиск заказов и учёт
+- [Международный поиск заказов — 14 декабря 2026](leads/2026-12-14-research.md)
+- [Черновики откликов — 14 декабря 2026](leads/2026-12-14-outreach-drafts.md)
+- [Проверка GitHub, Vercel и Telegram — 14 декабря 2026](leads/2026-12-14-technical-verification.md)
 
 - [Исследование заказов и удалённой работы — 12 декабря 2026](leads/2026-12-12-research.md)
 - [Черновики откликов — 12 декабря 2026](leads/2026-12-12-outreach-drafts.md)
