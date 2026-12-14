@@ -4,8 +4,8 @@
 
 Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 
-- Latest content and ledger update before this verification note: commit https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/77e265caebfe4c859f64d0a06e1663cae9b10690
-- GitHub Actions push run for that content and ledger commit: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49192471268 — completed successfully (run #405).
+- Latest content and ledger update before this verification note: commit https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/015421fc8785ac3a6956ee36e024ff397a936881
+- GitHub Actions push run for that content and ledger commit: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49192649005 — completed successfully (run #407).
 - The workflow runs npm tests, syntax checks, secret-pattern scanning, the curated Netlify build and checks that internal files are excluded from the public build.
 - The latest fetched package.json requires Node.js >=20; the workflow uses Node.js 24.
 - The repository is public. Do not add real customer names, private messages, personal documents, payment details, passwords, bot tokens or other private data to it.
