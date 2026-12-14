@@ -2,7 +2,17 @@
 
 **Status: drafts only. Nothing has been sent.** Do not claim native English, professional linguistic credentials, paid client work, motherhood experience, medical expertise, production deployments or performance metrics unless the user can personally verify them.
 
-## 1) Upwork — Content Writing and Copywriting Support
+## 1) FL.ru — Author of Text Content
+
+Listing: https://www.fl.ru/projects/5532349/avtor-tekstovogo-kontenta.html
+
+Здравствуйте! Ваша задача мне подходит: могу готовить понятные описания товаров по предоставленным характеристикам, структурировать информацию, делать короткие информационные блоки и вычитывать тексты на повторы и ошибки. Не буду придумывать свойства товара: если данных не хватает, отмечу это до сдачи.
+
+Могу показать учебный пример карточки товара; это демонстрационный материал, а не оплаченная клиентская работа. Подскажите, пожалуйста, сколько описаний или карточек обычно требуется в неделю, какой средний объём, как рассчитывается оплата за единицу или объём, есть ли минимальная загрузка и является ли сумма до 70 000 ₽ месячным пределом или максимальным бюджетом проекта? Также уточните, оплачивается ли тестовое задание и можно ли провести работу через финансируемую Безопасную сделку FL.ru.
+
+**Gate:** заказчик зарегистрирован менее месяца назад, конкуренция высокая (на странице категории было около 92 ответов). Не выполнять большой бесплатный тест и не переходить на сторонние гарантии/платёжные ссылки.
+
+## 2) Upwork — Content Writing and Copywriting Support
 
 Listing: https://www.upwork.com/freelance-jobs/apply/Content-Writing-and-Copywriting-Support_~022131997681783388762/
 
@@ -10,7 +20,7 @@ Hello, I can help turn a clear brief into short articles, product descriptions a
 
 **Gate:** the client joined Upwork on 13 Dec 2026 and payment verification was not confirmed in the public card. Apply only through the user's own eligible account after checking payment verification and contract protection. The listing does not clearly state the language; use only if the user can personally review the required language.
 
-## 2) OpenTrain — Generalist AI Training Contributor
+## 3) OpenTrain — Generalist AI Training Contributor
 
 Listing: https://www.opentrain.ai/jobs/generalist-ai-training-contributor--cmx5x09do000407kza2vruf44/
 
@@ -18,7 +28,7 @@ Hello, I’m interested in the Generalist AI Training Contributor role. I can re
 
 **Gate:** fluent English is required. The role lists Germany among 52 eligible countries but does not list Russia. Confirm the user's real country and payment setup before applying. The USD 20–35/hour figure is an estimate based on per-task pay, not a guaranteed hourly rate.
 
-## 3) OpenTrain — AI Model Evaluation and Feedback Contributor
+## 4) OpenTrain — AI Model Evaluation and Feedback Contributor
 
 Listing: https://www.opentrain.ai/jobs/ai-model-evaluation-and-feedback-contributor--cmxlx07x5000008l5m0kw1kze/
 
@@ -26,7 +36,7 @@ Hello, I’m interested in the AI Model Evaluation and Feedback Contributor role
 
 **Gate:** fluent English and intermediate-level evaluation are required. The published USD 2 is per task/label, not per hour. Confirm the user's actual payout country; OpenTrain's current direct payout list includes Germany but not Russia.
 
-## 4) HirexLabs — Russian Linguistic Expert
+## 5) HirexLabs — Russian Linguistic Expert
 
 Listing: https://www.hirexlabs.com/jobs/russian-linguistic-expert/
 
@@ -34,7 +44,7 @@ Hello, I’m reviewing the Russian Linguistic Expert contract role. Before apply
 
 **Do not send unless:** the user can truthfully document professional hands-on Russian linguistic work and resides in one of the listed eligible countries. Native Russian alone is not enough for this requirement.
 
-## 5) Connect — Content Editor for Short Posts
+## 6) Connect — Content Editor for Short Posts
 
 Listing: https://connect.tg/orders/f336815d-5a27-419d-b34c-00d8317884ba
 
@@ -42,7 +52,7 @@ Listing: https://connect.tg/orders/f336815d-5a27-419d-b34c-00d8317884ba
 
 В объявлении указан бюджет 74 000 ₽ и график 5/2. Уточните, пожалуйста: это оплата за месяц или за весь период? Сколько материалов и какой объём приходится на смену? Как оформляется договор, когда происходят выплаты и есть ли оплачиваемый тест? Могу приложить учебный образец редактуры; он не является оплаченной клиентской работой.
 
-## 6) Connect — Copywriter for a Motherhood Channel
+## 7) Connect — Copywriter for a Motherhood Channel
 
 Listing: https://connect.tg/orders/1de25e43-e1d6-454e-881f-0ca333433812
 
@@ -50,7 +60,7 @@ Listing: https://connect.tg/orders/1de25e43-e1d6-454e-881f-0ca333433812
 
 Подскажите, пожалуйста, какой объём и формат постов нужен, кто утверждает темы и факты, сколько правок входит в стоимость и оплачивается ли каждый принятый пост по 500 ₽ отдельно?
 
-## 7) Connect — Content Manager for an Educational Project
+## 8) Connect — Content Manager for an Educational Project
 
 Listing: https://connect.tg/orders/c6cf253b-00d8-4998-8362-5ef3b3bd8aa6
 
@@ -58,7 +68,7 @@ Listing: https://connect.tg/orders/c6cf253b-00d8-4998-8362-5ef3b3bd8aa6
 
 Уточните, пожалуйста, сколько материалов требуется в неделю, какой объём занимает работа, кто утверждает факты, как рассчитывается фиксированная часть 15 000–20 000 ₽, по какой формуле начисляется процент с продаж и в какие даты происходят выплаты?
 
-## 8) Connect — Weekly Menu Plan for a Newsletter
+## 9) Connect — Weekly Menu Plan for a Newsletter
 
 Listing: https://connect.tg/orders/2cc4e67c-634f-4fe7-9621-358e97c4e1df
 
@@ -66,7 +76,7 @@ Listing: https://connect.tg/orders/2cc4e67c-634f-4fe7-9621-358e97c4e1df
 
 Подскажите, пожалуйста, где находится список рецептов, есть ли обязательные ограничения по аллергенам и продуктам, кто проверяет меню, какой формат нужен и сколько правок входит в оплату 1 500 ₽ за один утверждённый план?
 
-## 9) Connect — AI Product Sales Copy (B2B)
+## 10) Connect — AI Product Sales Copy (B2B)
 
 Listing: https://connect.tg/orders/4222698f-a143-49aa-a732-a28d7e4de066
 
@@ -76,7 +86,7 @@ Listing: https://connect.tg/orders/4222698f-a143-49aa-a732-a28d7e4de066
 
 ## Sending log
 
-- New tailored drafts prepared: 9.
+- New tailored drafts prepared: 10.
 - Applications/messages sent: 0.
 - Replies: 0.
 - Contracts: 0.
