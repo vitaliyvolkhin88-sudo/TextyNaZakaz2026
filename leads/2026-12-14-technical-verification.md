@@ -4,8 +4,8 @@
 
 Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 
-- Current verified documentation/code reference: commit https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/ad43661e4972fc22af0e4bfa7e0319f7e9c43046
-- GitHub Actions push run for that commit: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49053993738 — completed successfully.
+- Latest content and ledger update before this verification note: commit https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/77e265caebfe4c859f64d0a06e1663cae9b10690
+- GitHub Actions push run for that content and ledger commit: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49192471268 — completed successfully (run #405).
 - The workflow runs npm tests, syntax checks, secret-pattern scanning, the curated Netlify build and checks that internal files are excluded from the public build.
 - The latest fetched package.json requires Node.js >=20; the workflow uses Node.js 24.
 - The repository is public. Do not add real customer names, private messages, personal documents, payment details, passwords, bot tokens or other private data to it.
@@ -49,8 +49,8 @@ The previously known hostname could not be verified through the available public
 
 ## Changes completed in this run
 
-- Added the 14 Dec research report, nine tailored proposal drafts and one synthetic editorial/B2B portfolio sample.
-- Appended a ledger row with zero sent applications, replies, contracts, paid work and confirmed receipts.
-- Updated README links to the new materials.
+- Added the 14 Dec research report, ten tailored proposal drafts and one synthetic editorial/B2B portfolio sample. The research log records 47 public cards/pages screened and 10 opportunities retained.
+- Appended a ledger row with zero sent applications, replies, contracts, paid work and confirmed receipts; the new row records 47 leads and 10 prepared drafts.
+- Updated README links to the new materials. This verification note is documentation-only; it does not modify application code or production settings.
 - No secrets were retrieved, copied or displayed.
 - No customer messages, applications, invoices, commitments, payment instructions or financial operations were sent.
