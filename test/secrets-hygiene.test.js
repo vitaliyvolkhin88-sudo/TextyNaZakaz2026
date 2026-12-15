@@ -68,5 +68,5 @@ test("the Telegram environment example uses placeholders and is excluded from th
   assert.match(example, /^WEBHOOK_SECRET=replace-with-random-secret$/m);
   assert.match(example, /^ADMIN_CHAT_ID=replace-with-numeric-admin-chat-id$/m);
   assert.equal(PUBLIC_FILES.includes(".env.example"), false);
-  assert.doesNotMatch(example, /\\b\\d{6,}:[A-Za-z0-9_-]{30,}\\b/);
+  assert.doesNotMatch(example, /\b\d{6,}:[A-Za-z0-9_-]{30,}\b/);
 });
