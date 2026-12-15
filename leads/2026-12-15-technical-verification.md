@@ -50,3 +50,35 @@ No Telegram handler or production settings were changed. No live bot message, we
 - Appended a daily ledger row with 30 screened cards/pages, 10 drafts, 0 sent messages, 0 replies, 0 contracts, 0 paid jobs and 0 confirmed receipts.
 - No application code, webhook settings, environment variables, account permissions, production deployments or financial settings were changed.
 - No secrets were retrieved, copied or displayed.
+
+
+## Final recheck — 15 December 2026, 08:36 CET (supersedes interim CI/Vercel status above)
+
+### GitHub and CI
+
+- Current `main` head: `0a22823d9ea9d9b53713935bd33395ca5a083a53` (15 Dec 2026, 01:48:50 UTC).
+- GitHub Actions run #432: completed successfully for that exact commit. The job log confirms `npm test`: 67 tests, 67 passed, 0 failed; the curated Netlify build matched the exact 8-file allowlist; checks excluding `dashboard.html`, `leads/`, `api/` and `README.md` from the public build passed.
+- GitHub combined status reports a successful Vercel check, but this is not sufficient proof of a currently reachable production site (see Vercel below).
+- Repository remains public. `leads/`, outreach drafts and `leads/ledger.csv` are publicly readable on GitHub even though the Netlify allowlist excludes them.
+- Repository rulesets endpoint returned an empty list. Direct branch-protection read returned 403 (integration permission denied), so branch protection could not be verified.
+
+### Vercel — unresolved status mismatch
+
+- The Vercel team exists on the Hobby plan; Git deployment context reports `linkedProjects: []`.
+- `list_projects` returned 0 projects both by team slug and team ID; `list_deployments` returned 0 deployments.
+- `open_deployments` for this repository and current commit reports that no Vercel project is linked.
+- GitHub's combined status nevertheless reports a Vercel success check with a deployment dashboard target. Direct `get_deployment` by the target ID and full URL both returned 404.
+- Conclusion: the check may be stale or refer to a deployment unavailable to the connected Vercel account. Do not treat it as confirmation that Production is live. Owner should reconnect the intended Git project or verify the actual domain in their Vercel dashboard.
+
+### Telegram and Netlify
+
+- Issue #1 remains open with no comments. It requires an owner decision on persistent storage provider, data region and retention policy before durable idempotency/outbox implementation.
+- `api/webhook.js` still catches Telegram send failures and returns HTTP 200; no durable `update_id` deduplication is present. Production customer intake remains blocked.
+- No live Telegram delivery test or webhook registration was performed; no environment variable values were read.
+- Netlify build is validated by CI, but no Netlify management connection or confirmed live Netlify deployment is available.
+
+### Safety
+
+- No secrets or customer data were retrieved, copied or displayed.
+- No application code, webhook settings, environment variables, account permissions, deployment settings or paid services were changed in this recheck.
+- The documentation update records the verified Prolific opportunity and corrects the CI/Vercel status snapshot only.
