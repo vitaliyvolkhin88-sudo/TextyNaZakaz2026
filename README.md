@@ -40,6 +40,10 @@
 - [Пакет демонстрационных текстов — 11 декабря 2026](portfolio/2026-12-11-demo-pack.md) — synthetic property-ad, lesson-summary, student-channel and product-card samples; not client work.
 
 ## Поиск заказов и учёт
+- [Повторная проверка Prolific и русскоязычных AI-вакансий — 15 декабря 2026](leads/2026-12-15-prolific-recheck.md)
+- [Международный поиск заказов — 15 декабря 2026](leads/2026-12-15-research.md)
+- [Черновики откликов — 15 декабря 2026](leads/2026-12-15-outreach-drafts.md)
+- [Проверка GitHub, CI, Vercel и Telegram — 15 декабря 2026](leads/2026-12-15-technical-verification.md)
 - [Международный поиск заказов — 14 декабря 2026](leads/2026-12-14-research.md)
 - [Черновики откликов — 14 декабря 2026](leads/2026-12-14-outreach-drafts.md)
 - [Проверка GitHub, Vercel и Telegram — 14 декабря 2026](leads/2026-12-14-technical-verification.md)
