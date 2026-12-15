@@ -42,9 +42,9 @@ No Telegram handler or production settings were changed. No live bot message, we
 
 ## Changes completed in this run
 
-- Added the 15 Dec international opportunity scan.
-- Added eight tailored outreach drafts; all are explicitly marked as unsent.
-- Added one synthetic short-form publishing workflow sample.
-- Appended a daily ledger row with 30 screened cards/pages, 8 drafts, 0 sent messages, 0 replies, 0 contracts, 0 paid jobs and 0 confirmed receipts.
+- Added the 15 Dec international opportunity scan with 10 retained leads and country/payment gates.
+- Added 10 tailored outreach drafts; all are explicitly marked as unsent.
+- Added two synthetic portfolio samples: short-form publishing workflow and AI-Reels storyboard/prompt plan. Neither claims a finished client video or client account.
+- Appended a daily ledger row with 30 screened cards/pages, 10 drafts, 0 sent messages, 0 replies, 0 contracts, 0 paid jobs and 0 confirmed receipts.
 - No application code, webhook settings, environment variables, account permissions, production deployments or financial settings were changed.
 - No secrets were retrieved, copied or displayed.
