@@ -81,7 +81,7 @@ No Telegram handler or production settings were changed. No live bot message, we
 
 - No secrets or customer data were retrieved, copied or displayed.
 - No application code, webhook settings, environment variables, account permissions, deployment settings or paid services were changed in this recheck.
-- The documentation update records the verified Prolific opportunity and corrects the CI/Vercel status snapshot only.
+- The PR also adds a placeholder-only `.env.example`, a README setup note, and a test ensuring the example is not included in the public build.
 
 
 ## Vercel GitHub App follow-up — 15 December 2026, 08:40 CET
@@ -96,3 +96,14 @@ A Vercel GitHub App comment on PR #3 supplied new evidence that supersedes the e
 The connected Vercel API account still cannot inspect this project: `get_project` and `get_deployment` return 404, and listing deployments by the bot-reported project ID returns 403. The preview URL could not be fetched by the available browser reader. Therefore the GitHub App confirms a Ready preview deployment, but the actual rendered page and the Production alias are not independently verified. Do not equate this preview with a confirmed live Production site.
 
 Before merging changes that might trigger Production, the owner should confirm the Vercel project's build/output settings use the curated public build (the repository's `dist/` allowlist), not an unrestricted repository-root deployment. The GitHub repo itself is public, but the intended website build deliberately excludes `leads/`, `dashboard.html`, `api/` and internal documentation.
+
+
+## Final PR #3 validation and hosting decision — 15 December 2026, 08:42 CET
+
+- Added `.env.example` with placeholders only for `BOT_TOKEN`, `WEBHOOK_SECRET` and `ADMIN_CHAT_ID`. README now explains that real values belong only in local ignored `.env` or protected host settings.
+- Added a test that checks all three placeholders, rejects a Telegram-token-shaped value, and verifies `.env.example` is absent from the curated public file allowlist.
+- GitHub Actions PR run #445 for commit `f59d881dab156b64102b883a34d27bc020d5c20f` completed successfully: 68 tests, 68 passed, 0 failed; curated Netlify build passed and the exact 8-file public allowlist was verified.
+- Vercel GitHub App reports the PR preview as Ready, but the Vercel API connection cannot inspect the project/deployment and the Production alias is not confirmed.
+- The Vercel team is on Hobby. Official Vercel terms restrict Hobby to personal/non-commercial use; TextyNaZakaz is intended to earn money, so do not merge/deploy commercial Production on Hobby. Official terms: https://vercel.com/docs/plans/hobby and https://vercel.com/docs/limits/fair-use-guidelines.
+- Netlify Free explicitly allows commercial projects, but has a 300-credit monthly hard limit and pauses sites when exhausted. The safest first deployment is static-only using `npm run build:netlify` and `dist/`; keep Telegram webhook disabled until the EU data-processing and persistent-storage decisions are completed. Sources: https://www.netlify.com/platform/ and https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/credit-based-pricing-plans/.
+- PR #3 remains open and unmerged. This avoids triggering a Production deployment while the Vercel plan and output settings are unresolved. No paid plan, host account, DNS or production configuration was changed.
