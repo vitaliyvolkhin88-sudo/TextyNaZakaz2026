@@ -8,7 +8,9 @@ Listing: https://www.upwork.com/freelance-jobs/apply/Instagram-Managers-For-Imme
 
 Hello, I can follow your publishing calendar for supplied short-form videos, check each asset and approved caption against your instructions, schedule or publish the posts on your client-owned Instagram account, and keep a simple daily log with the live links and any issues.
 
-I maintain a small personal Reels/Shorts content project; it is not client-management experience, and I will not claim audience results I cannot verify. Before starting, could you confirm whether the USD 100 budget is the monthly amount per account, how many accounts and posts are included, and whether access is provided through Meta Business Suite or another role-based permission system? I do not need your password or 2FA codes.
+I maintain a small personal Reels/Shorts content project; it is not client-management experience, and I will not claim audience results I cannot verify. Here is a synthetic workflow sample showing how I would track approved assets, publication status and live links: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/blob/main/portfolio/2026-12-15-instagram-publishing-workflow-demo.md.
+
+Before starting, could you confirm whether the USD 100 budget is the monthly amount per account, how many accounts and posts are included, and whether access is provided through Meta Business Suite or another role-based permission system? I do not need your password or 2FA codes.
 
 I used an AI assistant to help draft this proposal; I am not an LLM and I will personally perform the publishing and quality checks. 2 + 2 = 4.
 
@@ -32,7 +34,7 @@ Listing: https://www.fl.ru/projects/5532243/nujno-napisat-prodayuschiy-i-seo-tek
 
 Здравствуйте! Вижу задачу на пять объявлений: четыре отдельных текста по типам ограждений и один общий. Могу переработать предоставленный старый материал, разделить преимущества по типам конструкций, подобрать понятные заголовки и естественные поисковые фразы, сохранив цены и условия строго по исходнику.
 
-Не буду добавлять неподтверждённые характеристики или обещать вывод объявления в топ. Уточните, пожалуйста, RUB 650 — общий бюджет за все пять текстов? Сколько правок входит в стоимость и можно ли работать через Безопасную сделку FL.ru?
+Не буду добавлять неподтверждённые характеристики или обещать вывод объявления в топ. Уточните, пожалуйста, 650 рублей — общий бюджет за все пять текстов? Сколько правок входит в стоимость и можно ли работать через Безопасную сделку FL.ru?
 
 **Gate:** the client has a long account history and positive reviews, but the budget is low and 17 responses were shown. Take it only if the time cap and acceptance scope make the effective rate worthwhile.
 
@@ -46,17 +48,41 @@ Listing: https://connect.tg/orders/d736a4d2-590c-425d-ac4a-a50d8d5e7103
 
 **Gate:** do not send identity or bank documents through Telegram and do not pay any registration/equipment fee. Proceed only after the employer and written payment terms are verified.
 
-## 5) Connect — Copywriter for a motherhood channel
+## 5) Connect — SMM assistant for posting supplied content
 
-Listing: https://connect.tg/orders/1de25e43-e1d6-454e-881f-0ca333433812
+Listing: https://connect.tg/orders/3631d7d7-7861-447e-8618-b2c92ac5ce43
 
-Здравствуйте! Могу готовить 3–4 коротких поста в неделю по согласованному контент-плану, используя ваши материалы и проверяемые источники. Не буду заявлять личный опыт материнства, которого не подтверждал, и не буду давать медицинские или психологические рекомендации без проверки профильным специалистом.
+Здравствуйте! Могу выкладывать утверждённые материалы в Instagram, YouTube и Telegram, проверять подписи и ссылки, вести таблицу публикаций и присылать ссылки на опубликованные материалы. У меня есть личная практика ведения небольшого Reels/Shorts-проекта; это не клиентский кейс.
 
-Подскажите, пожалуйста, какой объём и формат постов нужен, кто утверждает темы и факты, сколько правок входит в стоимость и оплачивается ли каждый принятый пост отдельно по 500 рублей?
+В объявлении указаны 15 000 рублей и занятость 30–40 минут в день. Подскажите, пожалуйста, 15 000 рублей — это оплата за месяц или за весь проект? Сколько аккаунтов и публикаций входит в объём, какой часовой пояс используется и можно ли предоставить доступ через официальные роли платформы, без передачи паролей и кодов?
 
-**Gate:** small side-income only; the Connect estimate is about RUB 6,000–8,000/month. Verify the poster and payment route before work.
+Я могу работать только из своей реальной страны проживания и через обычное локальное подключение; не буду использовать VPN для имитации местонахождения.
 
-## 6) Connect — Editor of short educational posts
+**Gate:** the listing requires actual residence outside Russia and a genuine non-Russian connection. Proceed only if this is true for the user. Verify the employer and payment route before work.
+
+## 6) Connect — SMM specialist with AI for Reels
+
+Listing: https://connect.tg/orders/5bc05230-0668-4421-a48d-b20216491d7d
+
+Здравствуйте! Создаю AI-assisted визуальные концепции и промпты для личного контент-проекта. Могу подготовить идею ролика, раскадровку, промпт и текстовые элементы, а затем проверить результат по вашему ТЗ. Учебный пример концепции: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/blob/main/portfolio/2026-12-15-ai-reels-prompt-demo.md. Это план и промпт, а не готовый клиентский видеоролик.
+
+Подскажите, пожалуйста, каким генератором видео и редактором нужно пользоваться, сколько роликов и какой длины требуется, входит ли монтаж и публикация, что именно покрывает бюджет 20 000 рублей и как рассчитывается процент? Тестовое задание оплачивается?
+
+**Gate:** do not claim a finished video-production portfolio. Accept only a bounded paid pilot after the tool, rights to assets/music, deliverables and percentage formula are written down.
+
+## 7) Connect / Kwork — Product descriptions for Wildberries and Ozon
+
+Listing: https://connect.tg/orders/86ec30e3-fc5b-4074-87be-08c3b957c3e5
+
+Здравствуйте! Готов писать описания карточек по техническому заданию и подтверждённым характеристикам товара: структурировать преимущества, сделать заголовок понятным и проверить, чтобы в тексте не появилось неподтверждённых свойств.
+
+Есть учебный пример карточки товара: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/blob/main/portfolio/2026-12-13-product-card-demo.md. Он демонстрационный, не является работой для реального продавца.
+
+Уточните, пожалуйста, сколько SKU входит в заказ, кто предоставляет характеристики и ключевые запросы, какой объём описания нужен, сколько правок предусмотрено и подтверждается ли заказ через безопасную сделку Kwork?
+
+**Gate:** use only the user's own eligible Kwork seller account. Current Kwork terms restrict seller registration; do not borrow an account or misstate citizenship/NPD/IP status. No unpaid test outside a funded order.
+
+## 8) Connect — Editor of short educational posts
 
 Listing: https://connect.tg/orders/34620a09-f6d1-4a2e-b4dc-079f959c80c6
 
@@ -66,7 +92,7 @@ Listing: https://connect.tg/orders/34620a09-f6d1-4a2e-b4dc-079f959c80c6
 
 **Gate:** do not accept until the employer explains the pay discrepancy in writing and confirms the legal entity and contract.
 
-## 7) Alfa-Bank / Alfa Show — Content editor for short formats
+## 9) Alfa-Bank / Alfa Show — Content editor for short formats
 
 Listing: https://app.h.careers/job/f256aae7-28a8-4c69-be1a-533cfc0ef07d
 
@@ -76,7 +102,7 @@ Listing: https://app.h.careers/job/f256aae7-28a8-4c69-be1a-533cfc0ef07d
 
 **Gate:** salary is not stated by the employer; external market estimates are not an offer. CMS experience and cross-border hiring must be clarified before investing time in a full application.
 
-## 8) OpenTrain — Audio Annotation and Diarization QA Specialist (Russian)
+## 10) OpenTrain — Audio Annotation and Diarization QA Specialist (Russian)
 
 Listing: https://www.opentrain.ai/jobs/russian-audio-annotation-and-diarization-qa-specialist--cmxjfdxbr00n308jn7lkrbhx2/
 
@@ -88,7 +114,7 @@ I would begin only after the rate, scope, acceptance criteria and payout method 
 
 ## Sending log
 
-- New tailored drafts prepared: 8.
+- New tailored drafts prepared: 10.
 - Applications/messages sent: 0.
 - Replies: 0.
 - Contracts: 0.
