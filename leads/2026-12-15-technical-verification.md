@@ -82,3 +82,17 @@ No Telegram handler or production settings were changed. No live bot message, we
 - No secrets or customer data were retrieved, copied or displayed.
 - No application code, webhook settings, environment variables, account permissions, deployment settings or paid services were changed in this recheck.
 - The documentation update records the verified Prolific opportunity and corrects the CI/Vercel status snapshot only.
+
+
+## Vercel GitHub App follow-up — 15 December 2026, 08:40 CET
+
+A Vercel GitHub App comment on PR #3 supplied new evidence that supersedes the earlier conclusion that no Vercel project is linked:
+
+- The GitHub integration identifies project `texstnazakaz2026` in team `texty-na-zakaz2026`.
+- Preview deployment for branch `docs/2026-12-15-prolific-and-status-refresh` moved from Building to **Ready** at 07:40:12 UTC.
+- Preview URL reported by Vercel: https://texstnazakaz2026-git-docs-2026-12-15-9888b9-texty-na-zakaz2026.vercel.app
+- GitHub PR comment: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/3#issuecomment-7727469720
+
+The connected Vercel API account still cannot inspect this project: `get_project` and `get_deployment` return 404, and listing deployments by the bot-reported project ID returns 403. The preview URL could not be fetched by the available browser reader. Therefore the GitHub App confirms a Ready preview deployment, but the actual rendered page and the Production alias are not independently verified. Do not equate this preview with a confirmed live Production site.
+
+Before merging changes that might trigger Production, the owner should confirm the Vercel project's build/output settings use the curated public build (the repository's `dist/` allowlist), not an unrestricted repository-root deployment. The GitHub repo itself is public, but the intended website build deliberately excludes `leads/`, `dashboard.html`, `api/` and internal documentation.
