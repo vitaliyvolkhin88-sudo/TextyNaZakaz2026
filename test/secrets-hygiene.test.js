@@ -2,6 +2,7 @@ const test = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
 const path = require("node:path");
+const { PUBLIC_FILES } = require("../scripts/build-netlify.js");
 
 const root = path.resolve(__dirname, "..");
 const skippedDirectories = new Set([".git", "node_modules", ".vercel", "coverage"]);
@@ -58,4 +59,14 @@ test("repository text files contain no common hard-coded credential patterns", (
   }
 
   assert.deepEqual(findings, [], `Possible credentials found (values intentionally omitted):\n${findings.join("\n")}`);
+});
+
+test("the Telegram environment example uses placeholders and is excluded from the public site", () => {
+  const example = fs.readFileSync(path.join(root, ".env.example"), "utf8");
+
+  assert.match(example, /^BOT_TOKEN=replace-with-BotFather-token$/m);
+  assert.match(example, /^WEBHOOK_SECRET=replace-with-random-secret$/m);
+  assert.match(example, /^ADMIN_CHAT_ID=replace-with-numeric-admin-chat-id$/m);
+  assert.equal(PUBLIC_FILES.includes(".env.example"), false);
+  assert.doesNotMatch(example, /\\b\\d{6,}:[A-Za-z0-9_-]{30,}\\b/);
 });
