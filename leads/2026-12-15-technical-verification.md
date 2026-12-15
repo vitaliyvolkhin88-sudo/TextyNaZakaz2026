@@ -6,8 +6,8 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 
 - Latest code commit before today's documentation updates: 33929219c3cc3a7150578d45bdbd0434a372b4c9 — "Add Russian-language OpenTrain opportunities and payout caveats".
 - Its latest push workflow run: [GitHub Actions run #420](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49235479121) — completed successfully.
-- Latest documentation/ledger commit at final check: 6d747eec3ab34b034004c3209c626673b01be36f.
-- No GitHub Actions workflow run was returned for the latest documentation-only commit at the time of final verification. Do not treat the previous code commit's successful CI as a test of these new Markdown/CSV files.
+- The latest 15 Dec ledger commit is 9200183a1b5b6ff623f90aa38aa0e13d3237dfd5.
+- No GitHub Actions workflow run was returned for that latest documentation/ledger commit at final check. Do not treat the previous code commit's successful CI as a test of today's Markdown/CSV files.
 - The latest commit's GitHub combined status shows a Vercel check as pending. The target deployment could not be retrieved from the Vercel API.
 - The repository is public. Do not add private customer names, direct messages, identity documents, bank details, passwords, bot tokens or other private data.
 
