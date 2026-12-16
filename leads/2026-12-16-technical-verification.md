@@ -10,6 +10,7 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 - GitHub Actions push run #433: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49489999371 — completed successfully.
 - Run #433 steps completed successfully: Telegram webhook syntax check, website entry-point verification, curated Netlify build, exact public build allowlist, and exclusion of private/internal files.
 - Previous push run #432 also completed successfully.
+- This run added documentation-only commits, ending with README index commit 5a657be56f070b5e233bcaec77cbcd2420037293. No new push workflow run or status check was returned for that latest documentation-only commit; run #433 validates the pre-existing code/workflow, not the new Markdown/CSV files.
 - GitHub combined status for the latest 15 Dec commit shows a Vercel context as success, but the linked deployment cannot be independently retrieved from the current Vercel API session.
 
 ## Vercel
