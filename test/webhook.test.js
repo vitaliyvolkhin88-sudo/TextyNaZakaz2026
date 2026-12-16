@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const webhookPath = require.resolve("../api/webhook.js");
 
 function loadHandler(env = {}) {
-  const keys = ["BOT_TOKEN", "ADMIN_CHAT_ID", "WEBHOOK_SECRET"];
+  const keys = ["BOT_TOKEN", "ADMIN_CHAT_ID", "WEBHOOK_SECRET", "ORDER_INTAKE_ENABLED"];
   const previous = new Map(keys.map((key) => [key, process.env[key]]));
 
   for (const key of keys) {
@@ -136,7 +136,8 @@ test("order prompt includes a concise data-use notice and the message limit", as
   const handler = loadHandler({
     BOT_TOKEN: "test-token-not-a-real-credential",
     ADMIN_CHAT_ID: "123",
-    WEBHOOK_SECRET: "test-secret"
+    WEBHOOK_SECRET: "test-secret",
+    ORDER_INTAKE_ENABLED: "true"
   });
   const res = response();
 
@@ -186,11 +187,43 @@ test("incoming order is not acknowledged as accepted when ADMIN_CHAT_ID is missi
   assert.equal(res.statusCode, 200);
 });
 
-test("incoming order is forwarded to the administrator before customer confirmation", async () => {
+test("order intake stays disabled by default even when an admin chat is configured", async () => {
   const handler = loadHandler({
     BOT_TOKEN: "test-token-not-a-real-credential",
     ADMIN_CHAT_ID: "777",
     WEBHOOK_SECRET: "test-secret"
+  });
+  const res = response();
+
+  await withTelegramMock(async (calls) => {
+    await handler({
+      method: "POST",
+      headers: { "x-telegram-bot-api-secret-token": "test-secret" },
+      body: {
+        message: {
+          chat: { id: 42 },
+          from: { first_name: "Test" },
+          text: "Нужен короткий пост"
+        }
+      }
+    }, res);
+
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0].chat_id, 42);
+    assert.match(calls[0].text, /приём заявок временно не подключён/i);
+    assert.doesNotMatch(calls[0].text, /Новая заявка TextyNaZakaz/);
+    assert.doesNotMatch(calls[0].text, /Заявка передана/);
+  });
+
+  assert.equal(res.statusCode, 200);
+});
+
+test("incoming order is forwarded to the administrator before customer confirmation", async () => {
+  const handler = loadHandler({
+    BOT_TOKEN: "test-token-not-a-real-credential",
+    ADMIN_CHAT_ID: "777",
+    WEBHOOK_SECRET: "test-secret",
+    ORDER_INTAKE_ENABLED: "true"
   });
   const res = response();
 
