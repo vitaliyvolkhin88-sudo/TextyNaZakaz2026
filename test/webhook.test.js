@@ -132,6 +132,30 @@ test("privacy command explains what data is forwarded to the administrator", asy
   assert.equal(res.statusCode, 200);
 });
 
+test("order command does not invite submissions while intake is disabled", async () => {
+  const handler = loadHandler({
+    BOT_TOKEN: "test-token-not-a-real-credential",
+    ADMIN_CHAT_ID: "777",
+    WEBHOOK_SECRET: "test-secret"
+  });
+  const res = response();
+
+  await withTelegramMock(async (calls) => {
+    await handler({
+      method: "POST",
+      headers: { "x-telegram-bot-api-secret-token": "test-secret" },
+      body: { message: { chat: { id: 42 }, text: "/order" } }
+    }, res);
+
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0].chat_id, 42);
+    assert.match(calls[0].text, /Приём заявок пока отключён/i);
+    assert.doesNotMatch(calls[0].text, /Чтобы оформить заявку/);
+  });
+
+  assert.equal(res.statusCode, 200);
+});
+
 test("order prompt includes a concise data-use notice and the message limit", async () => {
   const handler = loadHandler({
     BOT_TOKEN: "test-token-not-a-real-credential",
@@ -161,7 +185,8 @@ test("order prompt includes a concise data-use notice and the message limit", as
 test("incoming order is not acknowledged as accepted when ADMIN_CHAT_ID is missing", async () => {
   const handler = loadHandler({
     BOT_TOKEN: "test-token-not-a-real-credential",
-    WEBHOOK_SECRET: "test-secret"
+    WEBHOOK_SECRET: "test-secret",
+    ORDER_INTAKE_ENABLED: "true"
   });
   const res = response();
 
