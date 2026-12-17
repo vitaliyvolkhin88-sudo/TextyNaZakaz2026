@@ -195,6 +195,34 @@ test("order intake stays disabled by default even when an administrator destinat
   });
 });
 
+test("order intake requires the exact string true", async () => {
+  await withTelegramMock(async (calls) => {
+    for (const [index, flag] of ["TRUE", "1", "yes"].entries()) {
+      const handler = loadHandler({
+        BOT_TOKEN: "test-token-not-a-real-credential",
+        ADMIN_CHAT_ID: "777",
+        WEBHOOK_SECRET: "test-secret",
+        ORDER_INTAKE_ENABLED: flag
+      });
+      const res = response();
+      await handler({
+        method: "POST",
+        headers: { "x-telegram-bot-api-secret-token": "test-secret" },
+        body: {
+          message: {
+            chat: { id: 42 + index },
+            text: "Synthetic request"
+          }
+        }
+      }, res);
+      assert.equal(res.statusCode, 200);
+    }
+
+    assert.deepEqual(calls.map((call) => call.chat_id), [42, 43, 44]);
+    assert.doesNotContain(calls.map((call) => call.chat_id), "777");
+  });
+});
+
 test("incoming order is not acknowledged as accepted when ADMIN_CHAT_ID is missing", async () => {
   const handler = loadHandler({
     BOT_TOKEN: "test-token-not-a-real-credential",
