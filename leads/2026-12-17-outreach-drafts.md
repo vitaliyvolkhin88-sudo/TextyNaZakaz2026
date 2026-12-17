@@ -193,3 +193,41 @@ Kind regards
 | HealthX Partners | Stretch | No |
 
 No applications, emails, Telegram messages, or bids have been sent.
+
+
+## 9) Freelancer.com — Multilingual Content Editors for AI
+
+Source: https://www.freelancer.com/projects/ai-content-editing/Multilingual-Content-Editors-for
+
+**Conditional draft (English; send only after confirming that Russian is an accepted target language)**
+
+Hello,
+
+I can help edit Russian-language articles, guides, and web content for grammar, clarity, natural phrasing, and consistent terminology while preserving the original meaning and tone.
+
+Could you confirm that Russian is one of the target languages? I would also like to review the style guide, expected weekly volume, and acceptance criteria before agreeing to the hourly scope.
+
+My current portfolio includes a synthetic Russian language-quality review sample prepared with AI assistance. It is not paid client work:
+https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/blob/main/portfolio-ai-language-review-ru.md
+
+I can begin with a small, clearly scoped paid milestone and provide tracked edits plus a short note explaining substantive changes. Please confirm the first milestone is funded before work begins.
+
+Thank you.
+
+**Before sending:** the client is new and no payment verification was visible on the public listing. Do not start before the client confirms Russian is accepted and funds the first milestone. The platform charges 10% on hourly payments; free members have six bids per month. Do not buy a bid pack or highlighted bid. Send only if the user can independently proofread the English and handle project communication in English.
+
+## 10) Prolific — AI Training, Fluent Russian Speakers (Germany)
+
+Source: https://job-boards.greenhouse.io/prolificacademicltd/jobs/4950642101
+
+**Conditional application note (English; submit only if comfortable with recorded live video calls and fluent English)**
+
+Hello Prolific team,
+
+I am interested in the AI Training opportunity for fluent Russian speakers based in Germany. I understand that the work involves live video conversations in Russian and that the sessions are recorded and used for AI training.
+
+I can confirm my actual availability and audio setup before scheduling. Could you share the next assessment steps and how paid sessions are offered to participants in Germany?
+
+Thank you.
+
+**Before sending:** confirm the user's English ability, comfort with recording and video calls, quiet environment, microphone/headphones, and the country/right-to-work requirements. The listing offers task-based work only; there is no guaranteed schedule or income.
