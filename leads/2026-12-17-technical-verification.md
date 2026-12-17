@@ -10,11 +10,11 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 - Default branch: main.
 - Archived: false.
 - Authenticated GitHub integration reports push/admin permission.
-- Latest commit before this run: 72f2858166d39babae57ab28bf9541d8fe89d141 — "Clarify 16 Dec documentation CI status", created 16 Dec 2026.
-- GitHub Actions push run #465 completed successfully: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49747617312
-- Previous push run #464 also completed successfully.
+- Latest commit after this run's documentation updates: 155c59b902827af2691c6f0119a9f299012ca95e — "Index 17 Dec research and portfolio samples", created 17 Dec 2026.
+- The preceding code/docs commit 72f2858166d39babae57ab28bf9541d8fe89d141 has successful GitHub Actions push run #465: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49747617312. Previous push run #464 also completed successfully.
+- A new push workflow run was not returned for the latest 17 Dec documentation-only commit at the time of this check. GitHub combined status shows a Vercel context as pending, not successful.
 - Workflow checks JavaScript syntax, runs tests and the secret-pattern scan, verifies website entry points, builds the curated Netlify static site, and checks that internal dashboard/leads/api files are excluded from that build.
-- The CI result verifies the repository workflow for the commit checked. It does not prove a live Netlify or Vercel deployment.
+- Run #465 verifies the workflow for the preceding commit only. It does not prove a live Netlify or Vercel deployment, and it does not validate the latest Markdown/CSV-only updates.
 
 ## Public-repository privacy
 
@@ -31,6 +31,7 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 - Deployment listing for texstnazakaz2026 returned zero deployments.
 - Direct project lookup for texstnazakaz2026 returned 404 Project not found.
 - No project, deployment, paid resource, or environment variable was created or changed.
+- GitHub's combined status for the latest 17 Dec README commit contains a Vercel context marked pending, with target URL https://vercel.com/texty-na-zakaz2026/texstnazakaz2026/FGVv76p6EyrnULbgHk8CgoHLqHVQ. This is not a successful deployment.
 - Therefore, the old Vercel URL is not treated as a verified current production deployment.
 
 ## Telegram
