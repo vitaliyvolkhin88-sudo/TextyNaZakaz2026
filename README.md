@@ -22,7 +22,7 @@
 - Портфолио с демонстрационными примерами (они не выдаются за оплаченные клиентские работы).
 
 ## Портфолио
-- [Yoga studio content mini-plan — 16 December 2026](portfolio/2026-12-16-yoga-studio-content-demo.md) — fictional, AI-assisted sample; not client work.
+- [Blog-to-LinkedIn repurposing — 17 December 2026](portfolio/2026-12-17-linkedin-repurpose-demo.md) — fictional, AI-assisted sample; not client work.\n- [Bilingual e-commerce product copy — 17 December 2026](portfolio/2026-12-17-ecommerce-product-copy-demo-en.md) — fictional, AI-assisted EN/RU sample; not client work.\n- [Yoga studio content mini-plan — 16 December 2026](portfolio/2026-12-16-yoga-studio-content-demo.md) — fictional, AI-assisted sample; not client work.
 - [Educational mini-instruction and editorial QA — 16 December 2026](portfolio/2026-12-16-educational-mini-post-demo.md) — fictional, AI-assisted sample; not client work.
 - [Редактура коротких постов и B2B-копирайтинг — 14 декабря 2026](portfolio/2026-12-14-editorial-b2b-demo.md) — синтетические образцы, не клиентская работа.
 - [Russian cybersecurity guide sample](portfolio-cybersecurity-guide-demo-ru.md) — AI-assisted educational sample with NCSC source links; not client work.
