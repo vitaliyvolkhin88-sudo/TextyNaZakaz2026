@@ -52,3 +52,16 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 5. Keep the public GitHub repository free of client PII and payment information.
 
 No production service, secret, payment setting, or user account was changed.
+
+
+## 17 December follow-up — GitHub safety PR
+
+- Created current-main-based PR #5: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/5
+- The branch adds `ORDER_INTAKE_ENABLED`, default false; only the exact string `true` together with `ADMIN_CHAT_ID` enables forwarding. Disabled `/order` and free-text handling do not forward customer text.
+- Added a placeholder-only `.env.example` and regression tests for default-off behaviour and rejection of values such as `TRUE`, `1`, and `yes`.
+- GitHub Actions run #500 passed: 69 tests, 69 passed, 0 failed. The high-confidence credential-pattern scan found no matches in tracked text files. The curated Netlify build passed with the exact 8-file public allowlist; this does not scan all Git history or detect every possible secret.
+- PR #4 was closed as superseded by PR #5. PR #5 is open and mergeable, but intentionally unmerged. Main and Production have not been changed.
+- PR #3 remains an older documentation PR and is currently non-mergeable; review its unique Prolific documentation before deciding whether to rebase or close it.
+- The public repository still exposes the `leads/` and `ledger.csv` files through GitHub even though the curated Netlify build excludes them. Moving internal research to a private repository or changing repository visibility requires an owner decision.
+- Vercel API still reports no accessible project or deployment for this project; a GitHub status check is not sufficient proof of Production. Netlify is not connected.
+- Telegram issue #1 remains open. The fail-closed PR does not implement durable `update_id` idempotency, an outbox, safe retries, or live delivery verification. Keep intake disabled.
