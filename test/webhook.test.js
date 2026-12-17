@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const webhookPath = require.resolve("../api/webhook.js");
 
 function loadHandler(env = {}) {
-  const keys = ["BOT_TOKEN", "ADMIN_CHAT_ID", "WEBHOOK_SECRET"];
+  const keys = ["BOT_TOKEN", "ADMIN_CHAT_ID", "WEBHOOK_SECRET", "ORDER_INTAKE_ENABLED"];
   const previous = new Map(keys.map((key) => [key, process.env[key]]));
 
   for (const key of keys) {
@@ -136,7 +136,8 @@ test("order prompt includes a concise data-use notice and the message limit", as
   const handler = loadHandler({
     BOT_TOKEN: "test-token-not-a-real-credential",
     ADMIN_CHAT_ID: "123",
-    WEBHOOK_SECRET: "test-secret"
+    WEBHOOK_SECRET: "test-secret",
+    ORDER_INTAKE_ENABLED: "true"
   });
   const res = response();
 
@@ -157,10 +158,48 @@ test("order prompt includes a concise data-use notice and the message limit", as
   assert.equal(res.statusCode, 200);
 });
 
+test("order intake stays disabled by default even when an administrator destination exists", async () => {
+  const handler = loadHandler({
+    BOT_TOKEN: "test-token-not-a-real-credential",
+    ADMIN_CHAT_ID: "777",
+    WEBHOOK_SECRET: "test-secret"
+  });
+
+  await withTelegramMock(async (calls) => {
+    const promptResponse = response();
+    await handler({
+      method: "POST",
+      headers: { "x-telegram-bot-api-secret-token": "test-secret" },
+      body: { message: { chat: { id: 42 }, text: "/order" } }
+    }, promptResponse);
+
+    const messageResponse = response();
+    await handler({
+      method: "POST",
+      headers: { "x-telegram-bot-api-secret-token": "test-secret" },
+      body: {
+        message: {
+          chat: { id: 43 },
+          from: { first_name: "Test", username: "test_user" },
+          text: "Synthetic private order details must not be forwarded"
+        }
+      }
+    }, messageResponse);
+
+    assert.equal(calls.length, 2);
+    assert.deepEqual(calls.map((call) => call.chat_id), [42, 43]);
+    assert.match(calls[0].text, /приём заявок пока отключён/i);
+    assert.match(calls[1].text, /приём заявок временно не подключён/i);
+    assert.doesNotMatch(JSON.stringify(calls), /Synthetic private order details/);
+    assert.doesNotMatch(JSON.stringify(calls), /заявка передана/i);
+  });
+});
+
 test("incoming order is not acknowledged as accepted when ADMIN_CHAT_ID is missing", async () => {
   const handler = loadHandler({
     BOT_TOKEN: "test-token-not-a-real-credential",
-    WEBHOOK_SECRET: "test-secret"
+    WEBHOOK_SECRET: "test-secret",
+    ORDER_INTAKE_ENABLED: "true"
   });
   const res = response();
 
@@ -190,7 +229,8 @@ test("incoming order is forwarded to the administrator before customer confirmat
   const handler = loadHandler({
     BOT_TOKEN: "test-token-not-a-real-credential",
     ADMIN_CHAT_ID: "777",
-    WEBHOOK_SECRET: "test-secret"
+    WEBHOOK_SECRET: "test-secret",
+    ORDER_INTAKE_ENABLED: "true"
   });
   const res = response();
 
@@ -223,7 +263,8 @@ test("overlong order messages are rejected without forwarding or acceptance", as
   const handler = loadHandler({
     BOT_TOKEN: "test-token-not-a-real-credential",
     ADMIN_CHAT_ID: "777",
-    WEBHOOK_SECRET: "test-secret"
+    WEBHOOK_SECRET: "test-secret",
+    ORDER_INTAKE_ENABLED: "true"
   });
   const res = response();
 
