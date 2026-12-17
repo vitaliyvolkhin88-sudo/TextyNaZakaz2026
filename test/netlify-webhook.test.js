@@ -5,7 +5,7 @@ const apiWebhookPath = require.resolve("../api/webhook.js");
 const netlifyWebhookPath = require.resolve("../netlify/functions/telegram-webhook.js");
 
 function loadHandler(env = {}) {
-  const keys = ["BOT_TOKEN", "ADMIN_CHAT_ID", "WEBHOOK_SECRET"];
+  const keys = ["BOT_TOKEN", "ADMIN_CHAT_ID", "WEBHOOK_SECRET", "ORDER_INTAKE_ENABLED"];
   const previous = new Map(keys.map((key) => [key, process.env[key]]));
 
   for (const key of keys) {
