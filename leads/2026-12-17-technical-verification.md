@@ -12,7 +12,7 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 - Authenticated GitHub integration reports push/admin permission.
 - Latest commit after this run's documentation updates: 155c59b902827af2691c6f0119a9f299012ca95e — "Index 17 Dec research and portfolio samples", created 17 Dec 2026.
 - The preceding code/docs commit 72f2858166d39babae57ab28bf9541d8fe89d141 has successful GitHub Actions push run #465: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49747617312. Previous push run #464 also completed successfully.
-- A new push workflow run was not returned for the latest 17 Dec documentation-only commit at the time of this check. GitHub combined status shows a Vercel context as pending, not successful.
+- After the README formatting fix, latest commit b670c9ece5a3be75ff450993bdc5d589836a22c0 triggered GitHub Actions push run #483, which completed successfully: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/49950356807. The latest combined GitHub status also shows a Vercel context as success. However, the Vercel API still returns zero accessible projects/deployments, and direct get_project/get_deployment calls return 404. The success context is therefore recorded as an integration status, not proof of an accessible current Production deployment.
 - Workflow checks JavaScript syntax, runs tests and the secret-pattern scan, verifies website entry points, builds the curated Netlify static site, and checks that internal dashboard/leads/api files are excluded from that build.
 - Run #465 verifies the workflow for the preceding commit only. It does not prove a live Netlify or Vercel deployment, and it does not validate the latest Markdown/CSV-only updates.
 
@@ -31,8 +31,8 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 - Deployment listing for texstnazakaz2026 returned zero deployments.
 - Direct project lookup for texstnazakaz2026 returned 404 Project not found.
 - No project, deployment, paid resource, or environment variable was created or changed.
-- GitHub's combined status for the latest 17 Dec README commit contains a Vercel context marked pending, with target URL https://vercel.com/texty-na-zakaz2026/texstnazakaz2026/FGVv76p6EyrnULbgHk8CgoHLqHVQ. This is not a successful deployment.
-- Therefore, the old Vercel URL is not treated as a verified current production deployment.
+- GitHub's combined status for the latest 17 Dec README commit contains a Vercel context marked success, with target URL https://vercel.com/texty-na-zakaz2026/texstnazakaz2026/CYk9AWwkc2ydozdgxzXQ6nLHbmSh. However, direct Vercel get_deployment for that identifier returns 404, and project/deployment listings remain empty.
+- Therefore, the GitHub status is not treated as proof of a verified current production deployment.
 
 ## Telegram
 
