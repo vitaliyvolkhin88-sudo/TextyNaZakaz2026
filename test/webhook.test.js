@@ -219,7 +219,7 @@ test("order intake requires the exact string true", async () => {
     }
 
     assert.deepEqual(calls.map((call) => call.chat_id), [42, 43, 44]);
-    assert.doesNotContain(calls.map((call) => call.chat_id), "777");
+    assert.ok(!calls.some((call) => call.chat_id === "777"));
   });
 });
 
