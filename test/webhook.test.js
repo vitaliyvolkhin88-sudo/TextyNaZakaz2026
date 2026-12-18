@@ -149,7 +149,7 @@ test("order prompt includes a concise data-use notice and the message limit", as
     }, res);
 
     assert.equal(calls.length, 1);
-    assert.match(calls[0].text, /если приём заявок включён/i);
+    assert.match(calls[0].text, /Перед отправкой:/i);
     assert.ok(calls[0].text.includes("/privacy"));
     assert.match(calls[0].text, /пароли/i);
     assert.match(calls[0].text, /до 2500 символов/i);
