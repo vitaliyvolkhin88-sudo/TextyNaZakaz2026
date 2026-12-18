@@ -49,7 +49,7 @@ test("the Dec 18 synthetic SEO guide is linked from the English landing page and
   const sample = fs.readFileSync(path.join(root, seoSamplePath), "utf8");
 
   assert.ok(fs.statSync(path.join(root, seoSamplePath)).isFile());
-  assert.ok(index.includes(\`href="/\${seoSamplePath}"\`));
+  assert.ok(index.includes('href="/' + seoSamplePath + '"'));
   assert.ok(PUBLIC_FILES.includes(seoSamplePath));
   assert.match(sample, /fictional, AI-assisted demonstration/i);
   assert.match(sample, /not paid client work/i);
