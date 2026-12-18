@@ -22,6 +22,7 @@
 - Портфолио с демонстрационными примерами (они не выдаются за оплаченные клиентские работы).
 
 ## Портфолио
+- [SEO product-guide article — 18 December 2026](portfolio/2026-12-18-seo-product-guide-demo-en.md) — fictional, AI-assisted English sample; not client work or a search-ranking case.
 - [Blog-to-LinkedIn repurposing — 17 December 2026](portfolio/2026-12-17-linkedin-repurpose-demo.md) — fictional, AI-assisted sample; not client work.
 - [Bilingual e-commerce product copy — 17 December 2026](portfolio/2026-12-17-ecommerce-product-copy-demo-en.md) — fictional, AI-assisted EN/RU sample; not client work.
 - [Yoga studio content mini-plan — 16 December 2026](portfolio/2026-12-16-yoga-studio-content-demo.md) — fictional, AI-assisted sample; not client work.
@@ -44,6 +45,9 @@
 - [Пакет демонстрационных текстов — 11 декабря 2026](portfolio/2026-12-11-demo-pack.md) — synthetic property-ad, lesson-summary, student-channel and product-card samples; not client work.
 
 ## Поиск заказов и учёт
+- [Международный поиск заказов — 18 декабря 2026](leads/2026-12-18-research.md)
+- [Персональные черновики откликов — 18 декабря 2026](leads/2026-12-18-outreach-drafts.md)
+- [Проверка GitHub, Vercel и Telegram — 18 декабря 2026](leads/2026-12-18-technical-verification.md)
 - [Международный поиск заказов — 17 декабря 2026](leads/2026-12-17-research.md)
 - [Персональные черновики откликов — 17 декабря 2026](leads/2026-12-17-outreach-drafts.md)
 - [Проверка GitHub, Vercel и Telegram — 17 декабря 2026](leads/2026-12-17-technical-verification.md)
