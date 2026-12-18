@@ -32,6 +32,9 @@ test("Telegram credentials are read from environment variables", () => {
   assert.match(webhook, /process\.env\.BOT_TOKEN/);
   assert.match(webhook, /process\.env\.ADMIN_CHAT_ID/);
   assert.match(webhook, /process\.env\.WEBHOOK_SECRET/);
+  assert.match(webhook, /process\.env\.ORDER_INTAKE_ENABLED === "true"/);
+  const envExample = fs.readFileSync(path.join(root, ".env.example"), "utf8");
+  assert.match(envExample, /^ORDER_INTAKE_ENABLED=false$/m);
 });
 
 test("repository text files contain no common hard-coded credential patterns", () => {
