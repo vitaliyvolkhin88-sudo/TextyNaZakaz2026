@@ -6,8 +6,9 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 
 - Authenticated GitHub integration can access the repository and reports push/admin permission.
 - Repository visibility: public. Default branch: main. Archived: false.
-- Latest main commit observed before this documentation update: 3c5c878f3b0f496974290ad97bc6fd8ae957d434 — "Record superseded PR cleanup and Prolific research port" — 17 Dec 2026, 07:49:59 UTC.
-- GitHub Actions push runs #517 and #518 for that commit completed successfully.
+- Main commit at the start of this run: 3c5c878f3b0f496974290ad97bc6fd8ae957d434 — "Record superseded PR cleanup and Prolific research port" — 17 Dec 2026, 07:49:59 UTC.
+- This run added the SEO sample, research, drafts, technical report, README index, and ledger snapshot as documentation-only commits. The last non-technical documentation commit before this verification-note update was 4e426c538a50bde73795194d587aceb33ea0de97 — "Record 18 Dec lead and income snapshot".
+- GitHub Actions push runs #517 and #518 for the starting main commit completed successfully. No push workflow run was returned for the final documentation-only commit; PR #7's code-identical run #524 remains the relevant source/test validation.
 - The repository's current public README warns that all files in leads/, including the ledger and draft applications, are visible on GitHub. No private customer names, direct messages, identity documents, payment details, passwords, bot tokens, or environment-variable values were added in this run.
 
 ## Telegram webhook and open production blocker
@@ -26,9 +27,9 @@ Repository: https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026
 
 ## Vercel API visibility
 
-- Authenticated Vercel project search for texstnazakaz2026 returned zero projects under the selected team slug and zero under the current user scope.
-- Deployment listing for texstnazakaz2026 returned zero records.
-- GitHub's Vercel integration nevertheless posted a Ready Preview for PR #7. This suggests an API/account/team visibility mismatch; it does not justify claiming that no Vercel project exists.
+- Authenticated Vercel project search for texstnazakaz2026 returned zero projects under the selected team slug and zero under the current user scope; deployment listing returned zero records.
+- Vercel open_deployments for the final documentation commit reported that no Vercel project is linked to that repository/commit in the current connector scope.
+- GitHub's Vercel bot nevertheless posted a Ready Preview for PR #7 on 17 Dec. This is a bot-reported PR Preview, not a verified Production deployment; the connector cannot currently inspect the project/preview consistently.
 - No Production deployment was verified. No paid plan or resource was created.
 
 ## Telegram live check
