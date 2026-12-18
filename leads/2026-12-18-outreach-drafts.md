@@ -93,7 +93,7 @@ I understand that tasks are offered individually and that joining the pool does 
 
 Thank you for your consideration.
 
-**Before sending:** independently review the English, confirm that the sample is clearly labelled as AI-assisted, and use only the official application form. Applying is free; do not pay an intermediary.
+**Before sending:** independently review the English, confirm that the sample is clearly labelled as AI-assisted, and use only the official application form. The listing also expects some real client or production work; the current samples alone do not prove this. Applying is free; do not pay an intermediary.
 
 ## 6) DATAL Projects — Blog and SEO Content Writer
 
@@ -114,7 +114,7 @@ This is a fictional, AI-assisted portfolio exercise, not paid client work or a p
 
 Thank you.
 
-**Before sending:** review the English independently and confirm actual WordPress/SEO tool experience. Do not claim ranking results or professional client experience.
+**Before sending:** review the English independently and confirm actual WordPress/SEO tool experience. The listing expects some real client or production work; the current synthetic sample alone does not meet that evidence requirement. Do not claim ranking results or professional client experience.
 
 ## 7) Upwork — LinkedIn Post Creation from Blog Content
 
@@ -137,7 +137,7 @@ Could you confirm the number of source articles and posts, target audience, revi
 
 Best regards,
 
-**Before sending:** check English, verify the client payment method, and use only a funded Upwork milestone. Do not claim managed-account growth results.
+**Before sending:** check English, verify the client payment method, and use only a funded Upwork milestone. The listing shows 20–50 proposals and five interviews; treat it as highly competitive. Do not claim managed-account growth results.
 
 ## 8) Upwork — Product Copy Writing and Image Enhancement
 
