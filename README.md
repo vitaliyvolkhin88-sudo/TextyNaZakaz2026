@@ -1,6 +1,6 @@
 # TextyNaZakaz2026
 
-Минимальный сайт и Telegram-бот для приёма заявок на подготовку текстов.
+Публичное портфолио и прототип сайта/Telegram-бота для услуг по подготовке текстов. Приём реальных клиентских заявок пока не считается production-ready.
 
 ## Конфиденциальность и публичность репозитория
 
@@ -15,13 +15,15 @@
 ## Что уже добавлено
 - Главная страница с услугами и стартовыми ценами.
 - Telegram-меню: услуги, цены, инструкция, оформление заявки и отдельное уведомление о данных (/privacy).
-- Пересылка заявки администратору через Telegram, если задан ADMIN_CHAT_ID.
+- В текущей ветке main пересылка свободного текста может включиться при наличии ADMIN_CHAT_ID; fail-closed safeguard ещё находится в незамёрженном PR #8. Не включать реальный приём заявок до выполнения issue #1 и staging-проверки.
 - Проверка обязательной настройки токена бота.
 - Входящие заявки ограничены 2500 символами; более длинные сообщения отклоняются до пересылки администратору.
 - Команда /privacy и предупреждение перед заказом: какие данные заявки передаются администратору Telegram.
 - Портфолио с демонстрационными примерами (они не выдаются за оплаченные клиентские работы).
 
 ## Портфолио
+- [Russian audio QA — 19 December 2026](portfolio/2026-12-19-russian-audio-qa-demo.md) — synthetic format example only; no real audio was assessed.
+- [Textile e-commerce product copy — 19 December 2026](portfolio/2026-12-19-textile-product-copy-demo-en.md) — fictional product/specifications, AI-assisted; not client work.
 - [SEO product-guide article — 18 December 2026](portfolio/2026-12-18-seo-product-guide-demo-en.md) — fictional, AI-assisted English sample; not client work or a search-ranking case.
 - [Blog-to-LinkedIn repurposing — 17 December 2026](portfolio/2026-12-17-linkedin-repurpose-demo.md) — fictional, AI-assisted sample; not client work.
 - [Bilingual e-commerce product copy — 17 December 2026](portfolio/2026-12-17-ecommerce-product-copy-demo-en.md) — fictional, AI-assisted EN/RU sample; not client work.
@@ -117,17 +119,16 @@ Netlify site ещё не создан; подключённого Netlify-инс
 
 Не вставлять значения переменных в GitHub, README или переписку.
 
-## Текущие ограничения — актуализировано 9 декабря 2026
-- Без BOT_TOKEN бот не может отвечать.
-- Без ADMIN_CHAT_ID бот не пересылает заявки и честно сообщает, что приём ещё не подключён.
-- Хранилище заказов и онлайн-оплата пока не подключены; не сообщать клиенту, что заявка принята, если пересылка не удалась.
-- Цены на странице — стартовое предложение, окончательную стоимость нужно согласовать до выполнения заказа.
-- В api/webhook.js обработчик ошибок сейчас возвращает HTTP 200 даже при сбое отправки в Telegram. Поэтому Telegram не повторит доставку автоматически. Перед production-запуском нужно подключить постоянное хранилище для идемпотентной обработки update_id, затем настроить корректные ответы при ошибках; без этого простое изменение кода может привести к дублированию уведомлений.
-- Команда Vercel называется TextyNaZakaz2026; slug — `texty-na-zakaz2026`. Роль владельца OWNER подтверждена. `list_projects` и `list_deployments` возвращают 0; `linkedProjects` и `originConnections` пусты. Создание проекта через подключение ранее вернуло 403, Production не подтверждён. Дополнительное ограничение: Hobby разрешён только для personal/non-commercial use; для коммерческого TextyNaZakaz нужен Vercel Pro либо другой хостинг. Не импортировать коммерческий сайт в Hobby.
-- GitHub Actions workflow `.github/workflows/validate.yml` запускает `npm test` и проверяет наличие главных страниц. Проверки 29 ноября: [run #111](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46212820185) на кодовом HEAD `9070a79bb8316fa4e533ce9fe2b9c25bd9dbf235` подтвердил 21 тест, 21 pass, 0 fail; последующие документационные коммиты также прошли CI в [run #112](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237499107) и [run #113](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/46237502328). Проверяется наличие `index.html`, `index-en.html` и `dashboard.html`. CI не тестирует Production-сайт и живой Telegram webhook.
-- Telegram не подключён к доступному инструменту проверки в текущем запуске; живой webhook и пересылка заявок не проверены.
-- `npm test` теперь включает `scripts/scan-secrets.js`: проверяются только высоконадёжные форматы распространённых Telegram/GitHub/AWS/Google/Slack/Stripe ключей в отслеживаемых текстовых файлах. Это не полная проверка секретов и не сканирование истории Git.
-- Повторная проверка 6 декабря: GitHub Actions [run #262](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/47625990866) завершился success — 45 тестов, 45 pass, 0 fail; новый high-confidence secret scan не обнаружил известных форматов токенов/ключей в отслеживаемых текстовых файлах; curated Netlify build и исключение внутренних файлов прошли. Сканер не проверяет историю Git и не обнаруживает все виды секретов. Vercel API вернул 0 проектов и 0 deployments; старый hostname вернул 404; Netlify site не создан; Telegram live webhook и пересылка заявки не проверены.
+## Текущие ограничения — актуализировано 19 декабря 2026
+
+- **Telegram intake:** текущая ветка `main` не содержит `ORDER_INTAKE_ENABLED`. В `api/webhook.js` catch всё ещё возвращает HTTP 200 после ошибки Telegram API; это может подтвердить update, который фактически не был доставлен администратору. Не считать текущий main безопасным для реальных заказов.
+- **Текущий fail-closed proposal:** PR [#8](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/8) открыт, не объединён, основан на актуальном main, 12 commits ahead / 0 behind, GitHub считает его mergeable. Он добавляет `ORDER_INTAKE_ENABLED=false` по умолчанию и требует точного значения `true` вместе с `ADMIN_CHAT_ID`; GitHub Actions run [#554](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/50251178629) прошёл: 71/71 тестов. PR #7 закрыт как устаревший и заменён PR #8. Не объединять и не включать Production без отдельного review владельца и проверки хостинга.
+- **Остающийся production blocker:** [issue #1](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/issues/1) остаётся открытым. Нет подтверждённого постоянного хранилища для `update_id`, concurrency-safe idempotency, durable outbox/retry, утверждённого региона/срока хранения и synthetic staging delivery test. Простое изменение catch на non-2xx без дедупликации может вызвать дубли.
+- **Vercel:** команда `texty-na-zakaz2026` доступна, но текущие API-запросы к списку проектов и deployments возвращают 0 записей. Production deployment не подтверждён. PR #8 имеет bot-reported Ready Preview, но это не доказательство Production. Vercel Hobby нельзя использовать для коммерческого Production; платный план не покупался.
+- **Netlify:** статическая сборка с allowlist тестируется в CI, но подключённый Netlify site не подтверждён. Создание/подключение требует входа владельца.
+- **Telegram live check:** публичная ссылка [@TextyNaZakaz2026Bot](https://t.me/TextyNaZakaz2026Bot) существует, но live /start, webhook delivery и admin forwarding в этом запуске не проверялись. Не отправлялись реальные клиентские данные; токены, webhook secrets и env values не читались и не менялись.
+- **Dashboard и данные:** панель использует localStorage одного браузера, не является общей базой и не синхронизируется с Telegram. Публичный GitHub содержит папку `leads/`, CSV и старые черновики откликов. Не добавлять сюда клиентские персональные данные, частную переписку, платёжные сведения или секреты; для реальных клиентов требуется закрытое хранилище.
+- **Последняя проверка main:** текущий main commit [1ec4c7c](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/commit/1ec4c7c43f06724eba12afccc8114169d5034951) имеет два успешных GitHub Actions push runs: [#50250932305](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/50250932305) и [#50199912445](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/50199912445). Документационные изменения этого запуска не меняют runtime-код.
 
 ## Проверка 9 декабря 2026
 
