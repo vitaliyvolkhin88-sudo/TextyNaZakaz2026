@@ -47,6 +47,7 @@
 - [Пакет демонстрационных текстов — 11 декабря 2026](portfolio/2026-12-11-demo-pack.md) — synthetic property-ad, lesson-summary, student-channel and product-card samples; not client work.
 
 ## Поиск заказов и учёт
+- [Международный поиск заказов — 21 декабря 2026](leads/2026-12-21-research.md) — 10 публичных страниц проверено, 6 возможностей оставлено для дальнейшей оценки; заявок и подтверждённых поступлений нет.
 - [Международный поиск заказов — 18 декабря 2026](leads/2026-12-18-research.md)
 - [Персональные черновики откликов — 18 декабря 2026](leads/2026-12-18-outreach-drafts.md)
 - [Проверка GitHub, Vercel и Telegram — 18 декабря 2026](leads/2026-12-18-technical-verification.md)
