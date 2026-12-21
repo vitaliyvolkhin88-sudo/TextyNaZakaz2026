@@ -41,7 +41,11 @@
 
 *Availability, installation methods, warranties, and pricing must be confirmed by the service provider.*
 
-## Sample — Telegram order-intake bot prototype\n\n[Telegram Bot technical case study](portfolio/2026-12-21-telegram-bot-case-study.md) — personal Node.js/Telegram Bot API prototype, with tested command flows and explicitly documented production limitations; not paid client work.\n\n## How projects are delivered
+## Sample — Telegram order-intake bot prototype
+
+[Telegram Bot technical case study](portfolio/2026-12-21-telegram-bot-case-study.md) — personal Node.js/Telegram Bot API prototype, with tested command flows and explicitly documented production limitations; not paid client work.
+
+## How projects are delivered
 1. Review the brief, source materials, target audience, language, and required format.
 2. Confirm scope, deadline, revision count, and price before work begins.
 3. Prepare an original draft based on verified information.
