@@ -24,3 +24,7 @@ Thumbs.db
 # Netlify local state and curated build output
 .netlify/
 dist/
+
+# Internal prospecting notes are not public portfolio content.
+# Existing tracked files under /leads remain public until separately migrated.
+/leads/
