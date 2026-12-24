@@ -15,13 +15,16 @@
 ## Что уже добавлено
 - Главная страница с услугами и стартовыми ценами.
 - Telegram-меню: услуги, цены, инструкция, оформление заявки и отдельное уведомление о данных (/privacy).
-- В текущей ветке main пересылка свободного текста может включиться при наличии ADMIN_CHAT_ID; fail-closed safeguard ещё находится в незамёрженном PR #8. Не включать реальный приём заявок до выполнения issue #1 и staging-проверки.
+- В текущей ветке main пересылка свободного текста может включиться при наличии ADMIN_CHAT_ID; fail-closed safeguard ещё находится в незамёрженном PR #9. Не включать реальный приём заявок до выполнения issue #1 и staging-проверки.
 - Проверка обязательной настройки токена бота.
 - Входящие заявки ограничены 2500 символами; более длинные сообщения отклоняются до пересылки администратору.
 - Команда /privacy и предупреждение перед заказом: какие данные заявки передаются администратору Telegram.
 - Портфолио с демонстрационными примерами (они не выдаются за оплаченные клиентские работы).
 
 ## Портфолио
+- [Landing-page rewrite demo — 24 December 2026](portfolio/2026-12-24-landing-page-rewrite-demo-ru.md) — fictional Russian service-page rewrite with content map and fact-check checklist; not client work.
+- [Cosmetics product-copy demo — 24 December 2026](portfolio/2026-12-24-cosmetics-product-copy-demo-en.md) — fictional product data and cosmetic-claims QA; not client work or product testing.
+- [SMM publishing operations checklist — 24 December 2026](portfolio/2026-12-24-smm-publishing-ops-checklist-ru.md) — synthetic workflow sample; no live account was accessed.
 - [Russian audio QA — 19 December 2026](portfolio/2026-12-19-russian-audio-qa-demo.md) — synthetic format example only; no real audio was assessed.
 - [Textile e-commerce product copy — 19 December 2026](portfolio/2026-12-19-textile-product-copy-demo-en.md) — fictional product/specifications, AI-assisted; not client work.
 - [SEO product-guide article — 18 December 2026](portfolio/2026-12-18-seo-product-guide-demo-en.md) — fictional, AI-assisted English sample; not client work or a search-ranking case.
@@ -47,6 +50,7 @@
 - [Пакет демонстрационных текстов — 11 декабря 2026](portfolio/2026-12-11-demo-pack.md) — synthetic property-ad, lesson-summary, student-channel and product-card samples; not client work.
 
 ## Поиск заказов и учёт
+- [Международный поиск заказов — 24 декабря 2026](leads/2026-12-24-research.md) — 10 публичных страниц проверено; 10 черновиков подготовлено отдельно; 0 заявок и подтверждённых поступлений.
 - [Международный поиск заказов — 21 декабря 2026](leads/2026-12-21-research.md) — 10 публичных страниц проверено, 6 возможностей оставлено для дальнейшей оценки; заявок и подтверждённых поступлений нет.
 - [Дополнительная проверка платформ и выплат — 22 декабря 2026](leads/2026-12-22-platform-follow-up.md) — Prolific, Clickworker, Welo Data, DataAnnotation, Alignerr, Upwork и Fiverr; условия, комиссии и ограничения проверены, заявок не отправляли.
 - [Международный поиск заказов — 18 декабря 2026](leads/2026-12-18-research.md)
