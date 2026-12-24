@@ -20,9 +20,9 @@ function listTextFiles(directory) {
   });
 }
 
-test("local secrets, Vercel metadata, and generated files are ignored", () => {
+test("local secrets, internal lead tracking, Vercel metadata, and generated files are ignored", () => {
   const ignore = fs.readFileSync(path.join(root, ".gitignore"), "utf8").split(/\r?\n/);
-  for (const requiredRule of [".env", ".env.*", "!.env.example", ".vercel/", ".netlify/", "node_modules/", "dist/"]) {
+  for (const requiredRule of [".env", ".env.*", "!.env.example", ".vercel/", ".netlify/", "node_modules/", "dist/", "/leads/"]) {
     assert.ok(ignore.includes(requiredRule), `Missing .gitignore rule: ${requiredRule}`);
   }
 });
