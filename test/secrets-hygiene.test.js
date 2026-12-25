@@ -59,3 +59,10 @@ test("repository text files contain no common hard-coded credential patterns", (
 
   assert.deepEqual(findings, [], `Possible credentials found (values intentionally omitted):\n${findings.join("\n")}`);
 });
+
+test("public README does not index internal lead-tracking files", () => {
+  const readme = fs.readFileSync(path.join(root, "README.md"), "utf8");
+  assert.doesNotMatch(readme, /\\]\(leads\\//);
+  assert.match(readme, /папка `leads\/` уже отслеживается/i);
+  assert.match(readme, /не скрывает и не удаляет уже отслеживаемые файлы/i);
+});
