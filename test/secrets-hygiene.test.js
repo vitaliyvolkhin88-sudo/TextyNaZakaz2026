@@ -20,9 +20,9 @@ function listTextFiles(directory) {
   });
 }
 
-test("local secrets, Vercel metadata, and generated files are ignored", () => {
+test("local secrets, internal lead tracking, Vercel metadata, and generated files are ignored", () => {
   const ignore = fs.readFileSync(path.join(root, ".gitignore"), "utf8").split(/\r?\n/);
-  for (const requiredRule of [".env", ".env.*", "!.env.example", ".vercel/", ".netlify/", "node_modules/", "dist/"]) {
+  for (const requiredRule of [".env", ".env.*", "!.env.example", ".vercel/", ".netlify/", "node_modules/", "dist/", "/leads/"]) {
     assert.ok(ignore.includes(requiredRule), `Missing .gitignore rule: ${requiredRule}`);
   }
 });
@@ -58,4 +58,11 @@ test("repository text files contain no common hard-coded credential patterns", (
   }
 
   assert.deepEqual(findings, [], `Possible credentials found (values intentionally omitted):\n${findings.join("\n")}`);
+});
+
+test("public README does not index internal lead-tracking files", () => {
+  const readme = fs.readFileSync(path.join(root, "README.md"), "utf8");
+  assert.equal(readme.includes("](leads/"), false);
+  assert.match(readme, /папка `leads\/` уже отслеживается/i);
+  assert.match(readme, /не скрывает и не удаляет уже отслеживаемые файлы/i);
 });
