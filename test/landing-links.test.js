@@ -17,7 +17,7 @@ function getLocalTargets(page) {
 
   return hrefs.map((href) => {
     const pathname = decodeURIComponent(href.split(/[?#]/, 1)[0] || "/");
-    return pathname === "/" ? "index.html" : pathname.replace(/^\\/+/, "");
+    return pathname === "/" ? "index.html" : pathname.slice(1);
   });
 }
 
