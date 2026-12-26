@@ -11,8 +11,8 @@ const PUBLIC_FILE_SET = new Set(PUBLIC_FILES);
 
 function getLocalTargets(page) {
   const html = fs.readFileSync(path.join(ROOT, page), "utf8");
-  const hrefs = [...html.matchAll(/\\bhref\\s*=\\s*(["'])(.*?)\\1/gi)]
-    .map((match) => match[2].trim())
+  const hrefs = [...html.matchAll(/href=["']([^"']+)["']/gi)]
+    .map((match) => match[1].trim())
     .filter((href) => href.startsWith("/") && !href.startsWith("//"));
 
   return hrefs.map((href) => {
