@@ -15,7 +15,7 @@
 ## Что уже добавлено
 - Главная страница с услугами и стартовыми ценами.
 - Telegram-меню: услуги, цены, инструкция, оформление заявки и отдельное уведомление о данных (/privacy).
-- В текущей ветке main свободный текст всё ещё может пересылаться администратору при наличии ADMIN_CHAT_ID. Открытый PR #19 добавляет fail-closed gate: пересылка возможна только при ORDER_INTAKE_ENABLED=true; до объединения PR #19, завершения issue #1 и staging-проверки реальные заявки не включать.
+- В текущей ветке main свободный текст всё ещё может пересылаться администратору при наличии ADMIN_CHAT_ID. Новый PR #22 переносит fail-closed gate на актуальную базу: пересылка возможна только при точном ORDER_INTAKE_ENABLED=true; до завершения Issue #1 и staging-проверки реальные заявки не включать.
 - Проверка обязательной настройки токена бота.
 - Входящие заявки ограничены 2500 символами; более длинные сообщения отклоняются до пересылки администратору.
 - Команда /privacy и предупреждение перед заказом: какие данные заявки передаются администратору Telegram.
@@ -72,17 +72,18 @@ Netlify site ещё не создан; подключённого Netlify-инс
 - BOT_TOKEN — токен Telegram-бота от BotFather.
 - WEBHOOK_SECRET — случайная секретная строка для проверки заголовка Telegram webhook.
 - ADMIN_CHAT_ID — числовой chat ID администратора или ID закрытой группы.
+- ORDER_INTAKE_ENABLED — по умолчанию false; точное значение true разрешает пересылку только после завершения Issue #1 и staging-проверки.
 
 Не вставлять значения переменных в GitHub, README или переписку.
 
 ## Текущие ограничения — проверено 30 декабря 2026
 
-- **Telegram:** в `main` пока нет `ORDER_INTAKE_ENABLED`; открытый PR [#19](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/19) добавляет fail-closed gate, требующий точного значения `true`. Даже после объединения PR остаётся production-блокер [Issue #1](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/issues/1): обработчик возвращает HTTP 200 после некоторых ошибок Telegram API, а постоянной идемпотентности `update_id`, durable outbox и безопасных повторных попыток нет. Не включать реальные заявки до завершения Issue #1 и staging-проверки.
+- **Telegram:** в `main` пока нет `ORDER_INTAKE_ENABLED`; новый PR #22 добавляет fail-closed gate и регрессионные тесты на актуальной базе. Даже после его объединения production-блокер [Issue #1](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/issues/1) остаётся открытым: обработчик возвращает HTTP 200 после некоторых ошибок Telegram API, а постоянной идемпотентности `update_id`, durable outbox и безопасных повторных попыток нет. Не включать реальные заявки до завершения Issue #1 и staging-проверки.
 - **Netlify:** сайт не создан и подключённого инструмента управления Netlify нет. Free рассматривается только для статической посадочной страницы; не публиковать webhook и не принимать персональные данные через Functions до отдельной оценки региона обработки и завершения Issue #1.
-- **Vercel:** команда `texty-na-zakaz2026` доступна на Hobby. GitHub Vercel Bot сообщил, что Preview для PR #19 был Ready 27 декабря 2026: [preview](https://texstnazakaz2026-git-safety-fail-clos-f32db7-texty-na-zakaz2026.vercel.app). Однако повторная проверка 29 декабря через подключённый Vercel-инструмент не смогла разрешить проект: `list_projects` вернул 0, `get_project` — 404, `list_deployments` — 403, а `open_deployments` сообщил, что проект не связан с репозиторием/коммитом. Поэтому исторический Preview status не подтверждает текущую доступность Preview или Production.
+- **Vercel:** команда `texty-na-zakaz2026` доступна на Hobby. GitHub Vercel Bot сообщил `Ready` для Preview PR #21 30 декабря, но прямое открытие preview URL не удалось, а team-scoped `list_projects` и `list_deployments` вернули 0; `get_project` и `get_deployment` по известным ID/hostname вернули 404. Текущая доступность Preview и Production не подтверждена.
 - **Публичность:** папка `leads/` остаётся отслеживаемой и доступной в публичном репозитории. Правило `/leads/` в `.gitignore` не скрывает уже отслеживаемые файлы и историю Git. Перенос внутренних исследований и финансового реестра в private workspace, а также возможная очистка истории требуют отдельного решения владельца.
-- **Портфолио:** PR [#15](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/15) и [#16](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/16) объединены 30 декабря. Оба новых образца добавлены в русскую посадочную страницу и curated Netlify allowlist в PR #21; они явно помечены как синтетические и не являются клиентской работой.
-- **CI:** после объединения PR #15 и #16 основная ветка `main` перешла на commit `0f077579a740ce8c3cd880866efb61233ee6eeff`; GitHub Actions run [#52702118432](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/52702118432) был в очереди при последней проверке. Для PR #19 Validate run [#52074918003](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/52074918003) завершился успешно, но ветка основана на старом `main` и GitHub сейчас сообщает `mergeable=false`; требуется пересоздать/обновить PR на актуальной базе. Production-настройки не менялись.
+- **Портфолио:** PR [#15](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/15) и [#16](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/16) объединены 30 декабря; PR [#21](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/21) добавил ссылки на оба образца в русскую посадочную страницу и curated Netlify allowlist. Оба образца явно помечены как синтетические и не являются клиентской работой.
+- **CI:** после объединения PR #21 основная ветка `main` находится на commit `db7fdb76e086c2a54abd2a9fdf6aafa1e0f35f1e`; GitHub Actions run [#52702321121](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/52702321121) завершился успешно. Для нового PR #22 проверки запускаются на актуальной базе; старый PR #19 основан на предыдущем `main` и остаётся устаревшим. Production-настройки не менялись.
 
 ## Проверка 9 декабря 2026
 
