@@ -60,7 +60,7 @@ module.exports = async (req, res) => {
       if (text.length > MAX_ORDER_TEXT_LENGTH) {
         await send(chatId, "Сообщение слишком длинное. Пожалуйста, сократите описание задачи до 2500 символов и отправьте его ещё раз.");
       } else if (!ORDER_INTAKE_ENABLED || !ADMIN_CHAT_ID) {
-        await send(chatId, "Спасибо! Приём заявок временно не подключён: канал получения заказов ещё не настроен. Пожалуйста, попробуйте позже.");
+        await send(chatId, "Спасибо! Приём заявок временно не подключён или отключён. Пожалуйста, попробуйте позже.");
       } else {
         await send(ADMIN_CHAT_ID, "📩 Новая заявка TextyNaZakaz\n\nКлиент: " + name + "\nTelegram: " + username + "\nChat ID: " + chatId + "\n\nЗадача:\n" + text);
         await send(chatId, "Спасибо! Заявка передана. Мы свяжемся с вами в Telegram после уточнения задачи и стоимости.", menu);
