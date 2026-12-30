@@ -12,7 +12,9 @@ const PUBLIC_FILES = Object.freeze([
   "portfolio/instagram-stories-reels-demo-2026-12-08.md",
   "portfolio/2026-12-11-demo-pack.md",
   "portfolio/2026-12-13-product-card-demo.md",
-  "portfolio/2026-12-14-editorial-b2b-demo.md"
+  "portfolio/2026-12-14-editorial-b2b-demo.md",
+  "portfolio/2026-12-25-property-short-copy-demo-ru.md",
+  "portfolio/2026-12-26-review-response-editing-demo-ru.md"
 ]);
 
 async function copyPublicFiles(outputDirectory, sourceRoot = ROOT) {
