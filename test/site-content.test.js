@@ -37,3 +37,18 @@ test("Russian landing page links to the Stories and Reels sample included in the
   assert.ok(fs.statSync(path.join(root, sample)).isFile());
   assert.ok(PUBLIC_FILES.includes(sample));
 });
+
+
+test("Russian landing page links to the property listing demo included in the public build", () => {
+  const sample = "portfolio/2026-12-25-property-short-copy-demo-ru.md";
+  assert.ok(html.includes('href="/' + sample + '"'));
+  assert.ok(fs.statSync(path.join(root, sample)).isFile());
+  assert.ok(PUBLIC_FILES.includes(sample));
+});
+
+test("Russian landing page links to the review-response demo included in the public build", () => {
+  const sample = "portfolio/2026-12-26-review-response-editing-demo-ru.md";
+  assert.ok(html.includes('href="/' + sample + '"'));
+  assert.ok(fs.statSync(path.join(root, sample)).isFile());
+  assert.ok(PUBLIC_FILES.includes(sample));
+});

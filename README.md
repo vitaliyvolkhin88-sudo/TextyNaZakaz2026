@@ -45,6 +45,8 @@
 - [Russian audio quality-review demo](portfolio-audio-quality-review-demo-ru.md) — synthetic text-only worksheet; no real audio was recorded or assessed.
 - [Instagram Stories & Reels copy kit — 8 December 2026](portfolio/instagram-stories-reels-demo-2026-12-08.md) — synthetic content-planning sample, not client work.
 - [Пакет демонстрационных текстов — 11 декабря 2026](portfolio/2026-12-11-demo-pack.md) — synthetic property-ad, lesson-summary, student-channel and product-card samples; not client work.
+- [Russian property descriptions & short-copy QA demo](portfolio/2026-12-25-property-short-copy-demo-ru.md) — fictional property details and editorial QA; not client work.
+- [Редактура ответов на отзывы — демонстрационный пример](portfolio/2026-12-26-review-response-editing-demo-ru.md) — fictional review and source facts; not client work.
 
 ## Внутренний поиск заказов и учёт
 
@@ -73,14 +75,14 @@ Netlify site ещё не создан; подключённого Netlify-инс
 
 Не вставлять значения переменных в GitHub, README или переписку.
 
-## Текущие ограничения — проверено 29 декабря 2026
+## Текущие ограничения — проверено 30 декабря 2026
 
 - **Telegram:** в `main` пока нет `ORDER_INTAKE_ENABLED`; открытый PR [#19](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/19) добавляет fail-closed gate, требующий точного значения `true`. Даже после объединения PR остаётся production-блокер [Issue #1](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/issues/1): обработчик возвращает HTTP 200 после некоторых ошибок Telegram API, а постоянной идемпотентности `update_id`, durable outbox и безопасных повторных попыток нет. Не включать реальные заявки до завершения Issue #1 и staging-проверки.
 - **Netlify:** сайт не создан и подключённого инструмента управления Netlify нет. Free рассматривается только для статической посадочной страницы; не публиковать webhook и не принимать персональные данные через Functions до отдельной оценки региона обработки и завершения Issue #1.
 - **Vercel:** команда `texty-na-zakaz2026` доступна на Hobby. GitHub Vercel Bot сообщил, что Preview для PR #19 был Ready 27 декабря 2026: [preview](https://texstnazakaz2026-git-safety-fail-clos-f32db7-texty-na-zakaz2026.vercel.app). Однако повторная проверка 29 декабря через подключённый Vercel-инструмент не смогла разрешить проект: `list_projects` вернул 0, `get_project` — 404, `list_deployments` — 403, а `open_deployments` сообщил, что проект не связан с репозиторием/коммитом. Поэтому исторический Preview status не подтверждает текущую доступность Preview или Production.
 - **Публичность:** папка `leads/` остаётся отслеживаемой и доступной в публичном репозитории. Правило `/leads/` в `.gitignore` не скрывает уже отслеживаемые файлы и историю Git. Перенос внутренних исследований и финансового реестра в private workspace, а также возможная очистка истории требуют отдельного решения владельца.
-- **Портфолио:** открытые черновики PR [#15](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/15) и [#16](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/16) содержат только синтетические образцы. Это не клиентские кейсы и не оплаченная работа.
-- **CI:** основная ветка `main` на коммите `7c1f9e1` прошла workflow `Validate` (run #682, success). Для PR #19 оба workflow завершились успешно: run #687 (`pull_request`) и #686 (`push`). PR #19 остаётся открытым и не объединённым; Production-настройки не менялись.
+- **Портфолио:** PR [#15](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/15) и [#16](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/pull/16) объединены 30 декабря. Оба новых образца добавлены в русскую посадочную страницу и curated Netlify allowlist в PR #21; они явно помечены как синтетические и не являются клиентской работой.
+- **CI:** после объединения PR #15 и #16 основная ветка `main` перешла на commit `0f077579a740ce8c3cd880866efb61233ee6eeff`; GitHub Actions run [#52702118432](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/52702118432) был в очереди при последней проверке. Для PR #19 Validate run [#52074918003](https://github.com/vitaliyvolkhin88-sudo/TextyNaZakaz2026/actions/runs/52074918003) завершился успешно, но ветка основана на старом `main` и GitHub сейчас сообщает `mergeable=false`; требуется пересоздать/обновить PR на актуальной базе. Production-настройки не менялись.
 
 ## Проверка 9 декабря 2026
 
