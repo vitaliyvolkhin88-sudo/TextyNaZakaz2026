@@ -357,3 +357,28 @@ test("enabled intake still fails closed when administrator destination is missin
 
   assert.equal(res.statusCode, 200);
 });
+
+
+test("order command stays disabled when intake flag is true but admin destination is missing", async () => {
+  const handler = loadHandler({
+    BOT_TOKEN: "test-token-not-a-real-credential",
+    WEBHOOK_SECRET: "test-secret",
+    ORDER_INTAKE_ENABLED: "true"
+  });
+  const res = response();
+
+  await withTelegramMock(async (calls) => {
+    await handler({
+      method: "POST",
+      headers: { "x-telegram-bot-api-secret-token": "test-secret" },
+      body: { message: { chat: { id: 42 }, text: "/order" } }
+    }, res);
+
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0].chat_id, 42);
+    assert.match(calls[0].text, /приём заявок пока отключён/i);
+    assert.doesNotMatch(calls[0].text, /Какой текст нужен/i);
+  });
+
+  assert.equal(res.statusCode, 200);
+});
