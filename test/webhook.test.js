@@ -326,3 +326,34 @@ test("overlong order messages are rejected without forwarding or acceptance", as
 
   assert.equal(res.statusCode, 200);
 });
+
+
+test("enabled intake still fails closed when administrator destination is missing", async () => {
+  const handler = loadHandler({
+    BOT_TOKEN: "test-token-not-a-real-credential",
+    WEBHOOK_SECRET: "test-secret",
+    ORDER_INTAKE_ENABLED: "true"
+  });
+  const res = response();
+
+  await withTelegramMock(async (calls) => {
+    await handler({
+      method: "POST",
+      headers: { "x-telegram-bot-api-secret-token": "test-secret" },
+      body: {
+        message: {
+          chat: { id: 42 },
+          from: { first_name: "Test", username: "test_user" },
+          text: "Нужен короткий пост"
+        }
+      }
+    }, res);
+
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0].chat_id, 42);
+    assert.match(calls[0].text, /приём заявок временно не подключён/i);
+    assert.doesNotMatch(calls[0].text, /заявка передана/i);
+  });
+
+  assert.equal(res.statusCode, 200);
+});
