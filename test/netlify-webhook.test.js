@@ -5,7 +5,7 @@ const apiWebhookPath = require.resolve("../api/webhook.js");
 const netlifyWebhookPath = require.resolve("../netlify/functions/telegram-webhook.js");
 
 function loadHandler(env = {}) {
-  const keys = ["BOT_TOKEN", "ADMIN_CHAT_ID", "WEBHOOK_SECRET"];
+  const keys = ["BOT_TOKEN", "ADMIN_CHAT_ID", "WEBHOOK_SECRET", "ORDER_INTAKE_ENABLED"];
   const previous = new Map(keys.map((key) => [key, process.env[key]]));
 
   for (const key of keys) {
@@ -124,4 +124,43 @@ test("returns service unavailable when bot configuration is incomplete", async (
 
   assert.equal(response.statusCode, 503);
   assert.match(response.body, /configuration is incomplete/i);
+});
+
+test("Netlify adapter keeps free-text order intake disabled by default", async () => {
+  const previousFetch = global.fetch;
+  const calls = [];
+  global.fetch = async (_url, options) => {
+    calls.push(JSON.parse(options.body));
+    return {
+      ok: true,
+      async json() {
+        return { ok: true, result: { message_id: calls.length } };
+      }
+    };
+  };
+
+  try {
+    const handler = loadHandler({
+      BOT_TOKEN: "test-token-not-a-real-credential",
+      ADMIN_CHAT_ID: "777",
+      WEBHOOK_SECRET: "test-secret"
+    });
+    const response = await handler({
+      httpMethod: "POST",
+      headers: { "x-telegram-bot-api-secret-token": "test-secret" },
+      body: JSON.stringify({
+        message: {
+          chat: { id: 42 },
+          text: "Тестовая заявка без включённого приёма"
+        }
+      })
+    });
+
+    assert.equal(response.statusCode, 200);
+    assert.equal(calls.length, 1);
+    assert.equal(calls[0].chat_id, 42);
+    assert.match(calls[0].text, /приём заявок временно не подключён или отключён/i);
+  } finally {
+    global.fetch = previousFetch;
+  }
 });
